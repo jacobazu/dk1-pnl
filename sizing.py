@@ -5,11 +5,9 @@ import math
 import numpy as np
 import pandas as pd
 
-from common import BATTERY, ESETT_WEEK, IMBALANCE, NP_FLOOR, NP_NOW, NP_SMALL, metrics
+from common import BATTERY, ESETT_WEEK, NP_FLOOR, NP_NOW, NP_SMALL, metrics
 
-FEE_IMB = 0.188           # €/MWh, as in dk1-imbalance-forecasting
 LAGS = 7
-JUDGE_LIVE = "2027-03-01"  # imbalance sizing, live only
 
 
 def nw_p(x, lags=LAGS):
@@ -86,7 +84,7 @@ for kind in ["backtest", "live"]:
         p, s = with_limit(g["pnl"], ps, ss, fxs)
         add("Battery, day-ahead only", kind, "sized + limit", p, s, g["mwh"] * sz)
 
-# imbalance: limit on daily p&l; sizing per quarter from the live log
+# imbalance: limit on daily p&l
 for kind in ["backtest", "live"]:
     g = daily[(daily["strategy"] == "Day-ahead to imbalance") & (daily["kind"] == kind)].set_index("date")
     fx = fixed_cost(g["mwh"])
@@ -94,35 +92,6 @@ for kind in ["backtest", "live"]:
     add("Day-ahead to imbalance", kind, "base", g["pnl"], var_small - fx, g["mwh"])
     p, s = with_limit(g["pnl"], g["pnl"], var_small - fx, fx)
     add("Day-ahead to imbalance", kind, "limit", p, s, g["mwh"])
-
-log = pd.read_csv(f"{IMBALANCE}/forecasts/da_imbalance_log.csv")
-log = log[(log["model"] == "ens") & (log["position"] != 0)].drop_duplicates("time", keep="last")
-out = pd.read_csv(f"{IMBALANCE}/results/outcomes.csv").drop_duplicates("time", keep="last")
-q = log.merge(out[["time", "spread"]], on="time").dropna(subset=["spread"])
-pr = q[["down", "none", "up"]].clip(lower=1e-9)
-q["sure"] = 1 + (pr * np.log(pr)).sum(axis=1) / np.log(3)
-q["date"] = pd.to_datetime(q["date"])
-days = pd.to_datetime(sorted(q["date"].unique()))
-size_q = pd.Series(1.0, index=q.index)
-for d in days:
-    before = q[(q["date"] < d) & (q["date"] >= d - pd.Timedelta(days=60))]
-    if before["date"].nunique() >= 10:
-        now = q["date"] == d
-        size_q[now] = (q.loc[now, "sure"] / before["sure"].median()).clip(0.25, 1)
-q["size"] = size_q
-q["mwh"] = 0.25 * q["size"].abs()
-q["pnl"] = 0.25 * q["size"] * (q["position"] * q["spread"] - q["position"].abs() * FEE_IMB)
-qd = q.groupby("date").agg(pnl=("pnl", "sum"), mwh=("mwh", "sum"))
-q["pnl1"] = 0.25 * (q["position"] * q["spread"] - q["position"].abs() * FEE_IMB)
-base_q = q.groupby("date")["pnl1"].sum()
-fxs = fixed_cost(qd["mwh"])
-small_q = qd["pnl"] - qd["mwh"] * (NP_SMALL - NP_NOW) - fxs
-add("Day-ahead to imbalance", "live", "sized", qd["pnl"], small_q, qd["mwh"])
-p, s = with_limit(base_q, qd["pnl"], small_q, fxs)
-add("Day-ahead to imbalance", "live", "sized + limit", p, s, qd["mwh"])
-live_check = daily[(daily["strategy"] == "Day-ahead to imbalance") & (daily["kind"] == "live")].set_index("date")["pnl"]
-print("imbalance live, quarters rebuilt vs repo's daily p&l, largest gap €:",
-      round((base_q - live_check).abs().max(), 2), "over", len(base_q.index.intersection(live_check.index)), "days")
 
 v = pd.DataFrame(rows)
 v.round(3).to_csv("results/variants_daily.csv", index=False)
@@ -157,8 +126,7 @@ judged = ((r["strategy"] == "Battery, day-ahead only") & (r["kind"] == "backtest
          ((r["strategy"] == "Day-ahead to imbalance") & (r["kind"] == "backtest") & (r["variant"] == "limit"))
 r["verdict"] = np.where(r["variant"] == "base", "",
                 np.where(judged & (r["fees"] == "as in the repos"), np.where(r["better"] == True, "better", "not better"),
-                np.where((r["strategy"] == "Day-ahead to imbalance") & r["variant"].str.contains("sized"),
-                         f"judged {JUDGE_LIVE}", "shown")))
+                         "shown"))
 r.round(4).to_csv("results/variants.csv", index=False)
 cols = ["strategy", "kind", "variant", "fees", "days", "mean_day", "hit_rate", "max_drawdown", "sharpe", "diff_day", "p_holm", "verdict"]
 print(r[cols].round(2).to_string(index=False))

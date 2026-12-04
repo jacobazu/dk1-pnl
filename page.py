@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 
 FONT = "'Instrument Sans', system-ui, sans-serif"
 INK, GREY, GRID, LINE = "#1c1917", "#78716c", "#f5f5f4", "#d6d3d1"
-GREEN, RED, AMBER = "#15803d", "#b91c1c", "#c0800c"
+GREEN, RED = "#15803d", "#b91c1c"
 COLORS = {"Battery, day-ahead only": "#1c7fb0", "Day-ahead to imbalance": "#c0800c"}
 PLOTLY_JS = "https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"
 
@@ -94,7 +94,7 @@ def variant_table():
     light = {"better": GREEN, "not better": RED}
     rows = []
     for _, r in v.iterrows():
-        c = light.get(r["verdict"], AMBER if str(r["verdict"]).startswith("judged") else LINE)
+        c = light.get(r["verdict"], LINE)
         word = r["verdict"] if isinstance(r["verdict"], str) and r["verdict"] else ""
         rows.append(f"<tr><td>{r['strategy']}</td><td>{r['kind']}</td><td>{r['variant']}</td>"
                     f"<td class='n'>{int(r['days'])}</td><td class='n'>{eur(r['mean_day'])}</td>"
@@ -126,7 +126,6 @@ html = f"""<!DOCTYPE html>
   body {{ margin: 0; color: {INK}; font: 15px/1.5 {FONT}; background: #fff; }}
   header {{ padding: 8px 20px; border-bottom: 1px solid #ebe7e3; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }}
   header h1 {{ font-size: 17px; font-weight: 600; margin: 10px 8px 10px 0; }}
-  .wip {{ background: #fdf6e8; color: {AMBER}; border-radius: 99px; padding: 2px 10px; font-size: 12px; margin-left: 6px; }}
   nav button {{ font: 500 14.5px {FONT}; color: {GREY}; background: none; border: 0; padding: 7px 15px; border-radius: 99px; cursor: pointer; }}
   nav button.active {{ color: #fff; background: {INK}; }}
   header .links {{ margin-left: auto; font-size: 14px; }} header .links a {{ color: {GREY}; text-decoration: none; margin-left: 14px; }}
@@ -145,7 +144,7 @@ html = f"""<!DOCTYPE html>
   footer {{ color: {GREY}; font-size: 12px; text-align: center; padding-bottom: 24px; }}
 </style></head>
 <body>
-<header><h1>DK1 paper P&L<span class="wip">WIP</span></h1><nav>{nav}</nav>
+<header><h1>DK1 paper P&L</h1><nav>{nav}</nav>
 <span class="links"><a href="https://jacobazu.github.io/">jacobazu.github.io</a><a href="https://github.com/jacobazu/dk1-pnl">code</a></span></header>
 <main>{panes}</main>
 <footer>Paper trades, 1 MW. Updated {updated}</footer>

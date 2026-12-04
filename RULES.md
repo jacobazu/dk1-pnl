@@ -44,3 +44,9 @@ fee) are paid in full whatever the size.
   number of days stated.
 - Battery sizing live needs the battery repo to save its worst-5% number every day; until then it is backtest only.
 - If no variant is better, the strategies stay at 1 MW with no limit and the README says so.
+
+## Changed 4 Dec 2026: no live test
+
+- Imbalance sizing is left out. Its down/none/up chances are saved only for live days, so it can't be checked on
+  past data, and nothing is judged on a later date.
+- Battery sizing is judged on the backtest only.
