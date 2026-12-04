@@ -6,7 +6,7 @@ on:
     - cron: "30 15 * * *"
   push:
     branches: [main]
-    paths: ["report.py", ".github/workflows/report.yml"]
+    paths: ["report.py", "sizing.py", "common.py", ".github/workflows/report.yml"]
   workflow_dispatch:
 
 permissions:
@@ -23,6 +23,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: mkdir -p results && python report.py
+      - run: python sizing.py
       - name: Save results
         run: |
           git config user.name jacobazu
