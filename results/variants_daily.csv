@@ -1,0 +1,2223 @@
+strategy,kind,variant,date,pnl,pnl_small,mwh
+"Battery, day-ahead only",backtest,base,2025-11-18,78.75,66.431,4.005
+"Battery, day-ahead only",backtest,base,2025-11-19,27.68,15.361,4.005
+"Battery, day-ahead only",backtest,base,2025-11-20,81.14,68.821,4.005
+"Battery, day-ahead only",backtest,base,2025-11-21,201.71,189.391,4.005
+"Battery, day-ahead only",backtest,base,2025-11-22,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-11-23,-12.42,-24.739,4.005
+"Battery, day-ahead only",backtest,base,2025-11-24,190.04,177.721,4.005
+"Battery, day-ahead only",backtest,base,2025-11-25,420.24,407.921,4.005
+"Battery, day-ahead only",backtest,base,2025-11-26,274.64,262.321,4.005
+"Battery, day-ahead only",backtest,base,2025-11-27,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-11-28,23.32,11.001,4.005
+"Battery, day-ahead only",backtest,base,2025-11-29,17.27,4.951,4.005
+"Battery, day-ahead only",backtest,base,2025-11-30,-21.73,-34.049,4.005
+"Battery, day-ahead only",backtest,base,2025-12-01,-8.3,-20.619,4.005
+"Battery, day-ahead only",backtest,base,2025-12-02,110.35,98.031,4.005
+"Battery, day-ahead only",backtest,base,2025-12-03,195.6,183.281,4.005
+"Battery, day-ahead only",backtest,base,2025-12-04,43.92,31.601,4.005
+"Battery, day-ahead only",backtest,base,2025-12-05,92.43,80.111,4.005
+"Battery, day-ahead only",backtest,base,2025-12-06,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-12-07,26.92,14.601,4.005
+"Battery, day-ahead only",backtest,base,2025-12-08,55.77,43.451,4.005
+"Battery, day-ahead only",backtest,base,2025-12-09,19.35,7.031,4.005
+"Battery, day-ahead only",backtest,base,2025-12-10,35.12,22.801,4.005
+"Battery, day-ahead only",backtest,base,2025-12-11,33.38,21.061,4.005
+"Battery, day-ahead only",backtest,base,2025-12-12,48.26,35.941,4.005
+"Battery, day-ahead only",backtest,base,2025-12-13,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-12-14,-21.54,-33.842,3.8
+"Battery, day-ahead only",backtest,base,2025-12-15,82.36,70.041,4.005
+"Battery, day-ahead only",backtest,base,2025-12-16,87.08,74.761,4.005
+"Battery, day-ahead only",backtest,base,2025-12-17,28.17,15.851,4.005
+"Battery, day-ahead only",backtest,base,2025-12-18,52.78,40.461,4.005
+"Battery, day-ahead only",backtest,base,2025-12-19,100.54,88.221,4.005
+"Battery, day-ahead only",backtest,base,2025-12-20,25.22,12.901,4.005
+"Battery, day-ahead only",backtest,base,2025-12-21,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-12-22,19.8,7.481,4.005
+"Battery, day-ahead only",backtest,base,2025-12-23,-4.47,-16.789,4.005
+"Battery, day-ahead only",backtest,base,2025-12-24,-14.26,-26.579,4.005
+"Battery, day-ahead only",backtest,base,2025-12-25,23.73,11.411,4.005
+"Battery, day-ahead only",backtest,base,2025-12-26,6.09,-6.229,4.005
+"Battery, day-ahead only",backtest,base,2025-12-27,28.21,15.891,4.005
+"Battery, day-ahead only",backtest,base,2025-12-28,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2025-12-29,2.33,-9.989,4.005
+"Battery, day-ahead only",backtest,base,2025-12-30,9.4,-2.919,4.005
+"Battery, day-ahead only",backtest,base,2025-12-31,4.82,-7.499,4.005
+"Battery, day-ahead only",backtest,base,2026-01-01,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-01-02,101.97,89.651,4.005
+"Battery, day-ahead only",backtest,base,2026-01-03,13.41,1.091,4.005
+"Battery, day-ahead only",backtest,base,2026-01-04,12.57,0.251,4.005
+"Battery, day-ahead only",backtest,base,2026-01-05,154.15,141.831,4.005
+"Battery, day-ahead only",backtest,base,2026-01-06,48.04,35.721,4.005
+"Battery, day-ahead only",backtest,base,2026-01-07,-2.4,-14.719,4.005
+"Battery, day-ahead only",backtest,base,2026-01-08,103.8,91.481,4.005
+"Battery, day-ahead only",backtest,base,2026-01-09,15.98,3.661,4.005
+"Battery, day-ahead only",backtest,base,2026-01-10,60.06,47.741,4.005
+"Battery, day-ahead only",backtest,base,2026-01-11,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-01-12,34.11,21.791,4.005
+"Battery, day-ahead only",backtest,base,2026-01-13,39.46,27.141,4.005
+"Battery, day-ahead only",backtest,base,2026-01-14,157.23,144.911,4.005
+"Battery, day-ahead only",backtest,base,2026-01-15,47.92,35.601,4.005
+"Battery, day-ahead only",backtest,base,2026-01-16,106.57,94.251,4.005
+"Battery, day-ahead only",backtest,base,2026-01-17,1.58,-10.578,2.111
+"Battery, day-ahead only",backtest,base,2026-01-18,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-01-19,112.8,100.481,4.005
+"Battery, day-ahead only",backtest,base,2026-01-20,221.76,209.441,4.005
+"Battery, day-ahead only",backtest,base,2026-01-21,18.01,5.691,4.005
+"Battery, day-ahead only",backtest,base,2026-01-22,14.69,2.532,2.111
+"Battery, day-ahead only",backtest,base,2026-01-23,29.08,16.761,4.005
+"Battery, day-ahead only",backtest,base,2026-01-24,37.21,24.891,4.005
+"Battery, day-ahead only",backtest,base,2026-01-25,8.11,-4.03,1.9
+"Battery, day-ahead only",backtest,base,2026-01-26,90.02,77.701,4.005
+"Battery, day-ahead only",backtest,base,2026-01-27,54.55,42.231,4.005
+"Battery, day-ahead only",backtest,base,2026-01-28,72.73,60.411,4.005
+"Battery, day-ahead only",backtest,base,2026-01-29,48.94,36.621,4.005
+"Battery, day-ahead only",backtest,base,2026-01-30,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-01-31,-23.99,-36.13,1.9
+"Battery, day-ahead only",backtest,base,2026-02-01,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-02-02,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-02-03,5.61,-6.53,1.9
+"Battery, day-ahead only",backtest,base,2026-02-04,4.24,-7.918,2.111
+"Battery, day-ahead only",backtest,base,2026-02-05,54.01,41.691,4.005
+"Battery, day-ahead only",backtest,base,2026-02-06,10.23,-2.089,4.005
+"Battery, day-ahead only",backtest,base,2026-02-07,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-02-08,7.77,-4.532,3.8
+"Battery, day-ahead only",backtest,base,2026-02-09,93.46,81.141,4.005
+"Battery, day-ahead only",backtest,base,2026-02-10,20.07,7.751,4.005
+"Battery, day-ahead only",backtest,base,2026-02-11,17.41,5.091,4.005
+"Battery, day-ahead only",backtest,base,2026-02-12,15.41,3.091,4.005
+"Battery, day-ahead only",backtest,base,2026-02-13,40.79,28.471,4.005
+"Battery, day-ahead only",backtest,base,2026-02-14,22.62,10.301,4.005
+"Battery, day-ahead only",backtest,base,2026-02-15,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-02-16,42.65,30.331,4.005
+"Battery, day-ahead only",backtest,base,2026-02-17,6.99,-5.329,4.005
+"Battery, day-ahead only",backtest,base,2026-02-18,16.2,3.881,4.005
+"Battery, day-ahead only",backtest,base,2026-02-19,-5.16,-17.479,4.005
+"Battery, day-ahead only",backtest,base,2026-02-20,2.23,-9.91,1.9
+"Battery, day-ahead only",backtest,base,2026-02-21,58.78,46.461,4.005
+"Battery, day-ahead only",backtest,base,2026-02-22,29.51,17.352,2.111
+"Battery, day-ahead only",backtest,base,2026-02-23,73.52,61.201,4.005
+"Battery, day-ahead only",backtest,base,2026-02-24,96.14,83.821,4.005
+"Battery, day-ahead only",backtest,base,2026-02-25,13.41,1.091,4.005
+"Battery, day-ahead only",backtest,base,2026-02-26,34.17,21.851,4.005
+"Battery, day-ahead only",backtest,base,2026-02-27,39.77,27.451,4.005
+"Battery, day-ahead only",backtest,base,2026-02-28,-1.19,-13.509,4.005
+"Battery, day-ahead only",backtest,base,2026-03-01,127.26,114.941,4.005
+"Battery, day-ahead only",backtest,base,2026-03-02,119.41,107.091,4.005
+"Battery, day-ahead only",backtest,base,2026-03-03,204.16,191.841,4.005
+"Battery, day-ahead only",backtest,base,2026-03-04,492.14,479.821,4.005
+"Battery, day-ahead only",backtest,base,2026-03-05,184.75,172.431,4.005
+"Battery, day-ahead only",backtest,base,2026-03-06,241.88,229.561,4.005
+"Battery, day-ahead only",backtest,base,2026-03-07,136.27,123.951,4.005
+"Battery, day-ahead only",backtest,base,2026-03-08,88.18,75.861,4.005
+"Battery, day-ahead only",backtest,base,2026-03-09,284.4,272.081,4.005
+"Battery, day-ahead only",backtest,base,2026-03-10,121.67,109.351,4.005
+"Battery, day-ahead only",backtest,base,2026-03-11,131.15,118.831,4.005
+"Battery, day-ahead only",backtest,base,2026-03-12,117.92,105.601,4.005
+"Battery, day-ahead only",backtest,base,2026-03-13,213.01,200.691,4.005
+"Battery, day-ahead only",backtest,base,2026-03-14,55.65,43.331,4.005
+"Battery, day-ahead only",backtest,base,2026-03-15,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-03-16,232.77,220.451,4.005
+"Battery, day-ahead only",backtest,base,2026-03-17,35.15,22.831,4.005
+"Battery, day-ahead only",backtest,base,2026-03-18,285.08,272.761,4.005
+"Battery, day-ahead only",backtest,base,2026-03-19,319.59,307.271,4.005
+"Battery, day-ahead only",backtest,base,2026-03-20,219.26,206.941,4.005
+"Battery, day-ahead only",backtest,base,2026-03-21,225.25,212.931,4.005
+"Battery, day-ahead only",backtest,base,2026-03-22,291.47,279.151,4.005
+"Battery, day-ahead only",backtest,base,2026-03-23,304.53,292.211,4.005
+"Battery, day-ahead only",backtest,base,2026-03-24,181.31,168.991,4.005
+"Battery, day-ahead only",backtest,base,2026-03-25,112.97,100.651,4.005
+"Battery, day-ahead only",backtest,base,2026-03-26,213.76,201.441,4.005
+"Battery, day-ahead only",backtest,base,2026-03-27,83.99,71.671,4.005
+"Battery, day-ahead only",backtest,base,2026-03-28,216.75,204.431,4.005
+"Battery, day-ahead only",backtest,base,2026-03-29,117.65,105.331,4.005
+"Battery, day-ahead only",backtest,base,2026-03-30,168.46,156.141,4.005
+"Battery, day-ahead only",backtest,base,2026-03-31,176.83,164.511,4.005
+"Battery, day-ahead only",backtest,base,2026-04-01,105.66,93.341,4.005
+"Battery, day-ahead only",backtest,base,2026-04-02,71.17,58.851,4.005
+"Battery, day-ahead only",backtest,base,2026-04-03,114.1,101.781,4.005
+"Battery, day-ahead only",backtest,base,2026-04-04,200.99,188.671,4.005
+"Battery, day-ahead only",backtest,base,2026-04-05,59.5,47.181,4.005
+"Battery, day-ahead only",backtest,base,2026-04-06,186.08,173.761,4.005
+"Battery, day-ahead only",backtest,base,2026-04-07,300.35,288.031,4.005
+"Battery, day-ahead only",backtest,base,2026-04-08,197.31,184.991,4.005
+"Battery, day-ahead only",backtest,base,2026-04-09,165.97,153.651,4.005
+"Battery, day-ahead only",backtest,base,2026-04-10,204.77,192.451,4.005
+"Battery, day-ahead only",backtest,base,2026-04-11,113.07,100.751,4.005
+"Battery, day-ahead only",backtest,base,2026-04-12,216.57,204.251,4.005
+"Battery, day-ahead only",backtest,base,2026-04-13,22.61,10.291,4.005
+"Battery, day-ahead only",backtest,base,2026-04-14,159.96,147.641,4.005
+"Battery, day-ahead only",backtest,base,2026-04-15,172.54,160.221,4.005
+"Battery, day-ahead only",backtest,base,2026-04-16,186.44,174.121,4.005
+"Battery, day-ahead only",backtest,base,2026-04-17,154.2,141.881,4.005
+"Battery, day-ahead only",backtest,base,2026-04-18,154.23,141.911,4.005
+"Battery, day-ahead only",backtest,base,2026-04-19,145.05,132.731,4.005
+"Battery, day-ahead only",backtest,base,2026-04-20,119.79,107.471,4.005
+"Battery, day-ahead only",backtest,base,2026-04-21,213.49,201.171,4.005
+"Battery, day-ahead only",backtest,base,2026-04-22,223.86,211.541,4.005
+"Battery, day-ahead only",backtest,base,2026-04-23,184.85,172.531,4.005
+"Battery, day-ahead only",backtest,base,2026-04-24,203.35,191.031,4.005
+"Battery, day-ahead only",backtest,base,2026-04-25,149.48,137.161,4.005
+"Battery, day-ahead only",backtest,base,2026-04-26,245.61,233.291,4.005
+"Battery, day-ahead only",backtest,base,2026-04-27,270.67,258.351,4.005
+"Battery, day-ahead only",backtest,base,2026-04-28,168.75,156.431,4.005
+"Battery, day-ahead only",backtest,base,2026-04-29,240.23,227.911,4.005
+"Battery, day-ahead only",backtest,base,2026-04-30,295.38,283.061,4.005
+"Battery, day-ahead only",backtest,base,2026-05-01,284.92,272.601,4.005
+"Battery, day-ahead only",backtest,base,2026-05-02,308.15,295.831,4.005
+"Battery, day-ahead only",backtest,base,2026-05-03,147.36,135.041,4.005
+"Battery, day-ahead only",backtest,base,2026-05-04,204.34,192.021,4.005
+"Battery, day-ahead only",backtest,base,2026-05-05,61.43,49.111,4.005
+"Battery, day-ahead only",backtest,base,2026-05-06,65.99,53.671,4.005
+"Battery, day-ahead only",backtest,base,2026-05-07,130.5,118.181,4.005
+"Battery, day-ahead only",backtest,base,2026-05-08,85.02,72.701,4.005
+"Battery, day-ahead only",backtest,base,2026-05-09,231.87,219.551,4.005
+"Battery, day-ahead only",backtest,base,2026-05-10,195.04,182.721,4.005
+"Battery, day-ahead only",backtest,base,2026-05-11,-4.4,-16.719,4.005
+"Battery, day-ahead only",backtest,base,2026-05-12,157.16,144.841,4.005
+"Battery, day-ahead only",backtest,base,2026-05-13,108.4,96.081,4.005
+"Battery, day-ahead only",backtest,base,2026-05-14,234.33,222.011,4.005
+"Battery, day-ahead only",backtest,base,2026-05-15,155.87,143.551,4.005
+"Battery, day-ahead only",backtest,base,2026-05-16,204.45,192.131,4.005
+"Battery, day-ahead only",backtest,base,2026-05-17,247.21,234.891,4.005
+"Battery, day-ahead only",backtest,base,2026-05-18,203.06,190.741,4.005
+"Battery, day-ahead only",backtest,base,2026-05-19,126.54,114.221,4.005
+"Battery, day-ahead only",backtest,base,2026-05-20,190.83,178.511,4.005
+"Battery, day-ahead only",backtest,base,2026-05-21,311.07,298.751,4.005
+"Battery, day-ahead only",backtest,base,2026-05-22,341.09,328.771,4.005
+"Battery, day-ahead only",backtest,base,2026-05-23,291.96,279.641,4.005
+"Battery, day-ahead only",backtest,base,2026-05-24,307.52,295.201,4.005
+"Battery, day-ahead only",backtest,base,2026-05-25,321.11,308.791,4.005
+"Battery, day-ahead only",backtest,base,2026-05-26,229.44,217.121,4.005
+"Battery, day-ahead only",backtest,base,2026-05-27,230.38,218.061,4.005
+"Battery, day-ahead only",backtest,base,2026-05-28,685.26,672.941,4.005
+"Battery, day-ahead only",backtest,base,2026-05-29,364.01,351.691,4.005
+"Battery, day-ahead only",backtest,base,2026-05-30,265.96,253.641,4.005
+"Battery, day-ahead only",backtest,base,2026-05-31,216.8,204.481,4.005
+"Battery, day-ahead only",backtest,base,2026-06-01,423.79,411.471,4.005
+"Battery, day-ahead only",backtest,base,2026-06-02,87.51,75.191,4.005
+"Battery, day-ahead only",backtest,base,2026-06-03,129.55,117.231,4.005
+"Battery, day-ahead only",backtest,base,2026-06-04,162.06,149.741,4.005
+"Battery, day-ahead only",backtest,base,2026-06-05,246.35,234.031,4.005
+"Battery, day-ahead only",backtest,base,2026-06-06,205.57,193.251,4.005
+"Battery, day-ahead only",backtest,base,2026-06-07,256.4,244.081,4.005
+"Battery, day-ahead only",backtest,base,2026-06-08,178.18,165.861,4.005
+"Battery, day-ahead only",backtest,base,2026-06-09,243.47,231.151,4.005
+"Battery, day-ahead only",backtest,base,2026-06-10,200.09,187.771,4.005
+"Battery, day-ahead only",backtest,base,2026-06-11,173.25,160.931,4.005
+"Battery, day-ahead only",backtest,base,2026-06-12,57.09,44.771,4.005
+"Battery, day-ahead only",backtest,base,2026-06-13,154.4,142.081,4.005
+"Battery, day-ahead only",backtest,base,2026-06-14,126.91,114.591,4.005
+"Battery, day-ahead only",backtest,base,2026-06-15,251.92,239.601,4.005
+"Battery, day-ahead only",backtest,base,2026-06-16,184.68,172.361,4.005
+"Battery, day-ahead only",backtest,base,2026-06-17,124.09,111.771,4.005
+"Battery, day-ahead only",backtest,base,2026-06-18,766.63,754.311,4.005
+"Battery, day-ahead only",backtest,base,2026-06-19,308.29,295.971,4.005
+"Battery, day-ahead only",backtest,base,2026-06-20,305.75,293.431,4.005
+"Battery, day-ahead only",backtest,base,2026-06-21,246.5,234.181,4.005
+"Battery, day-ahead only",backtest,base,2026-06-22,384.28,371.961,4.005
+"Battery, day-ahead only",backtest,base,2026-06-23,886.25,873.931,4.005
+"Battery, day-ahead only",backtest,base,2026-06-24,1132.52,1120.201,4.005
+"Battery, day-ahead only",backtest,base,2026-06-25,368.83,356.511,4.005
+"Battery, day-ahead only",backtest,base,2026-06-26,512.2,499.881,4.005
+"Battery, day-ahead only",backtest,base,2026-06-27,381.82,369.501,4.005
+"Battery, day-ahead only",backtest,base,2026-06-28,258.16,245.841,4.005
+"Battery, day-ahead only",backtest,base,2026-06-29,365.41,353.091,4.005
+"Battery, day-ahead only",backtest,base,2026-06-30,655.62,643.301,4.005
+"Battery, day-ahead only",backtest,base,2026-07-01,202.46,190.141,4.005
+"Battery, day-ahead only",backtest,base,2026-07-02,46.02,33.701,4.005
+"Battery, day-ahead only",backtest,base,2026-07-03,81.83,69.511,4.005
+"Battery, day-ahead only",backtest,base,2026-07-04,197.08,184.761,4.005
+"Battery, day-ahead only",backtest,base,2026-07-05,150.13,137.811,4.005
+"Battery, day-ahead only",backtest,base,2026-07-06,160.97,148.651,4.005
+"Battery, day-ahead only",backtest,base,2026-07-07,123.57,111.251,4.005
+"Battery, day-ahead only",backtest,base,2026-07-08,227.11,214.791,4.005
+"Battery, day-ahead only",backtest,base,2026-07-09,268.85,256.531,4.005
+"Battery, day-ahead only",backtest,base,2026-07-10,221.94,209.621,4.005
+"Battery, day-ahead only",backtest,base,2026-07-11,242.92,230.601,4.005
+"Battery, day-ahead only",backtest,base,2026-07-12,237.27,224.951,4.005
+"Battery, day-ahead only",backtest,base,2026-07-13,183.58,171.261,4.005
+"Battery, day-ahead only",backtest,base,2026-07-14,187.95,175.631,4.005
+"Battery, day-ahead only",backtest,base,2026-07-15,219.26,206.941,4.005
+"Battery, day-ahead only",backtest,base,2026-07-16,307.27,294.951,4.005
+"Battery, day-ahead only",backtest,base,2026-07-17,64.29,51.971,4.005
+"Battery, day-ahead only",backtest,base,2026-07-18,228.95,216.631,4.005
+"Battery, day-ahead only",backtest,base,2026-07-19,236.02,223.701,4.005
+"Battery, day-ahead only",backtest,base,2026-07-20,290.17,277.851,4.005
+"Battery, day-ahead only",backtest,base,2026-07-21,276.87,264.551,4.005
+"Battery, day-ahead only",backtest,base,2026-07-22,226.1,213.781,4.005
+"Battery, day-ahead only",backtest,base,2026-07-23,300.14,287.821,4.005
+"Battery, day-ahead only",backtest,base,2026-07-24,307.12,294.801,4.005
+"Battery, day-ahead only",backtest,base,2026-07-25,300.54,288.221,4.005
+"Battery, day-ahead only",backtest,base,2026-07-26,253.96,241.641,4.005
+"Battery, day-ahead only",backtest,base,2026-07-27,242.55,230.231,4.005
+"Battery, day-ahead only",backtest,base,2026-07-28,362.34,350.021,4.005
+"Battery, day-ahead only",backtest,base,2026-07-29,420.56,408.241,4.005
+"Battery, day-ahead only",backtest,base,2026-07-30,293.72,281.401,4.005
+"Battery, day-ahead only",backtest,base,2026-07-31,144.56,132.241,4.005
+"Battery, day-ahead only",backtest,base,2026-08-01,293.41,281.091,4.005
+"Battery, day-ahead only",backtest,base,2026-08-02,300.64,288.321,4.005
+"Battery, day-ahead only",backtest,base,2026-08-03,267.29,254.971,4.005
+"Battery, day-ahead only",backtest,base,2026-08-04,230.76,218.441,4.005
+"Battery, day-ahead only",backtest,base,2026-08-05,280.74,268.421,4.005
+"Battery, day-ahead only",backtest,base,2026-08-06,211.4,199.081,4.005
+"Battery, day-ahead only",backtest,base,2026-08-07,289.78,277.461,4.005
+"Battery, day-ahead only",backtest,base,2026-08-08,305.71,293.391,4.005
+"Battery, day-ahead only",backtest,base,2026-08-09,293.71,281.391,4.005
+"Battery, day-ahead only",backtest,base,2026-08-10,189.04,176.721,4.005
+"Battery, day-ahead only",backtest,base,2026-08-11,329.58,317.261,4.005
+"Battery, day-ahead only",backtest,base,2026-08-12,498.98,486.661,4.005
+"Battery, day-ahead only",backtest,base,2026-08-13,519.39,507.071,4.005
+"Battery, day-ahead only",backtest,base,2026-08-14,411.55,399.231,4.005
+"Battery, day-ahead only",backtest,base,2026-08-15,300.83,288.511,4.005
+"Battery, day-ahead only",backtest,base,2026-08-16,281.71,269.391,4.005
+"Battery, day-ahead only",backtest,base,2026-08-17,57.31,44.991,4.005
+"Battery, day-ahead only",backtest,base,2026-08-18,59.05,46.731,4.005
+"Battery, day-ahead only",backtest,base,2026-08-19,84.48,72.161,4.005
+"Battery, day-ahead only",backtest,base,2026-08-20,159.19,146.871,4.005
+"Battery, day-ahead only",backtest,base,2026-08-21,56.14,43.821,4.005
+"Battery, day-ahead only",backtest,base,2026-08-22,206.57,194.251,4.005
+"Battery, day-ahead only",backtest,base,2026-08-23,304.6,292.281,4.005
+"Battery, day-ahead only",backtest,base,2026-08-24,257.99,245.671,4.005
+"Battery, day-ahead only",backtest,base,2026-08-25,220.07,207.751,4.005
+"Battery, day-ahead only",backtest,base,2026-08-26,165.58,153.261,4.005
+"Battery, day-ahead only",backtest,base,2026-08-27,243.81,231.491,4.005
+"Battery, day-ahead only",backtest,base,2026-08-28,25.26,12.941,4.005
+"Battery, day-ahead only",backtest,base,2026-08-29,314.46,302.141,4.005
+"Battery, day-ahead only",backtest,base,2026-08-30,291.07,278.751,4.005
+"Battery, day-ahead only",backtest,base,2026-08-31,274.08,261.761,4.005
+"Battery, day-ahead only",backtest,base,2026-09-01,263.41,251.091,4.005
+"Battery, day-ahead only",backtest,base,2026-09-02,220.11,207.791,4.005
+"Battery, day-ahead only",backtest,base,2026-09-03,178.76,166.441,4.005
+"Battery, day-ahead only",backtest,base,2026-09-04,72.56,60.241,4.005
+"Battery, day-ahead only",backtest,base,2026-09-05,109.4,97.081,4.005
+"Battery, day-ahead only",backtest,base,2026-09-06,387.55,375.231,4.005
+"Battery, day-ahead only",backtest,base,2026-09-07,329.44,317.121,4.005
+"Battery, day-ahead only",backtest,base,2026-09-08,423.16,410.841,4.005
+"Battery, day-ahead only",backtest,base,2026-09-09,124.94,112.621,4.005
+"Battery, day-ahead only",backtest,base,2026-09-10,667.59,655.271,4.005
+"Battery, day-ahead only",backtest,base,2026-09-11,234.86,222.541,4.005
+"Battery, day-ahead only",backtest,base,2026-09-12,343.86,331.541,4.005
+"Battery, day-ahead only",backtest,base,2026-09-13,177.26,164.941,4.005
+"Battery, day-ahead only",backtest,base,2026-09-14,723.44,711.121,4.005
+"Battery, day-ahead only",backtest,base,2026-09-15,344.19,331.871,4.005
+"Battery, day-ahead only",backtest,base,2026-09-16,203.4,191.081,4.005
+"Battery, day-ahead only",backtest,base,2026-09-17,305.3,292.981,4.005
+"Battery, day-ahead only",backtest,base,2026-09-18,232.05,219.731,4.005
+"Battery, day-ahead only",backtest,base,2026-09-19,106.49,94.171,4.005
+"Battery, day-ahead only",backtest,base,2026-09-20,41.1,28.781,4.005
+"Battery, day-ahead only",backtest,base,2026-09-21,391.89,379.571,4.005
+"Battery, day-ahead only",backtest,base,2026-09-22,653.81,641.491,4.005
+"Battery, day-ahead only",backtest,base,2026-09-23,172.19,159.871,4.005
+"Battery, day-ahead only",backtest,base,2026-09-24,269.92,257.601,4.005
+"Battery, day-ahead only",backtest,base,2026-09-25,291.39,279.071,4.005
+"Battery, day-ahead only",backtest,base,2026-09-26,369.55,357.231,4.005
+"Battery, day-ahead only",backtest,base,2026-09-27,273.4,261.081,4.005
+"Battery, day-ahead only",backtest,base,2026-09-28,299.78,287.461,4.005
+"Battery, day-ahead only",backtest,base,2026-09-29,160.06,147.741,4.005
+"Battery, day-ahead only",backtest,base,2026-09-30,312.05,299.731,4.005
+"Battery, day-ahead only",backtest,base,2026-10-01,195.7,183.381,4.005
+"Battery, day-ahead only",backtest,base,2026-10-02,222.81,210.491,4.005
+"Battery, day-ahead only",backtest,base,2026-10-03,267.13,254.811,4.005
+"Battery, day-ahead only",backtest,base,2026-10-04,283.46,271.141,4.005
+"Battery, day-ahead only",backtest,base,2026-10-05,285.88,273.561,4.005
+"Battery, day-ahead only",backtest,base,2026-10-06,360.0,347.681,4.005
+"Battery, day-ahead only",backtest,base,2026-10-07,134.5,122.181,4.005
+"Battery, day-ahead only",backtest,base,2026-10-08,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,base,2026-10-09,77.03,64.711,4.005
+"Battery, day-ahead only",backtest,base,2026-10-10,252.2,239.881,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-18,78.75,66.431,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-19,27.68,15.361,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-20,81.14,68.821,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-21,201.71,189.391,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-22,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-11-23,-12.42,-24.739,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-24,190.04,177.721,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-25,420.24,407.921,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-26,274.64,262.321,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-27,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-11-28,23.32,11.001,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-29,17.27,4.951,4.005
+"Battery, day-ahead only",backtest,limit,2025-11-30,-21.73,-34.049,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-01,-8.3,-20.619,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-02,110.35,98.031,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-03,195.6,183.281,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-04,43.92,31.601,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-05,92.43,80.111,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-06,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-12-07,26.92,14.601,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-08,55.77,43.451,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-09,19.35,7.031,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-10,35.12,22.801,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-11,33.38,21.061,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-12,48.26,35.941,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-13,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-12-14,-21.54,-33.842,3.8
+"Battery, day-ahead only",backtest,limit,2025-12-15,82.36,70.041,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-16,87.08,74.761,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-17,28.17,15.851,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-18,52.78,40.461,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-19,100.54,88.221,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-20,25.22,12.901,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-21,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-12-22,19.8,7.481,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-23,-4.47,-16.789,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-24,-14.26,-26.579,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-25,23.73,11.411,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-26,6.09,-6.229,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-27,28.21,15.891,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-28,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2025-12-29,2.33,-9.989,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-30,9.4,-2.919,4.005
+"Battery, day-ahead only",backtest,limit,2025-12-31,4.82,-7.499,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-01,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-01-02,101.97,89.651,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-03,13.41,1.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-04,12.57,0.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-05,154.15,141.831,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-06,48.04,35.721,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-07,-2.4,-14.719,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-08,103.8,91.481,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-09,15.98,3.661,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-10,60.06,47.741,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-11,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-01-12,34.11,21.791,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-13,39.46,27.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-14,157.23,144.911,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-15,47.92,35.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-16,106.57,94.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-17,1.58,-10.578,2.111
+"Battery, day-ahead only",backtest,limit,2026-01-18,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-01-19,112.8,100.481,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-20,221.76,209.441,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-21,18.01,5.691,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-22,14.69,2.532,2.111
+"Battery, day-ahead only",backtest,limit,2026-01-23,29.08,16.761,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-24,37.21,24.891,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-25,8.11,-4.03,1.9
+"Battery, day-ahead only",backtest,limit,2026-01-26,90.02,77.701,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-27,54.55,42.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-28,72.73,60.411,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-29,48.94,36.621,4.005
+"Battery, day-ahead only",backtest,limit,2026-01-30,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-01-31,-23.99,-36.13,1.9
+"Battery, day-ahead only",backtest,limit,2026-02-01,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-02-02,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-02-03,5.61,-6.53,1.9
+"Battery, day-ahead only",backtest,limit,2026-02-04,4.24,-7.918,2.111
+"Battery, day-ahead only",backtest,limit,2026-02-05,54.01,41.691,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-06,10.23,-2.089,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-07,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-02-08,7.77,-4.532,3.8
+"Battery, day-ahead only",backtest,limit,2026-02-09,93.46,81.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-10,20.07,7.751,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-11,17.41,5.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-12,15.41,3.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-13,40.79,28.471,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-14,22.62,10.301,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-15,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-02-16,42.65,30.331,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-17,6.99,-5.329,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-18,16.2,3.881,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-19,-5.16,-17.479,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-20,2.23,-9.91,1.9
+"Battery, day-ahead only",backtest,limit,2026-02-21,58.78,46.461,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-22,29.51,17.352,2.111
+"Battery, day-ahead only",backtest,limit,2026-02-23,73.52,61.201,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-24,96.14,83.821,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-25,13.41,1.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-26,34.17,21.851,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-27,39.77,27.451,4.005
+"Battery, day-ahead only",backtest,limit,2026-02-28,-1.19,-13.509,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-01,127.26,114.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-02,119.41,107.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-03,204.16,191.841,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-04,492.14,479.821,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-05,184.75,172.431,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-06,241.88,229.561,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-07,136.27,123.951,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-08,88.18,75.861,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-09,284.4,272.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-10,121.67,109.351,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-11,131.15,118.831,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-12,117.92,105.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-13,213.01,200.691,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-14,55.65,43.331,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-15,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-03-16,232.77,220.451,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-17,35.15,22.831,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-18,285.08,272.761,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-19,319.59,307.271,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-20,219.26,206.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-21,225.25,212.931,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-22,291.47,279.151,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-23,304.53,292.211,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-24,181.31,168.991,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-25,112.97,100.651,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-26,213.76,201.441,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-27,83.99,71.671,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-28,216.75,204.431,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-29,117.65,105.331,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-30,168.46,156.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-03-31,176.83,164.511,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-01,105.66,93.341,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-02,71.17,58.851,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-03,114.1,101.781,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-04,200.99,188.671,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-05,59.5,47.181,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-06,186.08,173.761,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-07,300.35,288.031,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-08,197.31,184.991,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-09,165.97,153.651,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-10,204.77,192.451,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-11,113.07,100.751,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-12,216.57,204.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-13,22.61,10.291,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-14,159.96,147.641,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-15,172.54,160.221,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-16,186.44,174.121,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-17,154.2,141.881,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-18,154.23,141.911,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-19,145.05,132.731,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-20,119.79,107.471,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-21,213.49,201.171,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-22,223.86,211.541,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-23,184.85,172.531,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-24,203.35,191.031,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-25,149.48,137.161,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-26,245.61,233.291,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-27,270.67,258.351,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-28,168.75,156.431,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-29,240.23,227.911,4.005
+"Battery, day-ahead only",backtest,limit,2026-04-30,295.38,283.061,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-01,284.92,272.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-02,308.15,295.831,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-03,147.36,135.041,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-04,204.34,192.021,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-05,61.43,49.111,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-06,65.99,53.671,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-07,130.5,118.181,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-08,85.02,72.701,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-09,231.87,219.551,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-10,195.04,182.721,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-11,-4.4,-16.719,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-12,157.16,144.841,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-13,108.4,96.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-14,234.33,222.011,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-15,155.87,143.551,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-16,204.45,192.131,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-17,247.21,234.891,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-18,203.06,190.741,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-19,126.54,114.221,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-20,190.83,178.511,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-21,311.07,298.751,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-22,341.09,328.771,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-23,291.96,279.641,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-24,307.52,295.201,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-25,321.11,308.791,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-26,229.44,217.121,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-27,230.38,218.061,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-28,685.26,672.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-29,364.01,351.691,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-30,265.96,253.641,4.005
+"Battery, day-ahead only",backtest,limit,2026-05-31,216.8,204.481,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-01,423.79,411.471,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-02,87.51,75.191,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-03,129.55,117.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-04,162.06,149.741,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-05,246.35,234.031,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-06,205.57,193.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-07,256.4,244.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-08,178.18,165.861,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-09,243.47,231.151,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-10,200.09,187.771,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-11,173.25,160.931,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-12,57.09,44.771,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-13,154.4,142.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-14,126.91,114.591,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-15,251.92,239.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-16,184.68,172.361,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-17,124.09,111.771,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-18,766.63,754.311,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-19,308.29,295.971,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-20,305.75,293.431,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-21,246.5,234.181,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-22,384.28,371.961,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-23,886.25,873.931,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-24,1132.52,1120.201,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-25,368.83,356.511,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-26,512.2,499.881,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-27,381.82,369.501,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-28,258.16,245.841,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-29,365.41,353.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-06-30,655.62,643.301,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-01,202.46,190.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-02,46.02,33.701,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-03,81.83,69.511,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-04,197.08,184.761,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-05,150.13,137.811,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-06,160.97,148.651,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-07,123.57,111.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-08,227.11,214.791,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-09,268.85,256.531,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-10,221.94,209.621,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-11,242.92,230.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-12,237.27,224.951,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-13,183.58,171.261,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-14,187.95,175.631,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-15,219.26,206.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-16,307.27,294.951,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-17,64.29,51.971,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-18,228.95,216.631,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-19,236.02,223.701,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-20,290.17,277.851,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-21,276.87,264.551,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-22,226.1,213.781,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-23,300.14,287.821,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-24,307.12,294.801,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-25,300.54,288.221,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-26,253.96,241.641,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-27,242.55,230.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-28,362.34,350.021,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-29,420.56,408.241,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-30,293.72,281.401,4.005
+"Battery, day-ahead only",backtest,limit,2026-07-31,144.56,132.241,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-01,293.41,281.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-02,300.64,288.321,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-03,267.29,254.971,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-04,230.76,218.441,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-05,280.74,268.421,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-06,211.4,199.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-07,289.78,277.461,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-08,305.71,293.391,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-09,293.71,281.391,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-10,189.04,176.721,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-11,329.58,317.261,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-12,498.98,486.661,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-13,519.39,507.071,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-14,411.55,399.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-15,300.83,288.511,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-16,281.71,269.391,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-17,57.31,44.991,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-18,59.05,46.731,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-19,84.48,72.161,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-20,159.19,146.871,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-21,56.14,43.821,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-22,206.57,194.251,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-23,304.6,292.281,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-24,257.99,245.671,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-25,220.07,207.751,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-26,165.58,153.261,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-27,243.81,231.491,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-28,25.26,12.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-29,314.46,302.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-30,291.07,278.751,4.005
+"Battery, day-ahead only",backtest,limit,2026-08-31,274.08,261.761,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-01,263.41,251.091,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-02,220.11,207.791,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-03,178.76,166.441,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-04,72.56,60.241,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-05,109.4,97.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-06,387.55,375.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-07,329.44,317.121,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-08,423.16,410.841,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-09,124.94,112.621,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-10,667.59,655.271,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-11,234.86,222.541,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-12,343.86,331.541,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-13,177.26,164.941,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-14,723.44,711.121,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-15,344.19,331.871,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-16,203.4,191.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-17,305.3,292.981,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-18,232.05,219.731,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-19,106.49,94.171,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-20,41.1,28.781,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-21,391.89,379.571,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-22,653.81,641.491,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-23,172.19,159.871,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-24,269.92,257.601,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-25,291.39,279.071,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-26,369.55,357.231,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-27,273.4,261.081,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-28,299.78,287.461,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-29,160.06,147.741,4.005
+"Battery, day-ahead only",backtest,limit,2026-09-30,312.05,299.731,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-01,195.7,183.381,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-02,222.81,210.491,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-03,267.13,254.811,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-04,283.46,271.141,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-05,285.88,273.561,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-06,360.0,347.681,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-07,134.5,122.181,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-08,0.0,-11.979,0.0
+"Battery, day-ahead only",backtest,limit,2026-10-09,77.03,64.711,4.005
+"Battery, day-ahead only",backtest,limit,2026-10-10,252.2,239.881,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-18,78.75,66.352,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-19,27.68,15.282,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-20,81.14,68.742,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-21,201.71,189.312,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-22,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-11-23,-12.42,-24.818,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-24,190.04,177.642,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-25,420.24,407.842,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-26,274.64,262.242,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-27,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-11-28,23.32,10.922,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-29,17.27,4.872,4.005
+"Battery, day-ahead only",backtest,sized,2025-11-30,-21.73,-34.128,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-01,-8.3,-20.698,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-02,110.35,97.952,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-03,195.6,183.202,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-04,43.92,31.522,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-05,92.43,80.032,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-06,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-12-07,26.92,14.522,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-08,55.77,43.372,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-09,19.35,6.952,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-10,35.12,22.722,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-11,33.38,20.982,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-12,48.26,35.862,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-13,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-12-14,-21.54,-33.921,3.8
+"Battery, day-ahead only",backtest,sized,2025-12-15,82.36,69.962,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-16,87.08,74.682,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-17,28.17,15.772,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-18,52.78,40.382,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-19,100.54,88.142,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-20,21.92,9.566,3.481
+"Battery, day-ahead only",backtest,sized,2025-12-21,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-12-22,19.8,7.402,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-23,-4.47,-16.868,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-24,-12.551,-24.909,3.525
+"Battery, day-ahead only",backtest,sized,2025-12-25,23.73,11.332,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-26,5.352,-7.005,3.52
+"Battery, day-ahead only",backtest,sized,2025-12-27,14.92,2.682,2.118
+"Battery, day-ahead only",backtest,sized,2025-12-28,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2025-12-29,2.33,-10.068,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-30,9.4,-2.998,4.005
+"Battery, day-ahead only",backtest,sized,2025-12-31,4.82,-7.578,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-01,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-01-02,101.97,89.572,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-03,13.41,1.012,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-04,11.275,-1.089,3.592
+"Battery, day-ahead only",backtest,sized,2026-01-05,145.537,133.158,3.781
+"Battery, day-ahead only",backtest,sized,2026-01-06,48.04,35.642,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-07,-2.4,-14.798,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-08,92.221,79.861,3.558
+"Battery, day-ahead only",backtest,sized,2026-01-09,15.98,3.582,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-10,34.134,21.883,2.276
+"Battery, day-ahead only",backtest,sized,2026-01-11,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-01-12,27.54,15.207,3.234
+"Battery, day-ahead only",backtest,sized,2026-01-13,39.46,27.062,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-14,138.41,126.052,3.526
+"Battery, day-ahead only",backtest,sized,2026-01-15,47.92,35.522,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-16,93.448,81.092,3.512
+"Battery, day-ahead only",backtest,sized,2026-01-17,1.273,-10.929,1.701
+"Battery, day-ahead only",backtest,sized,2026-01-18,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-01-19,86.771,74.452,3.081
+"Battery, day-ahead only",backtest,sized,2026-01-20,221.76,209.362,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-21,18.01,5.612,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-22,14.69,2.453,2.111
+"Battery, day-ahead only",backtest,sized,2026-01-23,29.08,16.682,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-24,31.002,18.66,3.337
+"Battery, day-ahead only",backtest,sized,2026-01-25,6.644,-5.546,1.557
+"Battery, day-ahead only",backtest,sized,2026-01-26,70.661,58.336,3.144
+"Battery, day-ahead only",backtest,sized,2026-01-27,54.55,42.152,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-28,72.73,60.332,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-29,48.94,36.542,4.005
+"Battery, day-ahead only",backtest,sized,2026-01-30,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-01-31,-19.261,-31.449,1.525
+"Battery, day-ahead only",backtest,sized,2026-02-01,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-02-02,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-02-03,5.61,-6.609,1.9
+"Battery, day-ahead only",backtest,sized,2026-02-04,4.24,-7.997,2.111
+"Battery, day-ahead only",backtest,sized,2026-02-05,49.588,37.218,3.677
+"Battery, day-ahead only",backtest,sized,2026-02-06,9.773,-2.61,3.826
+"Battery, day-ahead only",backtest,sized,2026-02-07,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-02-08,7.136,-5.218,3.49
+"Battery, day-ahead only",backtest,sized,2026-02-09,81.748,69.392,3.503
+"Battery, day-ahead only",backtest,sized,2026-02-10,20.07,7.672,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-11,17.41,5.012,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-12,14.988,2.599,3.895
+"Battery, day-ahead only",backtest,sized,2026-02-13,36.168,23.808,3.551
+"Battery, day-ahead only",backtest,sized,2026-02-14,20.996,8.622,3.717
+"Battery, day-ahead only",backtest,sized,2026-02-15,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-02-16,42.65,30.252,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-17,6.99,-5.408,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-18,15.845,3.454,3.917
+"Battery, day-ahead only",backtest,sized,2026-02-19,-5.16,-17.558,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-20,2.23,-9.989,1.9
+"Battery, day-ahead only",backtest,sized,2026-02-21,54.051,41.68,3.683
+"Battery, day-ahead only",backtest,sized,2026-02-22,27.285,15.062,1.952
+"Battery, day-ahead only",backtest,sized,2026-02-23,70.805,58.42,3.857
+"Battery, day-ahead only",backtest,sized,2026-02-24,96.14,83.742,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-25,13.41,1.012,4.005
+"Battery, day-ahead only",backtest,sized,2026-02-26,27.939,15.603,3.275
+"Battery, day-ahead only",backtest,sized,2026-02-27,20.487,8.254,2.063
+"Battery, day-ahead only",backtest,sized,2026-02-28,-1.017,-13.366,3.423
+"Battery, day-ahead only",backtest,sized,2026-03-01,76.121,63.859,2.396
+"Battery, day-ahead only",backtest,sized,2026-03-02,72.048,59.784,2.416
+"Battery, day-ahead only",backtest,sized,2026-03-03,122.819,110.556,2.409
+"Battery, day-ahead only",backtest,sized,2026-03-04,299.87,287.605,2.44
+"Battery, day-ahead only",backtest,sized,2026-03-05,124.008,111.722,2.688
+"Battery, day-ahead only",backtest,sized,2026-03-06,116.465,104.243,1.928
+"Battery, day-ahead only",backtest,sized,2026-03-07,67.742,55.515,1.991
+"Battery, day-ahead only",backtest,sized,2026-03-08,45.013,32.782,2.044
+"Battery, day-ahead only",backtest,sized,2026-03-09,148.279,136.044,2.088
+"Battery, day-ahead only",backtest,sized,2026-03-10,64.388,52.15,2.119
+"Battery, day-ahead only",backtest,sized,2026-03-11,96.166,83.859,2.937
+"Battery, day-ahead only",backtest,sized,2026-03-12,63.628,51.386,2.161
+"Battery, day-ahead only",backtest,sized,2026-03-13,98.961,86.745,1.861
+"Battery, day-ahead only",backtest,sized,2026-03-14,29.223,16.987,2.103
+"Battery, day-ahead only",backtest,sized,2026-03-15,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-03-16,184.737,172.409,3.179
+"Battery, day-ahead only",backtest,sized,2026-03-17,23.681,11.393,2.698
+"Battery, day-ahead only",backtest,sized,2026-03-18,139.513,127.289,1.96
+"Battery, day-ahead only",backtest,sized,2026-03-19,150.674,138.456,1.888
+"Battery, day-ahead only",backtest,sized,2026-03-20,104.539,92.319,1.91
+"Battery, day-ahead only",backtest,sized,2026-03-21,107.714,95.494,1.915
+"Battery, day-ahead only",backtest,sized,2026-03-22,142.003,129.779,1.951
+"Battery, day-ahead only",backtest,sized,2026-03-23,150.542,138.316,1.98
+"Battery, day-ahead only",backtest,sized,2026-03-24,128.993,116.693,2.849
+"Battery, day-ahead only",backtest,sized,2026-03-25,64.378,52.126,2.282
+"Battery, day-ahead only",backtest,sized,2026-03-26,102.131,89.911,1.914
+"Battery, day-ahead only",backtest,sized,2026-03-27,44.421,32.184,2.118
+"Battery, day-ahead only",backtest,sized,2026-03-28,110.896,98.664,2.049
+"Battery, day-ahead only",backtest,sized,2026-03-29,64.034,51.791,2.18
+"Battery, day-ahead only",backtest,sized,2026-03-30,128.63,116.313,3.058
+"Battery, day-ahead only",backtest,sized,2026-03-31,97.468,85.222,2.208
+"Battery, day-ahead only",backtest,sized,2026-04-01,61.699,49.442,2.339
+"Battery, day-ahead only",backtest,sized,2026-04-02,42.936,30.673,2.416
+"Battery, day-ahead only",backtest,sized,2026-04-03,72.37,60.097,2.54
+"Battery, day-ahead only",backtest,sized,2026-04-04,131.029,118.749,2.611
+"Battery, day-ahead only",backtest,sized,2026-04-05,35.353,23.093,2.38
+"Battery, day-ahead only",backtest,sized,2026-04-06,109.97,97.711,2.367
+"Battery, day-ahead only",backtest,sized,2026-04-07,176.11,163.852,2.348
+"Battery, day-ahead only",backtest,sized,2026-04-08,117.228,104.968,2.379
+"Battery, day-ahead only",backtest,sized,2026-04-09,97.82,85.562,2.36
+"Battery, day-ahead only",backtest,sized,2026-04-10,133.655,121.375,2.614
+"Battery, day-ahead only",backtest,sized,2026-04-11,75.01,62.727,2.657
+"Battery, day-ahead only",backtest,sized,2026-04-12,154.736,142.435,2.862
+"Battery, day-ahead only",backtest,sized,2026-04-13,16.684,4.375,2.955
+"Battery, day-ahead only",backtest,sized,2026-04-14,117.764,105.455,2.949
+"Battery, day-ahead only",backtest,sized,2026-04-15,131.828,119.51,3.06
+"Battery, day-ahead only",backtest,sized,2026-04-16,146.56,134.235,3.148
+"Battery, day-ahead only",backtest,sized,2026-04-17,125.688,113.353,3.264
+"Battery, day-ahead only",backtest,sized,2026-04-18,129.271,116.928,3.357
+"Battery, day-ahead only",backtest,sized,2026-04-19,123.29,110.943,3.404
+"Battery, day-ahead only",backtest,sized,2026-04-20,106.394,94.034,3.557
+"Battery, day-ahead only",backtest,sized,2026-04-21,197.947,185.574,3.713
+"Battery, day-ahead only",backtest,sized,2026-04-22,202.824,190.458,3.629
+"Battery, day-ahead only",backtest,sized,2026-04-23,164.458,152.097,3.563
+"Battery, day-ahead only",backtest,sized,2026-04-24,189.723,177.348,3.737
+"Battery, day-ahead only",backtest,sized,2026-04-25,126.995,114.648,3.403
+"Battery, day-ahead only",backtest,sized,2026-04-26,189.433,177.112,3.089
+"Battery, day-ahead only",backtest,sized,2026-04-27,209.591,197.27,3.101
+"Battery, day-ahead only",backtest,sized,2026-04-28,134.829,122.499,3.2
+"Battery, day-ahead only",backtest,sized,2026-04-29,198.684,186.344,3.312
+"Battery, day-ahead only",backtest,sized,2026-04-30,250.669,238.323,3.399
+"Battery, day-ahead only",backtest,sized,2026-05-01,248.667,236.313,3.495
+"Battery, day-ahead only",backtest,sized,2026-05-02,273.324,260.964,3.552
+"Battery, day-ahead only",backtest,sized,2026-05-03,126.035,113.686,3.425
+"Battery, day-ahead only",backtest,sized,2026-05-04,183.433,171.069,3.595
+"Battery, day-ahead only",backtest,sized,2026-05-05,54.027,41.669,3.522
+"Battery, day-ahead only",backtest,sized,2026-05-06,57.831,45.475,3.51
+"Battery, day-ahead only",backtest,sized,2026-05-07,116.933,104.57,3.589
+"Battery, day-ahead only",backtest,sized,2026-05-08,73.722,61.369,3.473
+"Battery, day-ahead only",backtest,sized,2026-05-09,220.354,207.973,3.806
+"Battery, day-ahead only",backtest,sized,2026-05-10,185.674,173.292,3.813
+"Battery, day-ahead only",backtest,sized,2026-05-11,-4.4,-16.798,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-12,148.677,136.297,3.789
+"Battery, day-ahead only",backtest,sized,2026-05-13,108.4,96.002,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-14,234.33,221.932,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-15,155.87,143.472,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-16,204.45,192.052,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-17,247.21,234.812,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-18,203.06,190.662,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-19,126.54,114.142,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-20,190.83,178.432,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-21,311.07,298.672,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-22,341.09,328.692,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-23,291.96,279.562,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-24,307.52,295.122,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-25,321.11,308.712,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-26,229.44,217.042,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-27,230.38,217.982,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-28,685.26,672.862,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-29,337.508,325.134,3.713
+"Battery, day-ahead only",backtest,sized,2026-05-30,265.96,253.562,4.005
+"Battery, day-ahead only",backtest,sized,2026-05-31,214.63,202.235,3.965
+"Battery, day-ahead only",backtest,sized,2026-06-01,423.79,411.392,4.005
+"Battery, day-ahead only",backtest,sized,2026-06-02,83.151,70.769,3.805
+"Battery, day-ahead only",backtest,sized,2026-06-03,120.198,107.824,3.716
+"Battery, day-ahead only",backtest,sized,2026-06-04,156.575,144.188,3.869
+"Battery, day-ahead only",backtest,sized,2026-06-05,232.868,220.489,3.786
+"Battery, day-ahead only",backtest,sized,2026-06-06,196.639,184.256,3.831
+"Battery, day-ahead only",backtest,sized,2026-06-07,251.076,238.685,3.922
+"Battery, day-ahead only",backtest,sized,2026-06-08,171.214,158.829,3.848
+"Battery, day-ahead only",backtest,sized,2026-06-09,231.748,219.366,3.812
+"Battery, day-ahead only",backtest,sized,2026-06-10,190.19,177.808,3.807
+"Battery, day-ahead only",backtest,sized,2026-06-11,173.25,160.852,4.005
+"Battery, day-ahead only",backtest,sized,2026-06-12,52.618,40.247,3.691
+"Battery, day-ahead only",backtest,sized,2026-06-13,132.112,119.763,3.427
+"Battery, day-ahead only",backtest,sized,2026-06-14,118.148,105.774,3.729
+"Battery, day-ahead only",backtest,sized,2026-06-15,222.401,210.042,3.536
+"Battery, day-ahead only",backtest,sized,2026-06-16,162.543,150.185,3.525
+"Battery, day-ahead only",backtest,sized,2026-06-17,113.403,101.034,3.66
+"Battery, day-ahead only",backtest,sized,2026-06-18,721.654,709.276,3.77
+"Battery, day-ahead only",backtest,sized,2026-06-19,227.166,214.858,2.951
+"Battery, day-ahead only",backtest,sized,2026-06-20,244.234,231.904,3.199
+"Battery, day-ahead only",backtest,sized,2026-06-21,203.549,191.21,3.307
+"Battery, day-ahead only",backtest,sized,2026-06-22,311.181,298.847,3.243
+"Battery, day-ahead only",backtest,sized,2026-06-23,724.203,711.867,3.273
+"Battery, day-ahead only",backtest,sized,2026-06-24,700.45,688.182,2.477
+"Battery, day-ahead only",backtest,sized,2026-06-25,166.789,154.577,1.811
+"Battery, day-ahead only",backtest,sized,2026-06-26,238.8,226.584,1.867
+"Battery, day-ahead only",backtest,sized,2026-06-27,179.156,166.938,1.879
+"Battery, day-ahead only",backtest,sized,2026-06-28,124.41,112.189,1.93
+"Battery, day-ahead only",backtest,sized,2026-06-29,180.446,168.22,1.978
+"Battery, day-ahead only",backtest,sized,2026-06-30,331.048,318.818,2.022
+"Battery, day-ahead only",backtest,sized,2026-07-01,94.431,82.214,1.868
+"Battery, day-ahead only",backtest,sized,2026-07-02,18.081,5.89,1.574
+"Battery, day-ahead only",backtest,sized,2026-07-03,32.78,20.586,1.604
+"Battery, day-ahead only",backtest,sized,2026-07-04,95.834,83.611,1.948
+"Battery, day-ahead only",backtest,sized,2026-07-05,70.873,58.655,1.891
+"Battery, day-ahead only",backtest,sized,2026-07-06,82.719,70.486,2.058
+"Battery, day-ahead only",backtest,sized,2026-07-07,53.665,41.46,1.739
+"Battery, day-ahead only",backtest,sized,2026-07-08,121.568,109.328,2.144
+"Battery, day-ahead only",backtest,sized,2026-07-09,145.984,133.742,2.175
+"Battery, day-ahead only",backtest,sized,2026-07-10,125.332,113.082,2.262
+"Battery, day-ahead only",backtest,sized,2026-07-11,142.826,130.568,2.355
+"Battery, day-ahead only",backtest,sized,2026-07-12,136.799,124.545,2.309
+"Battery, day-ahead only",backtest,sized,2026-07-13,120.292,108.011,2.624
+"Battery, day-ahead only",backtest,sized,2026-07-14,126.784,114.497,2.702
+"Battery, day-ahead only",backtest,sized,2026-07-15,146.544,134.258,2.677
+"Battery, day-ahead only",backtest,sized,2026-07-16,216.485,204.188,2.822
+"Battery, day-ahead only",backtest,sized,2026-07-17,46.185,33.882,2.877
+"Battery, day-ahead only",backtest,sized,2026-07-18,173.342,161.026,3.032
+"Battery, day-ahead only",backtest,sized,2026-07-19,184.958,172.633,3.139
+"Battery, day-ahead only",backtest,sized,2026-07-20,242.262,229.92,3.344
+"Battery, day-ahead only",backtest,sized,2026-07-21,235.949,223.601,3.413
+"Battery, day-ahead only",backtest,sized,2026-07-22,202.075,189.713,3.579
+"Battery, day-ahead only",backtest,sized,2026-07-23,281.695,269.318,3.759
+"Battery, day-ahead only",backtest,sized,2026-07-24,307.12,294.722,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-25,300.54,288.142,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-26,253.96,241.562,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-27,236.338,223.948,3.902
+"Battery, day-ahead only",backtest,sized,2026-07-28,362.34,349.942,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-29,420.56,408.162,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-30,293.72,281.322,4.005
+"Battery, day-ahead only",backtest,sized,2026-07-31,144.56,132.162,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-01,293.41,281.012,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-02,300.64,288.242,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-03,267.29,254.892,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-04,230.76,218.362,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-05,280.74,268.342,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-06,211.4,199.002,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-07,289.78,277.382,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-08,305.71,293.312,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-09,293.71,281.312,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-10,189.04,176.642,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-11,329.58,317.182,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-12,498.98,486.582,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-13,519.39,506.992,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-14,411.55,399.152,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-15,300.83,288.432,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-16,281.71,269.312,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-17,57.31,44.912,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-18,59.05,46.652,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-19,84.48,72.082,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-20,159.19,146.792,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-21,56.14,43.742,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-22,206.57,194.172,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-23,304.6,292.202,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-24,257.99,245.592,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-25,220.07,207.672,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-26,165.58,153.182,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-27,243.81,231.412,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-28,25.26,12.862,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-29,314.46,302.062,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-30,291.07,278.672,4.005
+"Battery, day-ahead only",backtest,sized,2026-08-31,274.08,261.682,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-01,263.41,251.012,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-02,220.11,207.712,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-03,178.76,166.362,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-04,72.56,60.162,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-05,109.018,96.621,3.991
+"Battery, day-ahead only",backtest,sized,2026-09-06,387.55,375.152,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-07,293.781,281.419,3.571
+"Battery, day-ahead only",backtest,sized,2026-09-08,377.504,365.142,3.573
+"Battery, day-ahead only",backtest,sized,2026-09-09,115.375,103.003,3.698
+"Battery, day-ahead only",backtest,sized,2026-09-10,647.355,634.967,3.884
+"Battery, day-ahead only",backtest,sized,2026-09-11,186.548,174.22,3.181
+"Battery, day-ahead only",backtest,sized,2026-09-12,296.048,283.697,3.448
+"Battery, day-ahead only",backtest,sized,2026-09-13,135.367,123.049,3.058
+"Battery, day-ahead only",backtest,sized,2026-09-14,574.523,562.195,3.181
+"Battery, day-ahead only",backtest,sized,2026-09-15,228.609,216.325,2.66
+"Battery, day-ahead only",backtest,sized,2026-09-16,160.739,148.413,3.165
+"Battery, day-ahead only",backtest,sized,2026-09-17,249.514,237.178,3.273
+"Battery, day-ahead only",backtest,sized,2026-09-18,184.791,172.462,3.189
+"Battery, day-ahead only",backtest,sized,2026-09-19,90.541,78.193,3.405
+"Battery, day-ahead only",backtest,sized,2026-09-20,31.802,19.481,3.099
+"Battery, day-ahead only",backtest,sized,2026-09-21,391.89,379.492,4.005
+"Battery, day-ahead only",backtest,sized,2026-09-22,507.233,494.911,3.107
+"Battery, day-ahead only",backtest,sized,2026-09-23,119.926,107.632,2.789
+"Battery, day-ahead only",backtest,sized,2026-09-24,195.84,183.535,2.906
+"Battery, day-ahead only",backtest,sized,2026-09-25,212.292,199.986,2.918
+"Battery, day-ahead only",backtest,sized,2026-09-26,277.874,265.56,3.011
+"Battery, day-ahead only",backtest,sized,2026-09-27,206.787,194.472,3.029
+"Battery, day-ahead only",backtest,sized,2026-09-28,232.533,220.211,3.107
+"Battery, day-ahead only",backtest,sized,2026-09-29,151.075,138.696,3.78
+"Battery, day-ahead only",backtest,sized,2026-09-30,243.638,231.314,3.127
+"Battery, day-ahead only",backtest,sized,2026-10-01,151.506,139.185,3.101
+"Battery, day-ahead only",backtest,sized,2026-10-02,174.554,162.229,3.138
+"Battery, day-ahead only",backtest,sized,2026-10-03,217.918,205.583,3.267
+"Battery, day-ahead only",backtest,sized,2026-10-04,237.306,224.964,3.353
+"Battery, day-ahead only",backtest,sized,2026-10-05,248.036,235.683,3.475
+"Battery, day-ahead only",backtest,sized,2026-10-06,319.928,307.567,3.559
+"Battery, day-ahead only",backtest,sized,2026-10-07,120.554,108.191,3.59
+"Battery, day-ahead only",backtest,sized,2026-10-08,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized,2026-10-09,77.03,64.632,4.005
+"Battery, day-ahead only",backtest,sized,2026-10-10,241.233,228.849,3.831
+"Battery, day-ahead only",backtest,sized + limit,2025-11-18,78.75,66.352,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-19,27.68,15.282,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-20,81.14,68.742,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-21,201.71,189.312,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-22,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-11-23,-12.42,-24.818,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-24,190.04,177.642,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-25,420.24,407.842,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-26,274.64,262.242,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-27,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-11-28,23.32,10.922,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-29,17.27,4.872,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-11-30,-21.73,-34.128,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-01,-8.3,-20.698,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-02,110.35,97.952,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-03,195.6,183.202,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-04,43.92,31.522,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-05,92.43,80.032,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-06,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-12-07,26.92,14.522,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-08,55.77,43.372,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-09,19.35,6.952,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-10,35.12,22.722,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-11,33.38,20.982,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-12,48.26,35.862,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-13,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-12-14,-21.54,-33.921,3.8
+"Battery, day-ahead only",backtest,sized + limit,2025-12-15,82.36,69.962,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-16,87.08,74.682,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-17,28.17,15.772,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-18,52.78,40.382,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-19,100.54,88.142,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-20,21.92,9.566,3.481
+"Battery, day-ahead only",backtest,sized + limit,2025-12-21,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-12-22,19.8,7.402,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-23,-4.47,-16.868,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-24,-12.551,-24.909,3.525
+"Battery, day-ahead only",backtest,sized + limit,2025-12-25,23.73,11.332,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-26,5.352,-7.005,3.52
+"Battery, day-ahead only",backtest,sized + limit,2025-12-27,14.92,2.682,2.118
+"Battery, day-ahead only",backtest,sized + limit,2025-12-28,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2025-12-29,2.33,-10.068,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-30,9.4,-2.998,4.005
+"Battery, day-ahead only",backtest,sized + limit,2025-12-31,4.82,-7.578,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-01,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-01-02,101.97,89.572,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-03,13.41,1.012,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-04,11.275,-1.089,3.592
+"Battery, day-ahead only",backtest,sized + limit,2026-01-05,145.537,133.158,3.781
+"Battery, day-ahead only",backtest,sized + limit,2026-01-06,48.04,35.642,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-07,-2.4,-14.798,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-08,92.221,79.861,3.558
+"Battery, day-ahead only",backtest,sized + limit,2026-01-09,15.98,3.582,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-10,34.134,21.883,2.276
+"Battery, day-ahead only",backtest,sized + limit,2026-01-11,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-01-12,27.54,15.207,3.234
+"Battery, day-ahead only",backtest,sized + limit,2026-01-13,39.46,27.062,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-14,138.41,126.052,3.526
+"Battery, day-ahead only",backtest,sized + limit,2026-01-15,47.92,35.522,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-16,93.448,81.092,3.512
+"Battery, day-ahead only",backtest,sized + limit,2026-01-17,1.273,-10.929,1.701
+"Battery, day-ahead only",backtest,sized + limit,2026-01-18,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-01-19,86.771,74.452,3.081
+"Battery, day-ahead only",backtest,sized + limit,2026-01-20,221.76,209.362,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-21,18.01,5.612,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-22,14.69,2.453,2.111
+"Battery, day-ahead only",backtest,sized + limit,2026-01-23,29.08,16.682,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-24,31.002,18.66,3.337
+"Battery, day-ahead only",backtest,sized + limit,2026-01-25,6.644,-5.546,1.557
+"Battery, day-ahead only",backtest,sized + limit,2026-01-26,70.661,58.336,3.144
+"Battery, day-ahead only",backtest,sized + limit,2026-01-27,54.55,42.152,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-28,72.73,60.332,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-29,48.94,36.542,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-01-30,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-01-31,-19.261,-31.449,1.525
+"Battery, day-ahead only",backtest,sized + limit,2026-02-01,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-02-02,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-02-03,5.61,-6.609,1.9
+"Battery, day-ahead only",backtest,sized + limit,2026-02-04,4.24,-7.997,2.111
+"Battery, day-ahead only",backtest,sized + limit,2026-02-05,49.588,37.218,3.677
+"Battery, day-ahead only",backtest,sized + limit,2026-02-06,9.773,-2.61,3.826
+"Battery, day-ahead only",backtest,sized + limit,2026-02-07,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-02-08,7.136,-5.218,3.49
+"Battery, day-ahead only",backtest,sized + limit,2026-02-09,81.748,69.392,3.503
+"Battery, day-ahead only",backtest,sized + limit,2026-02-10,20.07,7.672,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-11,17.41,5.012,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-12,14.988,2.599,3.895
+"Battery, day-ahead only",backtest,sized + limit,2026-02-13,36.168,23.808,3.551
+"Battery, day-ahead only",backtest,sized + limit,2026-02-14,20.996,8.622,3.717
+"Battery, day-ahead only",backtest,sized + limit,2026-02-15,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-02-16,42.65,30.252,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-17,6.99,-5.408,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-18,15.845,3.454,3.917
+"Battery, day-ahead only",backtest,sized + limit,2026-02-19,-5.16,-17.558,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-20,2.23,-9.989,1.9
+"Battery, day-ahead only",backtest,sized + limit,2026-02-21,54.051,41.68,3.683
+"Battery, day-ahead only",backtest,sized + limit,2026-02-22,27.285,15.062,1.952
+"Battery, day-ahead only",backtest,sized + limit,2026-02-23,70.805,58.42,3.857
+"Battery, day-ahead only",backtest,sized + limit,2026-02-24,96.14,83.742,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-25,13.41,1.012,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-02-26,27.939,15.603,3.275
+"Battery, day-ahead only",backtest,sized + limit,2026-02-27,20.487,8.254,2.063
+"Battery, day-ahead only",backtest,sized + limit,2026-02-28,-1.017,-13.366,3.423
+"Battery, day-ahead only",backtest,sized + limit,2026-03-01,76.121,63.859,2.396
+"Battery, day-ahead only",backtest,sized + limit,2026-03-02,72.048,59.784,2.416
+"Battery, day-ahead only",backtest,sized + limit,2026-03-03,122.819,110.556,2.409
+"Battery, day-ahead only",backtest,sized + limit,2026-03-04,299.87,287.605,2.44
+"Battery, day-ahead only",backtest,sized + limit,2026-03-05,124.008,111.722,2.688
+"Battery, day-ahead only",backtest,sized + limit,2026-03-06,116.465,104.243,1.928
+"Battery, day-ahead only",backtest,sized + limit,2026-03-07,67.742,55.515,1.991
+"Battery, day-ahead only",backtest,sized + limit,2026-03-08,45.013,32.782,2.044
+"Battery, day-ahead only",backtest,sized + limit,2026-03-09,148.279,136.044,2.088
+"Battery, day-ahead only",backtest,sized + limit,2026-03-10,64.388,52.15,2.119
+"Battery, day-ahead only",backtest,sized + limit,2026-03-11,96.166,83.859,2.937
+"Battery, day-ahead only",backtest,sized + limit,2026-03-12,63.628,51.386,2.161
+"Battery, day-ahead only",backtest,sized + limit,2026-03-13,98.961,86.745,1.861
+"Battery, day-ahead only",backtest,sized + limit,2026-03-14,29.223,16.987,2.103
+"Battery, day-ahead only",backtest,sized + limit,2026-03-15,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-03-16,184.737,172.409,3.179
+"Battery, day-ahead only",backtest,sized + limit,2026-03-17,23.681,11.393,2.698
+"Battery, day-ahead only",backtest,sized + limit,2026-03-18,139.513,127.289,1.96
+"Battery, day-ahead only",backtest,sized + limit,2026-03-19,150.674,138.456,1.888
+"Battery, day-ahead only",backtest,sized + limit,2026-03-20,104.539,92.319,1.91
+"Battery, day-ahead only",backtest,sized + limit,2026-03-21,107.714,95.494,1.915
+"Battery, day-ahead only",backtest,sized + limit,2026-03-22,142.003,129.779,1.951
+"Battery, day-ahead only",backtest,sized + limit,2026-03-23,150.542,138.316,1.98
+"Battery, day-ahead only",backtest,sized + limit,2026-03-24,128.993,116.693,2.849
+"Battery, day-ahead only",backtest,sized + limit,2026-03-25,64.378,52.126,2.282
+"Battery, day-ahead only",backtest,sized + limit,2026-03-26,102.131,89.911,1.914
+"Battery, day-ahead only",backtest,sized + limit,2026-03-27,44.421,32.184,2.118
+"Battery, day-ahead only",backtest,sized + limit,2026-03-28,110.896,98.664,2.049
+"Battery, day-ahead only",backtest,sized + limit,2026-03-29,64.034,51.791,2.18
+"Battery, day-ahead only",backtest,sized + limit,2026-03-30,128.63,116.313,3.058
+"Battery, day-ahead only",backtest,sized + limit,2026-03-31,97.468,85.222,2.208
+"Battery, day-ahead only",backtest,sized + limit,2026-04-01,61.699,49.442,2.339
+"Battery, day-ahead only",backtest,sized + limit,2026-04-02,42.936,30.673,2.416
+"Battery, day-ahead only",backtest,sized + limit,2026-04-03,72.37,60.097,2.54
+"Battery, day-ahead only",backtest,sized + limit,2026-04-04,131.029,118.749,2.611
+"Battery, day-ahead only",backtest,sized + limit,2026-04-05,35.353,23.093,2.38
+"Battery, day-ahead only",backtest,sized + limit,2026-04-06,109.97,97.711,2.367
+"Battery, day-ahead only",backtest,sized + limit,2026-04-07,176.11,163.852,2.348
+"Battery, day-ahead only",backtest,sized + limit,2026-04-08,117.228,104.968,2.379
+"Battery, day-ahead only",backtest,sized + limit,2026-04-09,97.82,85.562,2.36
+"Battery, day-ahead only",backtest,sized + limit,2026-04-10,133.655,121.375,2.614
+"Battery, day-ahead only",backtest,sized + limit,2026-04-11,75.01,62.727,2.657
+"Battery, day-ahead only",backtest,sized + limit,2026-04-12,154.736,142.435,2.862
+"Battery, day-ahead only",backtest,sized + limit,2026-04-13,16.684,4.375,2.955
+"Battery, day-ahead only",backtest,sized + limit,2026-04-14,117.764,105.455,2.949
+"Battery, day-ahead only",backtest,sized + limit,2026-04-15,131.828,119.51,3.06
+"Battery, day-ahead only",backtest,sized + limit,2026-04-16,146.56,134.235,3.148
+"Battery, day-ahead only",backtest,sized + limit,2026-04-17,125.688,113.353,3.264
+"Battery, day-ahead only",backtest,sized + limit,2026-04-18,129.271,116.928,3.357
+"Battery, day-ahead only",backtest,sized + limit,2026-04-19,123.29,110.943,3.404
+"Battery, day-ahead only",backtest,sized + limit,2026-04-20,106.394,94.034,3.557
+"Battery, day-ahead only",backtest,sized + limit,2026-04-21,197.947,185.574,3.713
+"Battery, day-ahead only",backtest,sized + limit,2026-04-22,202.824,190.458,3.629
+"Battery, day-ahead only",backtest,sized + limit,2026-04-23,164.458,152.097,3.563
+"Battery, day-ahead only",backtest,sized + limit,2026-04-24,189.723,177.348,3.737
+"Battery, day-ahead only",backtest,sized + limit,2026-04-25,126.995,114.648,3.403
+"Battery, day-ahead only",backtest,sized + limit,2026-04-26,189.433,177.112,3.089
+"Battery, day-ahead only",backtest,sized + limit,2026-04-27,209.591,197.27,3.101
+"Battery, day-ahead only",backtest,sized + limit,2026-04-28,134.829,122.499,3.2
+"Battery, day-ahead only",backtest,sized + limit,2026-04-29,198.684,186.344,3.312
+"Battery, day-ahead only",backtest,sized + limit,2026-04-30,250.669,238.323,3.399
+"Battery, day-ahead only",backtest,sized + limit,2026-05-01,248.667,236.313,3.495
+"Battery, day-ahead only",backtest,sized + limit,2026-05-02,273.324,260.964,3.552
+"Battery, day-ahead only",backtest,sized + limit,2026-05-03,126.035,113.686,3.425
+"Battery, day-ahead only",backtest,sized + limit,2026-05-04,183.433,171.069,3.595
+"Battery, day-ahead only",backtest,sized + limit,2026-05-05,54.027,41.669,3.522
+"Battery, day-ahead only",backtest,sized + limit,2026-05-06,57.831,45.475,3.51
+"Battery, day-ahead only",backtest,sized + limit,2026-05-07,116.933,104.57,3.589
+"Battery, day-ahead only",backtest,sized + limit,2026-05-08,73.722,61.369,3.473
+"Battery, day-ahead only",backtest,sized + limit,2026-05-09,220.354,207.973,3.806
+"Battery, day-ahead only",backtest,sized + limit,2026-05-10,185.674,173.292,3.813
+"Battery, day-ahead only",backtest,sized + limit,2026-05-11,-4.4,-16.798,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-12,148.677,136.297,3.789
+"Battery, day-ahead only",backtest,sized + limit,2026-05-13,108.4,96.002,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-14,234.33,221.932,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-15,155.87,143.472,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-16,204.45,192.052,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-17,247.21,234.812,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-18,203.06,190.662,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-19,126.54,114.142,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-20,190.83,178.432,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-21,311.07,298.672,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-22,341.09,328.692,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-23,291.96,279.562,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-24,307.52,295.122,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-25,321.11,308.712,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-26,229.44,217.042,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-27,230.38,217.982,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-28,685.26,672.862,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-29,337.508,325.134,3.713
+"Battery, day-ahead only",backtest,sized + limit,2026-05-30,265.96,253.562,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-05-31,214.63,202.235,3.965
+"Battery, day-ahead only",backtest,sized + limit,2026-06-01,423.79,411.392,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-06-02,83.151,70.769,3.805
+"Battery, day-ahead only",backtest,sized + limit,2026-06-03,120.198,107.824,3.716
+"Battery, day-ahead only",backtest,sized + limit,2026-06-04,156.575,144.188,3.869
+"Battery, day-ahead only",backtest,sized + limit,2026-06-05,232.868,220.489,3.786
+"Battery, day-ahead only",backtest,sized + limit,2026-06-06,196.639,184.256,3.831
+"Battery, day-ahead only",backtest,sized + limit,2026-06-07,251.076,238.685,3.922
+"Battery, day-ahead only",backtest,sized + limit,2026-06-08,171.214,158.829,3.848
+"Battery, day-ahead only",backtest,sized + limit,2026-06-09,231.748,219.366,3.812
+"Battery, day-ahead only",backtest,sized + limit,2026-06-10,190.19,177.808,3.807
+"Battery, day-ahead only",backtest,sized + limit,2026-06-11,173.25,160.852,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-06-12,52.618,40.247,3.691
+"Battery, day-ahead only",backtest,sized + limit,2026-06-13,132.112,119.763,3.427
+"Battery, day-ahead only",backtest,sized + limit,2026-06-14,118.148,105.774,3.729
+"Battery, day-ahead only",backtest,sized + limit,2026-06-15,222.401,210.042,3.536
+"Battery, day-ahead only",backtest,sized + limit,2026-06-16,162.543,150.185,3.525
+"Battery, day-ahead only",backtest,sized + limit,2026-06-17,113.403,101.034,3.66
+"Battery, day-ahead only",backtest,sized + limit,2026-06-18,721.654,709.276,3.77
+"Battery, day-ahead only",backtest,sized + limit,2026-06-19,227.166,214.858,2.951
+"Battery, day-ahead only",backtest,sized + limit,2026-06-20,244.234,231.904,3.199
+"Battery, day-ahead only",backtest,sized + limit,2026-06-21,203.549,191.21,3.307
+"Battery, day-ahead only",backtest,sized + limit,2026-06-22,311.181,298.847,3.243
+"Battery, day-ahead only",backtest,sized + limit,2026-06-23,724.203,711.867,3.273
+"Battery, day-ahead only",backtest,sized + limit,2026-06-24,700.45,688.182,2.477
+"Battery, day-ahead only",backtest,sized + limit,2026-06-25,166.789,154.577,1.811
+"Battery, day-ahead only",backtest,sized + limit,2026-06-26,238.8,226.584,1.867
+"Battery, day-ahead only",backtest,sized + limit,2026-06-27,179.156,166.938,1.879
+"Battery, day-ahead only",backtest,sized + limit,2026-06-28,124.41,112.189,1.93
+"Battery, day-ahead only",backtest,sized + limit,2026-06-29,180.446,168.22,1.978
+"Battery, day-ahead only",backtest,sized + limit,2026-06-30,331.048,318.818,2.022
+"Battery, day-ahead only",backtest,sized + limit,2026-07-01,94.431,82.214,1.868
+"Battery, day-ahead only",backtest,sized + limit,2026-07-02,18.081,5.89,1.574
+"Battery, day-ahead only",backtest,sized + limit,2026-07-03,32.78,20.586,1.604
+"Battery, day-ahead only",backtest,sized + limit,2026-07-04,95.834,83.611,1.948
+"Battery, day-ahead only",backtest,sized + limit,2026-07-05,70.873,58.655,1.891
+"Battery, day-ahead only",backtest,sized + limit,2026-07-06,82.719,70.486,2.058
+"Battery, day-ahead only",backtest,sized + limit,2026-07-07,53.665,41.46,1.739
+"Battery, day-ahead only",backtest,sized + limit,2026-07-08,121.568,109.328,2.144
+"Battery, day-ahead only",backtest,sized + limit,2026-07-09,145.984,133.742,2.175
+"Battery, day-ahead only",backtest,sized + limit,2026-07-10,125.332,113.082,2.262
+"Battery, day-ahead only",backtest,sized + limit,2026-07-11,142.826,130.568,2.355
+"Battery, day-ahead only",backtest,sized + limit,2026-07-12,136.799,124.545,2.309
+"Battery, day-ahead only",backtest,sized + limit,2026-07-13,120.292,108.011,2.624
+"Battery, day-ahead only",backtest,sized + limit,2026-07-14,126.784,114.497,2.702
+"Battery, day-ahead only",backtest,sized + limit,2026-07-15,146.544,134.258,2.677
+"Battery, day-ahead only",backtest,sized + limit,2026-07-16,216.485,204.188,2.822
+"Battery, day-ahead only",backtest,sized + limit,2026-07-17,46.185,33.882,2.877
+"Battery, day-ahead only",backtest,sized + limit,2026-07-18,173.342,161.026,3.032
+"Battery, day-ahead only",backtest,sized + limit,2026-07-19,184.958,172.633,3.139
+"Battery, day-ahead only",backtest,sized + limit,2026-07-20,242.262,229.92,3.344
+"Battery, day-ahead only",backtest,sized + limit,2026-07-21,235.949,223.601,3.413
+"Battery, day-ahead only",backtest,sized + limit,2026-07-22,202.075,189.713,3.579
+"Battery, day-ahead only",backtest,sized + limit,2026-07-23,281.695,269.318,3.759
+"Battery, day-ahead only",backtest,sized + limit,2026-07-24,307.12,294.722,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-25,300.54,288.142,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-26,253.96,241.562,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-27,236.338,223.948,3.902
+"Battery, day-ahead only",backtest,sized + limit,2026-07-28,362.34,349.942,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-29,420.56,408.162,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-30,293.72,281.322,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-07-31,144.56,132.162,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-01,293.41,281.012,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-02,300.64,288.242,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-03,267.29,254.892,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-04,230.76,218.362,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-05,280.74,268.342,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-06,211.4,199.002,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-07,289.78,277.382,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-08,305.71,293.312,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-09,293.71,281.312,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-10,189.04,176.642,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-11,329.58,317.182,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-12,498.98,486.582,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-13,519.39,506.992,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-14,411.55,399.152,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-15,300.83,288.432,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-16,281.71,269.312,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-17,57.31,44.912,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-18,59.05,46.652,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-19,84.48,72.082,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-20,159.19,146.792,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-21,56.14,43.742,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-22,206.57,194.172,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-23,304.6,292.202,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-24,257.99,245.592,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-25,220.07,207.672,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-26,165.58,153.182,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-27,243.81,231.412,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-28,25.26,12.862,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-29,314.46,302.062,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-30,291.07,278.672,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-08-31,274.08,261.682,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-01,263.41,251.012,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-02,220.11,207.712,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-03,178.76,166.362,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-04,72.56,60.162,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-05,109.018,96.621,3.991
+"Battery, day-ahead only",backtest,sized + limit,2026-09-06,387.55,375.152,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-07,293.781,281.419,3.571
+"Battery, day-ahead only",backtest,sized + limit,2026-09-08,377.504,365.142,3.573
+"Battery, day-ahead only",backtest,sized + limit,2026-09-09,115.375,103.003,3.698
+"Battery, day-ahead only",backtest,sized + limit,2026-09-10,647.355,634.967,3.884
+"Battery, day-ahead only",backtest,sized + limit,2026-09-11,186.548,174.22,3.181
+"Battery, day-ahead only",backtest,sized + limit,2026-09-12,296.048,283.697,3.448
+"Battery, day-ahead only",backtest,sized + limit,2026-09-13,135.367,123.049,3.058
+"Battery, day-ahead only",backtest,sized + limit,2026-09-14,574.523,562.195,3.181
+"Battery, day-ahead only",backtest,sized + limit,2026-09-15,228.609,216.325,2.66
+"Battery, day-ahead only",backtest,sized + limit,2026-09-16,160.739,148.413,3.165
+"Battery, day-ahead only",backtest,sized + limit,2026-09-17,249.514,237.178,3.273
+"Battery, day-ahead only",backtest,sized + limit,2026-09-18,184.791,172.462,3.189
+"Battery, day-ahead only",backtest,sized + limit,2026-09-19,90.541,78.193,3.405
+"Battery, day-ahead only",backtest,sized + limit,2026-09-20,31.802,19.481,3.099
+"Battery, day-ahead only",backtest,sized + limit,2026-09-21,391.89,379.492,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-09-22,507.233,494.911,3.107
+"Battery, day-ahead only",backtest,sized + limit,2026-09-23,119.926,107.632,2.789
+"Battery, day-ahead only",backtest,sized + limit,2026-09-24,195.84,183.535,2.906
+"Battery, day-ahead only",backtest,sized + limit,2026-09-25,212.292,199.986,2.918
+"Battery, day-ahead only",backtest,sized + limit,2026-09-26,277.874,265.56,3.011
+"Battery, day-ahead only",backtest,sized + limit,2026-09-27,206.787,194.472,3.029
+"Battery, day-ahead only",backtest,sized + limit,2026-09-28,232.533,220.211,3.107
+"Battery, day-ahead only",backtest,sized + limit,2026-09-29,151.075,138.696,3.78
+"Battery, day-ahead only",backtest,sized + limit,2026-09-30,243.638,231.314,3.127
+"Battery, day-ahead only",backtest,sized + limit,2026-10-01,151.506,139.185,3.101
+"Battery, day-ahead only",backtest,sized + limit,2026-10-02,174.554,162.229,3.138
+"Battery, day-ahead only",backtest,sized + limit,2026-10-03,217.918,205.583,3.267
+"Battery, day-ahead only",backtest,sized + limit,2026-10-04,237.306,224.964,3.353
+"Battery, day-ahead only",backtest,sized + limit,2026-10-05,248.036,235.683,3.475
+"Battery, day-ahead only",backtest,sized + limit,2026-10-06,319.928,307.567,3.559
+"Battery, day-ahead only",backtest,sized + limit,2026-10-07,120.554,108.191,3.59
+"Battery, day-ahead only",backtest,sized + limit,2026-10-08,0.0,-12.058,0.0
+"Battery, day-ahead only",backtest,sized + limit,2026-10-09,77.03,64.632,4.005
+"Battery, day-ahead only",backtest,sized + limit,2026-10-10,241.233,228.849,3.831
+"Battery, day-ahead only",live,base,2026-11-15,79.18,66.882,3.759
+"Battery, day-ahead only",live,base,2026-11-16,208.16,195.862,3.759
+"Battery, day-ahead only",live,base,2026-11-17,46.34,34.042,3.759
+"Battery, day-ahead only",live,base,2026-11-18,139.86,127.562,3.759
+"Battery, day-ahead only",live,base,2026-11-19,79.81,67.512,3.759
+"Battery, day-ahead only",live,base,2026-11-20,65.19,52.892,3.759
+"Battery, day-ahead only",live,base,2026-11-21,61.35,49.052,3.759
+"Battery, day-ahead only",live,base,2026-11-22,-17.08,-29.378,3.759
+"Battery, day-ahead only",live,base,2026-11-25,65.77,53.472,3.759
+"Battery, day-ahead only",live,base,2026-11-26,265.79,253.492,3.759
+"Battery, day-ahead only",live,base,2026-11-27,229.54,217.242,3.759
+"Battery, day-ahead only",live,base,2026-11-28,0.0,-12.298,3.759
+"Battery, day-ahead only",live,base,2026-11-29,101.61,89.312,3.759
+"Battery, day-ahead only",live,base,2026-11-30,121.69,109.392,3.759
+"Battery, day-ahead only",live,base,2026-12-01,10.51,-1.788,3.759
+"Battery, day-ahead only",live,base,2026-12-02,187.82,175.522,3.759
+"Battery, day-ahead only",live,base,2026-12-03,1231.52,1219.222,3.759
+"Battery, day-ahead only",live,base,2026-12-04,676.72,664.422,3.759
+"Battery, day-ahead only",live,limit,2026-11-15,79.18,66.882,3.759
+"Battery, day-ahead only",live,limit,2026-11-16,208.16,195.862,3.759
+"Battery, day-ahead only",live,limit,2026-11-17,46.34,34.042,3.759
+"Battery, day-ahead only",live,limit,2026-11-18,139.86,127.562,3.759
+"Battery, day-ahead only",live,limit,2026-11-19,79.81,67.512,3.759
+"Battery, day-ahead only",live,limit,2026-11-20,65.19,52.892,3.759
+"Battery, day-ahead only",live,limit,2026-11-21,61.35,49.052,3.759
+"Battery, day-ahead only",live,limit,2026-11-22,-17.08,-29.378,3.759
+"Battery, day-ahead only",live,limit,2026-11-25,65.77,53.472,3.759
+"Battery, day-ahead only",live,limit,2026-11-26,265.79,253.492,3.759
+"Battery, day-ahead only",live,limit,2026-11-27,229.54,217.242,3.759
+"Battery, day-ahead only",live,limit,2026-11-28,0.0,-12.298,3.759
+"Battery, day-ahead only",live,limit,2026-11-29,101.61,89.312,3.759
+"Battery, day-ahead only",live,limit,2026-11-30,121.69,109.392,3.759
+"Battery, day-ahead only",live,limit,2026-12-01,10.51,-1.788,3.759
+"Battery, day-ahead only",live,limit,2026-12-02,187.82,175.522,3.759
+"Battery, day-ahead only",live,limit,2026-12-03,1231.52,1219.222,3.759
+"Battery, day-ahead only",live,limit,2026-12-04,676.72,664.422,3.759
+Day-ahead to imbalance,backtest,base,2025-11-02,-519.71,-530.912,23.682
+Day-ahead to imbalance,backtest,base,2025-11-03,-21.31,-32.512,23.682
+Day-ahead to imbalance,backtest,base,2025-11-04,-465.59,-476.792,23.682
+Day-ahead to imbalance,backtest,base,2025-11-05,-60.64,-71.842,23.682
+Day-ahead to imbalance,backtest,base,2025-11-06,1644.79,1633.588,23.682
+Day-ahead to imbalance,backtest,base,2025-11-07,748.95,737.748,23.682
+Day-ahead to imbalance,backtest,base,2025-11-08,-427.21,-438.412,23.682
+Day-ahead to imbalance,backtest,base,2025-11-09,67.28,56.078,23.682
+Day-ahead to imbalance,backtest,base,2025-11-10,228.98,217.778,23.682
+Day-ahead to imbalance,backtest,base,2025-11-11,-448.22,-459.422,23.682
+Day-ahead to imbalance,backtest,base,2025-11-12,-331.85,-343.052,23.682
+Day-ahead to imbalance,backtest,base,2025-11-13,542.24,531.038,23.682
+Day-ahead to imbalance,backtest,base,2025-11-14,-28.3,-39.502,23.682
+Day-ahead to imbalance,backtest,base,2025-11-15,43.58,32.378,23.682
+Day-ahead to imbalance,backtest,base,2025-11-16,10.0,-1.202,23.682
+Day-ahead to imbalance,backtest,base,2025-11-17,-135.58,-146.782,23.682
+Day-ahead to imbalance,backtest,base,2025-11-18,-541.83,-553.032,23.682
+Day-ahead to imbalance,backtest,base,2025-11-19,-373.41,-384.612,23.682
+Day-ahead to imbalance,backtest,base,2025-11-20,104.19,92.988,23.682
+Day-ahead to imbalance,backtest,base,2025-11-21,183.97,172.768,23.682
+Day-ahead to imbalance,backtest,base,2025-11-22,35.41,24.208,23.682
+Day-ahead to imbalance,backtest,base,2025-11-23,-214.42,-225.622,23.682
+Day-ahead to imbalance,backtest,base,2025-11-24,598.37,587.168,23.682
+Day-ahead to imbalance,backtest,base,2025-11-25,625.15,613.948,23.682
+Day-ahead to imbalance,backtest,base,2025-11-26,612.05,600.848,23.682
+Day-ahead to imbalance,backtest,base,2025-11-27,-122.23,-133.432,23.682
+Day-ahead to imbalance,backtest,base,2025-11-28,-225.35,-236.552,23.682
+Day-ahead to imbalance,backtest,base,2025-11-29,296.66,285.458,23.682
+Day-ahead to imbalance,backtest,base,2025-11-30,-284.04,-295.242,23.682
+Day-ahead to imbalance,backtest,base,2025-12-01,-76.46,-87.662,23.682
+Day-ahead to imbalance,backtest,base,2025-12-02,1885.47,1874.268,23.682
+Day-ahead to imbalance,backtest,base,2025-12-03,643.42,632.218,23.682
+Day-ahead to imbalance,backtest,base,2025-12-04,34.87,23.668,23.682
+Day-ahead to imbalance,backtest,base,2025-12-05,335.76,324.558,23.682
+Day-ahead to imbalance,backtest,base,2025-12-06,-63.89,-75.092,23.682
+Day-ahead to imbalance,backtest,base,2025-12-07,-108.62,-119.822,23.682
+Day-ahead to imbalance,backtest,base,2025-12-08,-192.43,-203.632,23.682
+Day-ahead to imbalance,backtest,base,2025-12-09,-255.8,-267.002,23.682
+Day-ahead to imbalance,backtest,base,2025-12-10,81.54,70.338,23.682
+Day-ahead to imbalance,backtest,base,2025-12-11,37.7,26.498,23.682
+Day-ahead to imbalance,backtest,base,2025-12-12,-316.86,-328.062,23.682
+Day-ahead to imbalance,backtest,base,2025-12-13,47.26,36.058,23.682
+Day-ahead to imbalance,backtest,base,2025-12-14,48.9,37.698,23.682
+Day-ahead to imbalance,backtest,base,2025-12-15,224.21,213.008,23.682
+Day-ahead to imbalance,backtest,base,2025-12-16,264.38,253.178,23.682
+Day-ahead to imbalance,backtest,base,2025-12-17,103.55,92.348,23.682
+Day-ahead to imbalance,backtest,base,2025-12-18,1589.72,1578.518,23.682
+Day-ahead to imbalance,backtest,base,2025-12-19,507.18,495.978,23.682
+Day-ahead to imbalance,backtest,base,2025-12-20,61.19,49.988,23.682
+Day-ahead to imbalance,backtest,base,2025-12-21,-272.9,-284.102,23.682
+Day-ahead to imbalance,backtest,base,2025-12-22,-301.04,-312.242,23.682
+Day-ahead to imbalance,backtest,base,2025-12-23,91.46,80.258,23.682
+Day-ahead to imbalance,backtest,base,2025-12-24,135.79,124.588,23.682
+Day-ahead to imbalance,backtest,base,2025-12-25,8.15,-3.052,23.682
+Day-ahead to imbalance,backtest,base,2025-12-26,249.57,238.368,23.682
+Day-ahead to imbalance,backtest,base,2025-12-27,189.22,178.018,23.682
+Day-ahead to imbalance,backtest,base,2025-12-28,5.14,-6.062,23.682
+Day-ahead to imbalance,backtest,base,2025-12-29,-246.27,-257.472,23.682
+Day-ahead to imbalance,backtest,base,2025-12-30,196.68,185.478,23.682
+Day-ahead to imbalance,backtest,base,2025-12-31,455.41,444.208,23.682
+Day-ahead to imbalance,backtest,base,2026-01-01,177.16,165.958,23.682
+Day-ahead to imbalance,backtest,base,2026-01-02,183.65,172.448,23.682
+Day-ahead to imbalance,backtest,base,2026-01-03,144.19,132.988,23.682
+Day-ahead to imbalance,backtest,base,2026-01-04,194.27,183.068,23.682
+Day-ahead to imbalance,backtest,base,2026-01-05,149.29,138.088,23.682
+Day-ahead to imbalance,backtest,base,2026-01-06,15.48,4.278,23.682
+Day-ahead to imbalance,backtest,base,2026-01-07,-63.98,-75.182,23.682
+Day-ahead to imbalance,backtest,base,2026-01-08,686.33,675.128,23.682
+Day-ahead to imbalance,backtest,base,2026-01-09,418.56,407.358,23.682
+Day-ahead to imbalance,backtest,base,2026-01-10,209.81,198.608,23.682
+Day-ahead to imbalance,backtest,base,2026-01-11,133.08,121.878,23.682
+Day-ahead to imbalance,backtest,base,2026-01-12,453.02,441.818,23.682
+Day-ahead to imbalance,backtest,base,2026-01-13,583.03,571.828,23.682
+Day-ahead to imbalance,backtest,base,2026-01-14,36.71,25.508,23.682
+Day-ahead to imbalance,backtest,base,2026-01-15,314.7,303.498,23.682
+Day-ahead to imbalance,backtest,base,2026-01-16,-642.71,-653.912,23.682
+Day-ahead to imbalance,backtest,base,2026-01-17,-17.89,-29.092,23.682
+Day-ahead to imbalance,backtest,base,2026-01-18,-172.46,-183.662,23.682
+Day-ahead to imbalance,backtest,base,2026-01-19,156.45,145.248,23.682
+Day-ahead to imbalance,backtest,base,2026-01-20,32.89,21.688,23.682
+Day-ahead to imbalance,backtest,base,2026-01-21,-441.58,-452.782,23.682
+Day-ahead to imbalance,backtest,base,2026-01-22,184.52,173.318,23.682
+Day-ahead to imbalance,backtest,base,2026-01-23,183.33,172.128,23.682
+Day-ahead to imbalance,backtest,base,2026-01-24,-160.37,-171.572,23.682
+Day-ahead to imbalance,backtest,base,2026-01-25,94.27,83.068,23.682
+Day-ahead to imbalance,backtest,base,2026-01-26,-714.16,-725.362,23.682
+Day-ahead to imbalance,backtest,base,2026-01-27,-407.72,-418.922,23.682
+Day-ahead to imbalance,backtest,base,2026-01-28,390.89,379.688,23.682
+Day-ahead to imbalance,backtest,base,2026-01-29,-101.8,-113.002,23.682
+Day-ahead to imbalance,backtest,base,2026-01-30,-49.5,-60.702,23.682
+Day-ahead to imbalance,backtest,base,2026-01-31,-114.16,-125.362,23.682
+Day-ahead to imbalance,backtest,base,2026-02-01,-469.1,-480.302,23.682
+Day-ahead to imbalance,backtest,base,2026-02-02,-223.42,-234.622,23.682
+Day-ahead to imbalance,backtest,base,2026-02-03,-386.35,-397.552,23.682
+Day-ahead to imbalance,backtest,base,2026-02-04,131.27,120.068,23.682
+Day-ahead to imbalance,backtest,base,2026-02-05,-33.0,-44.202,23.682
+Day-ahead to imbalance,backtest,base,2026-02-06,180.66,169.458,23.682
+Day-ahead to imbalance,backtest,base,2026-02-07,-111.46,-122.662,23.682
+Day-ahead to imbalance,backtest,base,2026-02-08,0.93,-10.272,23.682
+Day-ahead to imbalance,backtest,base,2026-02-09,127.24,116.038,23.682
+Day-ahead to imbalance,backtest,base,2026-02-10,-154.36,-165.562,23.682
+Day-ahead to imbalance,backtest,base,2026-02-11,342.7,331.498,23.682
+Day-ahead to imbalance,backtest,base,2026-02-12,25.43,14.228,23.682
+Day-ahead to imbalance,backtest,base,2026-02-13,-48.34,-59.542,23.682
+Day-ahead to imbalance,backtest,base,2026-02-14,155.85,144.648,23.682
+Day-ahead to imbalance,backtest,base,2026-02-15,649.94,638.738,23.682
+Day-ahead to imbalance,backtest,base,2026-02-16,2.24,-8.962,23.682
+Day-ahead to imbalance,backtest,base,2026-02-17,-125.33,-136.532,23.682
+Day-ahead to imbalance,backtest,base,2026-02-18,-435.48,-446.682,23.682
+Day-ahead to imbalance,backtest,base,2026-02-19,-587.4,-598.602,23.682
+Day-ahead to imbalance,backtest,base,2026-02-20,-147.15,-158.352,23.682
+Day-ahead to imbalance,backtest,base,2026-02-21,736.24,725.038,23.682
+Day-ahead to imbalance,backtest,base,2026-02-22,-560.99,-572.192,23.682
+Day-ahead to imbalance,backtest,base,2026-02-23,291.72,280.518,23.682
+Day-ahead to imbalance,backtest,base,2026-02-24,285.94,274.738,23.682
+Day-ahead to imbalance,backtest,base,2026-02-25,-119.0,-130.202,23.682
+Day-ahead to imbalance,backtest,base,2026-02-26,319.99,308.788,23.682
+Day-ahead to imbalance,backtest,base,2026-02-27,-287.75,-298.952,23.682
+Day-ahead to imbalance,backtest,base,2026-02-28,559.86,548.658,23.682
+Day-ahead to imbalance,backtest,base,2026-03-01,501.88,490.678,23.682
+Day-ahead to imbalance,backtest,base,2026-03-02,940.84,929.638,23.682
+Day-ahead to imbalance,backtest,base,2026-03-03,298.23,287.028,23.682
+Day-ahead to imbalance,backtest,base,2026-03-04,925.12,913.918,23.682
+Day-ahead to imbalance,backtest,base,2026-03-05,139.53,128.328,23.682
+Day-ahead to imbalance,backtest,base,2026-03-06,-241.6,-252.802,23.682
+Day-ahead to imbalance,backtest,base,2026-03-07,-1697.19,-1708.392,23.682
+Day-ahead to imbalance,backtest,base,2026-03-08,191.79,180.588,23.682
+Day-ahead to imbalance,backtest,base,2026-03-09,150.8,139.598,23.682
+Day-ahead to imbalance,backtest,base,2026-03-10,-360.4,-371.602,23.682
+Day-ahead to imbalance,backtest,base,2026-03-11,420.08,408.878,23.682
+Day-ahead to imbalance,backtest,base,2026-03-12,167.49,156.288,23.682
+Day-ahead to imbalance,backtest,base,2026-03-13,725.72,714.518,23.682
+Day-ahead to imbalance,backtest,base,2026-03-14,-374.88,-386.082,23.682
+Day-ahead to imbalance,backtest,base,2026-03-15,279.86,268.658,23.682
+Day-ahead to imbalance,backtest,base,2026-03-16,513.07,501.868,23.682
+Day-ahead to imbalance,backtest,base,2026-03-17,-39.37,-50.572,23.682
+Day-ahead to imbalance,backtest,base,2026-03-18,-114.85,-126.052,23.682
+Day-ahead to imbalance,backtest,base,2026-03-19,-92.67,-103.872,23.682
+Day-ahead to imbalance,backtest,base,2026-03-20,85.64,74.438,23.682
+Day-ahead to imbalance,backtest,base,2026-03-21,31.67,20.468,23.682
+Day-ahead to imbalance,backtest,base,2026-03-22,-1509.41,-1520.612,23.682
+Day-ahead to imbalance,backtest,base,2026-03-23,-113.8,-125.002,23.682
+Day-ahead to imbalance,backtest,base,2026-03-24,19.76,8.558,23.682
+Day-ahead to imbalance,backtest,base,2026-03-25,283.02,271.818,23.682
+Day-ahead to imbalance,backtest,base,2026-03-26,874.25,863.048,23.682
+Day-ahead to imbalance,backtest,base,2026-03-27,-819.09,-830.292,23.682
+Day-ahead to imbalance,backtest,base,2026-03-28,-41.54,-52.742,23.682
+Day-ahead to imbalance,backtest,base,2026-03-29,23.21,12.008,23.682
+Day-ahead to imbalance,backtest,base,2026-03-30,136.63,125.428,23.682
+Day-ahead to imbalance,backtest,base,2026-03-31,1119.26,1108.058,23.682
+Day-ahead to imbalance,backtest,base,2026-04-01,448.03,436.828,23.682
+Day-ahead to imbalance,backtest,base,2026-04-02,-56.5,-67.702,23.682
+Day-ahead to imbalance,backtest,base,2026-04-03,153.57,142.368,23.682
+Day-ahead to imbalance,backtest,base,2026-04-04,-234.4,-245.602,23.682
+Day-ahead to imbalance,backtest,base,2026-04-05,526.31,515.108,23.682
+Day-ahead to imbalance,backtest,base,2026-04-06,-192.51,-203.712,23.682
+Day-ahead to imbalance,backtest,base,2026-04-07,-26.12,-37.322,23.682
+Day-ahead to imbalance,backtest,base,2026-04-08,124.7,113.498,23.682
+Day-ahead to imbalance,backtest,base,2026-04-09,40.83,29.628,23.682
+Day-ahead to imbalance,backtest,base,2026-04-10,-160.68,-171.882,23.682
+Day-ahead to imbalance,backtest,base,2026-04-11,-140.69,-151.892,23.682
+Day-ahead to imbalance,backtest,base,2026-04-12,349.4,338.198,23.682
+Day-ahead to imbalance,backtest,base,2026-04-13,-563.76,-574.962,23.682
+Day-ahead to imbalance,backtest,base,2026-04-14,-521.51,-532.712,23.682
+Day-ahead to imbalance,backtest,base,2026-04-15,145.74,134.538,23.682
+Day-ahead to imbalance,backtest,base,2026-04-16,272.16,260.958,23.682
+Day-ahead to imbalance,backtest,base,2026-04-17,8.05,-3.152,23.682
+Day-ahead to imbalance,backtest,base,2026-04-18,-58.01,-69.212,23.682
+Day-ahead to imbalance,backtest,base,2026-04-19,234.54,223.338,23.682
+Day-ahead to imbalance,backtest,base,2026-04-20,-136.52,-147.722,23.682
+Day-ahead to imbalance,backtest,base,2026-04-21,112.13,100.928,23.682
+Day-ahead to imbalance,backtest,base,2026-04-22,-196.23,-207.432,23.682
+Day-ahead to imbalance,backtest,base,2026-04-23,-169.33,-180.532,23.682
+Day-ahead to imbalance,backtest,base,2026-04-24,-193.49,-204.692,23.682
+Day-ahead to imbalance,backtest,base,2026-04-25,558.83,547.628,23.682
+Day-ahead to imbalance,backtest,base,2026-04-26,559.45,548.248,23.682
+Day-ahead to imbalance,backtest,base,2026-04-27,358.25,347.048,23.682
+Day-ahead to imbalance,backtest,base,2026-04-28,381.74,370.538,23.682
+Day-ahead to imbalance,backtest,base,2026-04-29,-181.03,-192.232,23.682
+Day-ahead to imbalance,backtest,base,2026-04-30,-253.22,-264.422,23.682
+Day-ahead to imbalance,backtest,base,2026-05-01,-952.56,-963.762,23.682
+Day-ahead to imbalance,backtest,base,2026-05-02,-227.5,-238.702,23.682
+Day-ahead to imbalance,backtest,base,2026-05-03,67.23,56.028,23.682
+Day-ahead to imbalance,backtest,base,2026-05-04,339.37,328.168,23.682
+Day-ahead to imbalance,backtest,base,2026-05-05,-301.14,-312.342,23.682
+Day-ahead to imbalance,backtest,base,2026-05-06,399.53,388.328,23.682
+Day-ahead to imbalance,backtest,base,2026-05-07,-316.6,-327.802,23.682
+Day-ahead to imbalance,backtest,base,2026-05-08,-216.99,-228.192,23.682
+Day-ahead to imbalance,backtest,base,2026-05-09,-216.72,-227.922,23.682
+Day-ahead to imbalance,backtest,base,2026-05-10,296.42,285.218,23.682
+Day-ahead to imbalance,backtest,base,2026-05-11,370.32,359.118,23.682
+Day-ahead to imbalance,backtest,base,2026-05-12,-2085.0,-2096.202,23.682
+Day-ahead to imbalance,backtest,base,2026-05-13,384.38,373.178,23.682
+Day-ahead to imbalance,backtest,base,2026-05-14,436.68,425.478,23.682
+Day-ahead to imbalance,backtest,base,2026-05-15,147.53,136.328,23.682
+Day-ahead to imbalance,backtest,base,2026-05-16,1.65,-9.552,23.682
+Day-ahead to imbalance,backtest,base,2026-05-17,180.84,169.638,23.682
+Day-ahead to imbalance,backtest,base,2026-05-18,42.18,30.978,23.682
+Day-ahead to imbalance,backtest,base,2026-05-19,-5.6,-16.802,23.682
+Day-ahead to imbalance,backtest,base,2026-05-20,-56.59,-67.792,23.682
+Day-ahead to imbalance,backtest,base,2026-05-21,156.22,145.018,23.682
+Day-ahead to imbalance,backtest,base,2026-05-22,-95.09,-106.292,23.682
+Day-ahead to imbalance,backtest,base,2026-05-23,172.6,161.398,23.682
+Day-ahead to imbalance,backtest,base,2026-05-24,130.48,119.278,23.682
+Day-ahead to imbalance,backtest,base,2026-05-25,-559.56,-570.762,23.682
+Day-ahead to imbalance,backtest,base,2026-05-26,73.07,61.868,23.682
+Day-ahead to imbalance,backtest,base,2026-05-27,412.44,401.238,23.682
+Day-ahead to imbalance,backtest,base,2026-05-28,-345.39,-356.592,23.682
+Day-ahead to imbalance,backtest,base,2026-05-29,-341.78,-352.982,23.682
+Day-ahead to imbalance,backtest,base,2026-05-30,-496.39,-507.592,23.682
+Day-ahead to imbalance,backtest,base,2026-05-31,-1121.28,-1132.482,23.682
+Day-ahead to imbalance,backtest,base,2026-06-01,788.11,776.908,23.682
+Day-ahead to imbalance,backtest,base,2026-06-02,303.59,292.388,23.682
+Day-ahead to imbalance,backtest,base,2026-06-03,-103.45,-114.652,23.682
+Day-ahead to imbalance,backtest,base,2026-06-04,-1355.07,-1366.272,23.682
+Day-ahead to imbalance,backtest,base,2026-06-05,87.39,76.188,23.682
+Day-ahead to imbalance,backtest,base,2026-06-06,-239.87,-251.072,23.682
+Day-ahead to imbalance,backtest,base,2026-06-07,1.85,-9.352,23.682
+Day-ahead to imbalance,backtest,base,2026-06-08,480.24,469.038,23.682
+Day-ahead to imbalance,backtest,base,2026-06-09,511.25,500.048,23.682
+Day-ahead to imbalance,backtest,base,2026-06-10,665.76,654.558,23.682
+Day-ahead to imbalance,backtest,base,2026-06-11,-805.86,-817.062,23.682
+Day-ahead to imbalance,backtest,base,2026-06-12,-227.91,-239.112,23.682
+Day-ahead to imbalance,backtest,base,2026-06-13,37.24,26.038,23.682
+Day-ahead to imbalance,backtest,base,2026-06-14,-295.11,-306.312,23.682
+Day-ahead to imbalance,backtest,base,2026-06-15,-123.08,-134.282,23.682
+Day-ahead to imbalance,backtest,base,2026-06-16,-85.03,-96.232,23.682
+Day-ahead to imbalance,backtest,base,2026-06-17,1367.47,1356.268,23.682
+Day-ahead to imbalance,backtest,base,2026-06-18,-969.78,-980.982,23.682
+Day-ahead to imbalance,backtest,base,2026-06-19,260.52,249.318,23.682
+Day-ahead to imbalance,backtest,base,2026-06-20,-1422.09,-1433.292,23.682
+Day-ahead to imbalance,backtest,base,2026-06-21,-48.56,-59.762,23.682
+Day-ahead to imbalance,backtest,base,2026-06-22,744.47,733.268,23.682
+Day-ahead to imbalance,backtest,base,2026-06-23,-540.34,-551.542,23.682
+Day-ahead to imbalance,backtest,base,2026-06-24,224.24,213.038,23.682
+Day-ahead to imbalance,backtest,base,2026-06-25,-306.47,-317.672,23.682
+Day-ahead to imbalance,backtest,base,2026-06-26,-28.82,-40.022,23.682
+Day-ahead to imbalance,backtest,base,2026-06-27,-882.63,-893.832,23.682
+Day-ahead to imbalance,backtest,base,2026-06-28,-98.98,-110.182,23.682
+Day-ahead to imbalance,backtest,base,2026-06-29,-224.27,-235.472,23.682
+Day-ahead to imbalance,backtest,base,2026-06-30,211.18,199.978,23.682
+Day-ahead to imbalance,backtest,base,2026-07-01,-364.37,-375.572,23.682
+Day-ahead to imbalance,backtest,base,2026-07-02,-1.81,-13.012,23.682
+Day-ahead to imbalance,backtest,base,2026-07-03,-581.2,-592.402,23.682
+Day-ahead to imbalance,backtest,base,2026-07-04,-325.38,-336.582,23.682
+Day-ahead to imbalance,backtest,base,2026-07-05,-13.15,-24.352,23.682
+Day-ahead to imbalance,backtest,base,2026-07-06,92.32,81.118,23.682
+Day-ahead to imbalance,backtest,base,2026-07-07,1039.34,1028.138,23.682
+Day-ahead to imbalance,backtest,base,2026-07-08,567.69,556.488,23.682
+Day-ahead to imbalance,backtest,base,2026-07-09,-631.45,-642.652,23.682
+Day-ahead to imbalance,backtest,base,2026-07-10,-130.41,-141.612,23.682
+Day-ahead to imbalance,backtest,base,2026-07-11,816.56,805.358,23.682
+Day-ahead to imbalance,backtest,base,2026-07-12,-181.5,-192.702,23.682
+Day-ahead to imbalance,backtest,base,2026-07-13,123.01,111.808,23.682
+Day-ahead to imbalance,backtest,base,2026-07-14,347.71,336.508,23.682
+Day-ahead to imbalance,backtest,base,2026-07-15,-214.35,-225.552,23.682
+Day-ahead to imbalance,backtest,base,2026-07-16,-452.18,-463.382,23.682
+Day-ahead to imbalance,backtest,base,2026-07-17,757.25,746.048,23.682
+Day-ahead to imbalance,backtest,base,2026-07-18,830.08,818.878,23.682
+Day-ahead to imbalance,backtest,base,2026-07-19,645.08,633.878,23.682
+Day-ahead to imbalance,backtest,base,2026-07-20,247.03,235.828,23.682
+Day-ahead to imbalance,backtest,base,2026-07-21,115.29,104.088,23.682
+Day-ahead to imbalance,backtest,base,2026-07-22,129.77,118.568,23.682
+Day-ahead to imbalance,backtest,base,2026-07-23,-247.65,-258.852,23.682
+Day-ahead to imbalance,backtest,base,2026-07-24,1054.46,1043.258,23.682
+Day-ahead to imbalance,backtest,base,2026-07-25,95.03,83.828,23.682
+Day-ahead to imbalance,backtest,base,2026-07-26,-549.04,-560.242,23.682
+Day-ahead to imbalance,backtest,base,2026-07-27,472.17,460.968,23.682
+Day-ahead to imbalance,backtest,base,2026-07-28,106.29,95.088,23.682
+Day-ahead to imbalance,backtest,base,2026-07-29,596.66,585.458,23.682
+Day-ahead to imbalance,backtest,base,2026-07-30,-414.18,-425.382,23.682
+Day-ahead to imbalance,backtest,base,2026-07-31,-284.27,-295.472,23.682
+Day-ahead to imbalance,backtest,base,2026-08-01,-129.39,-140.592,23.682
+Day-ahead to imbalance,backtest,base,2026-08-02,423.35,412.148,23.682
+Day-ahead to imbalance,backtest,base,2026-08-03,609.83,598.628,23.682
+Day-ahead to imbalance,backtest,base,2026-08-04,815.96,804.758,23.682
+Day-ahead to imbalance,backtest,base,2026-08-05,131.32,120.118,23.682
+Day-ahead to imbalance,backtest,base,2026-08-06,374.28,363.078,23.682
+Day-ahead to imbalance,backtest,base,2026-08-07,138.01,126.808,23.682
+Day-ahead to imbalance,backtest,base,2026-08-08,-35.74,-46.942,23.682
+Day-ahead to imbalance,backtest,base,2026-08-09,128.46,117.258,23.682
+Day-ahead to imbalance,backtest,base,2026-08-10,17.55,6.348,23.682
+Day-ahead to imbalance,backtest,base,2026-08-11,469.35,458.148,23.682
+Day-ahead to imbalance,backtest,base,2026-08-12,-192.79,-203.992,23.682
+Day-ahead to imbalance,backtest,base,2026-08-13,-381.85,-393.052,23.682
+Day-ahead to imbalance,backtest,base,2026-08-14,236.06,224.858,23.682
+Day-ahead to imbalance,backtest,base,2026-08-15,227.64,216.438,23.682
+Day-ahead to imbalance,backtest,base,2026-08-16,436.6,425.398,23.682
+Day-ahead to imbalance,backtest,base,2026-08-17,652.46,641.258,23.682
+Day-ahead to imbalance,backtest,base,2026-08-18,476.95,465.748,23.682
+Day-ahead to imbalance,backtest,base,2026-08-19,422.38,411.178,23.682
+Day-ahead to imbalance,backtest,base,2026-08-20,154.3,143.098,23.682
+Day-ahead to imbalance,backtest,base,2026-08-21,-97.87,-109.072,23.682
+Day-ahead to imbalance,backtest,base,2026-08-22,-250.98,-262.182,23.682
+Day-ahead to imbalance,backtest,base,2026-08-23,-13.01,-24.212,23.682
+Day-ahead to imbalance,backtest,base,2026-08-24,-38.01,-49.212,23.682
+Day-ahead to imbalance,backtest,base,2026-08-25,-396.7,-407.902,23.682
+Day-ahead to imbalance,backtest,base,2026-08-26,-19.84,-31.042,23.682
+Day-ahead to imbalance,backtest,base,2026-08-27,-177.72,-188.922,23.682
+Day-ahead to imbalance,backtest,base,2026-08-28,1761.89,1750.688,23.682
+Day-ahead to imbalance,backtest,base,2026-08-29,-660.3,-671.502,23.682
+Day-ahead to imbalance,backtest,base,2026-08-30,7.9,-3.302,23.682
+Day-ahead to imbalance,backtest,base,2026-08-31,-477.22,-488.422,23.682
+Day-ahead to imbalance,backtest,base,2026-09-01,711.47,700.268,23.682
+Day-ahead to imbalance,backtest,base,2026-09-02,704.23,693.028,23.682
+Day-ahead to imbalance,backtest,base,2026-09-03,226.51,215.308,23.682
+Day-ahead to imbalance,backtest,base,2026-09-04,-1448.95,-1460.152,23.682
+Day-ahead to imbalance,backtest,base,2026-09-05,-494.08,-505.282,23.682
+Day-ahead to imbalance,backtest,base,2026-09-06,-219.78,-230.982,23.682
+Day-ahead to imbalance,backtest,base,2026-09-07,1117.16,1105.958,23.682
+Day-ahead to imbalance,backtest,base,2026-09-08,416.6,405.398,23.682
+Day-ahead to imbalance,backtest,base,2026-09-09,-574.86,-586.062,23.682
+Day-ahead to imbalance,backtest,base,2026-09-10,-771.63,-782.832,23.682
+Day-ahead to imbalance,backtest,base,2026-09-11,-146.25,-157.452,23.682
+Day-ahead to imbalance,backtest,base,2026-09-12,-55.9,-67.102,23.682
+Day-ahead to imbalance,backtest,base,2026-09-13,276.16,264.958,23.682
+Day-ahead to imbalance,backtest,base,2026-09-14,277.47,266.268,23.682
+Day-ahead to imbalance,backtest,base,2026-09-15,-225.45,-236.652,23.682
+Day-ahead to imbalance,backtest,base,2026-09-16,-150.38,-161.582,23.682
+Day-ahead to imbalance,backtest,base,2026-09-17,-156.23,-167.432,23.682
+Day-ahead to imbalance,backtest,base,2026-09-18,-75.75,-86.952,23.682
+Day-ahead to imbalance,backtest,base,2026-09-19,-265.79,-276.992,23.682
+Day-ahead to imbalance,backtest,base,2026-09-20,-152.97,-164.172,23.682
+Day-ahead to imbalance,backtest,base,2026-09-21,938.61,927.408,23.682
+Day-ahead to imbalance,backtest,base,2026-09-22,142.01,130.808,23.682
+Day-ahead to imbalance,backtest,base,2026-09-23,-881.78,-892.982,23.682
+Day-ahead to imbalance,backtest,base,2026-09-24,-140.62,-151.822,23.682
+Day-ahead to imbalance,backtest,base,2026-09-25,93.24,82.038,23.682
+Day-ahead to imbalance,backtest,base,2026-09-26,-434.13,-445.332,23.682
+Day-ahead to imbalance,backtest,base,2026-09-27,-332.4,-343.602,23.682
+Day-ahead to imbalance,backtest,base,2026-09-28,212.66,201.458,23.682
+Day-ahead to imbalance,backtest,base,2026-09-29,-493.82,-505.022,23.682
+Day-ahead to imbalance,backtest,base,2026-09-30,-331.82,-343.022,23.682
+Day-ahead to imbalance,backtest,base,2026-10-01,264.66,253.458,23.682
+Day-ahead to imbalance,backtest,base,2026-10-02,-152.35,-163.552,23.682
+Day-ahead to imbalance,backtest,base,2026-10-03,110.23,99.028,23.682
+Day-ahead to imbalance,backtest,base,2026-10-04,1028.84,1017.638,23.682
+Day-ahead to imbalance,backtest,base,2026-10-05,-434.14,-445.342,23.682
+Day-ahead to imbalance,backtest,base,2026-10-06,467.47,456.268,23.682
+Day-ahead to imbalance,backtest,base,2026-10-07,-686.31,-697.512,23.682
+Day-ahead to imbalance,backtest,base,2026-10-08,-310.72,-321.922,23.682
+Day-ahead to imbalance,backtest,base,2026-10-09,-91.17,-102.372,23.682
+Day-ahead to imbalance,backtest,base,2026-10-10,-190.6,-201.802,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-02,-519.71,-530.912,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-03,-21.31,-32.512,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-04,-465.59,-476.792,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-05,-60.64,-71.842,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-06,1644.79,1633.588,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-07,748.95,737.748,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-08,-427.21,-438.412,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-09,67.28,56.078,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-10,228.98,217.778,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-11,-448.22,-459.422,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-12,-331.85,-343.052,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-13,542.24,531.038,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-14,-28.3,-39.502,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-15,43.58,32.378,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-16,10.0,-1.202,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-17,-135.58,-146.782,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-18,-541.83,-553.032,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-19,-373.41,-384.612,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-20,104.19,92.988,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-21,183.97,172.768,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-22,35.41,24.208,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-23,-214.42,-225.622,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-24,598.37,587.168,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-25,625.15,613.948,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-26,612.05,600.848,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-27,-122.23,-133.432,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-28,-225.35,-236.552,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-29,296.66,285.458,23.682
+Day-ahead to imbalance,backtest,limit,2025-11-30,-284.04,-295.242,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-01,-76.46,-87.662,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-02,1885.47,1874.268,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-03,643.42,632.218,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-04,34.87,23.668,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-05,335.76,324.558,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-06,-63.89,-75.092,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-07,-108.62,-119.822,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-08,-192.43,-203.632,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-09,-255.8,-267.002,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-10,81.54,70.338,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-11,37.7,26.498,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-12,-316.86,-328.062,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-13,47.26,36.058,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-14,48.9,37.698,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-15,224.21,213.008,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-16,264.38,253.178,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-17,103.55,92.348,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-18,1589.72,1578.518,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-19,507.18,495.978,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-20,61.19,49.988,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-21,-272.9,-284.102,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-22,-301.04,-312.242,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-23,91.46,80.258,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-24,135.79,124.588,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-25,8.15,-3.052,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-26,249.57,238.368,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-27,189.22,178.018,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-28,5.14,-6.062,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-29,-246.27,-257.472,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-30,196.68,185.478,23.682
+Day-ahead to imbalance,backtest,limit,2025-12-31,455.41,444.208,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-01,177.16,165.958,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-02,183.65,172.448,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-03,144.19,132.988,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-04,194.27,183.068,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-05,149.29,138.088,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-06,15.48,4.278,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-07,-63.98,-75.182,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-08,686.33,675.128,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-09,418.56,407.358,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-10,209.81,198.608,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-11,133.08,121.878,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-12,453.02,441.818,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-13,583.03,571.828,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-14,36.71,25.508,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-15,314.7,303.498,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-16,-642.71,-653.912,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-17,-17.89,-29.092,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-18,-172.46,-183.662,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-19,156.45,145.248,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-20,32.89,21.688,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-21,-441.58,-452.782,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-22,184.52,173.318,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-23,183.33,172.128,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-24,-160.37,-171.572,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-25,94.27,83.068,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-26,-714.16,-725.362,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-27,-407.72,-418.922,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-28,390.89,379.688,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-29,-101.8,-113.002,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-30,-49.5,-60.702,23.682
+Day-ahead to imbalance,backtest,limit,2026-01-31,-114.16,-125.362,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-01,-469.1,-480.302,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-02,-223.42,-234.622,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-03,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-04,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-05,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-06,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-07,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-08,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-09,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-10,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-11,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-12,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-13,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-14,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-15,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-16,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-17,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-18,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-19,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-20,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-21,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-22,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-23,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-24,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-25,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-26,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-27,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-02-28,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-01,501.88,490.678,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-02,940.84,929.638,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-03,298.23,287.028,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-04,925.12,913.918,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-05,139.53,128.328,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-06,-241.6,-252.802,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-07,-1697.19,-1708.392,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-08,191.79,180.588,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-09,150.8,139.598,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-10,-360.4,-371.602,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-11,420.08,408.878,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-12,167.49,156.288,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-13,725.72,714.518,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-14,-374.88,-386.082,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-15,279.86,268.658,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-16,513.07,501.868,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-17,-39.37,-50.572,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-18,-114.85,-126.052,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-19,-92.67,-103.872,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-20,85.64,74.438,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-21,31.67,20.468,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-22,-1509.41,-1520.612,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-23,-113.8,-125.002,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-24,19.76,8.558,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-25,283.02,271.818,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-26,874.25,863.048,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-27,-819.09,-830.292,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-28,-41.54,-52.742,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-29,23.21,12.008,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-30,136.63,125.428,23.682
+Day-ahead to imbalance,backtest,limit,2026-03-31,1119.26,1108.058,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-01,448.03,436.828,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-02,-56.5,-67.702,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-03,153.57,142.368,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-04,-234.4,-245.602,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-05,526.31,515.108,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-06,-192.51,-203.712,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-07,-26.12,-37.322,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-08,124.7,113.498,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-09,40.83,29.628,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-10,-160.68,-171.882,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-11,-140.69,-151.892,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-12,349.4,338.198,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-13,-563.76,-574.962,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-14,-521.51,-532.712,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-15,145.74,134.538,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-16,272.16,260.958,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-17,8.05,-3.152,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-18,-58.01,-69.212,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-19,234.54,223.338,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-20,-136.52,-147.722,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-21,112.13,100.928,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-22,-196.23,-207.432,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-23,-169.33,-180.532,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-24,-193.49,-204.692,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-25,558.83,547.628,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-26,559.45,548.248,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-27,358.25,347.048,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-28,381.74,370.538,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-29,-181.03,-192.232,23.682
+Day-ahead to imbalance,backtest,limit,2026-04-30,-253.22,-264.422,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-01,-952.56,-963.762,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-02,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-03,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-04,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-05,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-06,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-07,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-08,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-09,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-10,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-11,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-12,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-13,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-14,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-15,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-16,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-17,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-18,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-19,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-20,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-21,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-22,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-23,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-24,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-25,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-26,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-27,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-28,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-29,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-30,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-05-31,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-01,788.11,776.908,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-02,303.59,292.388,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-03,-103.45,-114.652,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-04,-1355.07,-1366.272,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-05,87.39,76.188,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-06,-239.87,-251.072,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-07,1.85,-9.352,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-08,480.24,469.038,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-09,511.25,500.048,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-10,665.76,654.558,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-11,-805.86,-817.062,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-12,-227.91,-239.112,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-13,37.24,26.038,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-14,-295.11,-306.312,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-15,-123.08,-134.282,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-16,-85.03,-96.232,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-17,1367.47,1356.268,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-18,-969.78,-980.982,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-19,260.52,249.318,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-20,-1422.09,-1433.292,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-21,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-22,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-23,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-24,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-25,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-26,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-27,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-28,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-29,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-06-30,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-01,-364.37,-375.572,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-02,-1.81,-13.012,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-03,-581.2,-592.402,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-04,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-05,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-06,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-07,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-08,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-09,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-10,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-11,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-12,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-13,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-14,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-15,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-16,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-17,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-18,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-19,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-20,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-21,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-22,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-23,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-24,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-25,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-26,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-27,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-28,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-29,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-30,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-07-31,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-01,-129.39,-140.592,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-02,423.35,412.148,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-03,609.83,598.628,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-04,815.96,804.758,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-05,131.32,120.118,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-06,374.28,363.078,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-07,138.01,126.808,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-08,-35.74,-46.942,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-09,128.46,117.258,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-10,17.55,6.348,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-11,469.35,458.148,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-12,-192.79,-203.992,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-13,-381.85,-393.052,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-14,236.06,224.858,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-15,227.64,216.438,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-16,436.6,425.398,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-17,652.46,641.258,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-18,476.95,465.748,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-19,422.38,411.178,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-20,154.3,143.098,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-21,-97.87,-109.072,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-22,-250.98,-262.182,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-23,-13.01,-24.212,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-24,-38.01,-49.212,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-25,-396.7,-407.902,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-26,-19.84,-31.042,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-27,-177.72,-188.922,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-28,1761.89,1750.688,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-29,-660.3,-671.502,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-30,7.9,-3.302,23.682
+Day-ahead to imbalance,backtest,limit,2026-08-31,-477.22,-488.422,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-01,711.47,700.268,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-02,704.23,693.028,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-03,226.51,215.308,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-04,-1448.95,-1460.152,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-05,-494.08,-505.282,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-06,-219.78,-230.982,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-07,1117.16,1105.958,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-08,416.6,405.398,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-09,-574.86,-586.062,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-10,-771.63,-782.832,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-11,-146.25,-157.452,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-12,-55.9,-67.102,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-13,276.16,264.958,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-14,277.47,266.268,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-15,-225.45,-236.652,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-16,-150.38,-161.582,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-17,-156.23,-167.432,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-18,-75.75,-86.952,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-19,-265.79,-276.992,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-20,-152.97,-164.172,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-21,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-22,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-23,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-24,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-25,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-26,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-27,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-28,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-29,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-09-30,0.0,-9.189,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-01,264.66,253.458,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-02,-152.35,-163.552,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-03,110.23,99.028,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-04,1028.84,1017.638,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-05,-434.14,-445.342,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-06,467.47,456.268,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-07,-686.31,-697.512,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-08,-310.72,-321.922,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-09,-91.17,-102.372,23.682
+Day-ahead to imbalance,backtest,limit,2026-10-10,-190.6,-201.802,23.682
+Day-ahead to imbalance,live,base,2026-10-17,809.02,797.818,23.682
+Day-ahead to imbalance,live,base,2026-10-18,494.15,482.948,23.682
+Day-ahead to imbalance,live,base,2026-10-19,-249.22,-260.422,23.682
+Day-ahead to imbalance,live,base,2026-10-20,-118.05,-129.252,23.682
+Day-ahead to imbalance,live,base,2026-10-21,117.98,106.778,23.682
+Day-ahead to imbalance,live,base,2026-10-22,-689.1,-700.302,23.682
+Day-ahead to imbalance,live,base,2026-10-23,754.98,743.778,23.682
+Day-ahead to imbalance,live,base,2026-10-24,11.28,0.078,23.682
+Day-ahead to imbalance,live,base,2026-10-25,174.37,163.168,23.682
+Day-ahead to imbalance,live,base,2026-10-26,-159.68,-170.882,23.682
+Day-ahead to imbalance,live,base,2026-10-27,755.67,744.468,23.682
+Day-ahead to imbalance,live,base,2026-10-28,-549.86,-561.062,23.682
+Day-ahead to imbalance,live,base,2026-10-29,430.53,419.328,23.682
+Day-ahead to imbalance,live,base,2026-10-30,265.7,254.498,23.682
+Day-ahead to imbalance,live,base,2026-10-31,-17.32,-28.522,23.682
+Day-ahead to imbalance,live,base,2026-11-01,-19.42,-30.622,23.682
+Day-ahead to imbalance,live,base,2026-11-02,527.22,516.018,23.682
+Day-ahead to imbalance,live,base,2026-11-03,750.32,739.118,23.682
+Day-ahead to imbalance,live,base,2026-11-04,-814.34,-825.542,23.682
+Day-ahead to imbalance,live,base,2026-11-05,-31.57,-42.772,23.682
+Day-ahead to imbalance,live,base,2026-11-06,51.32,40.118,23.682
+Day-ahead to imbalance,live,base,2026-11-07,-217.8,-229.002,23.682
+Day-ahead to imbalance,live,base,2026-11-08,-390.43,-401.632,23.682
+Day-ahead to imbalance,live,base,2026-11-09,121.31,110.108,23.682
+Day-ahead to imbalance,live,base,2026-11-10,449.63,438.428,23.682
+Day-ahead to imbalance,live,base,2026-11-11,-331.6,-342.802,23.682
+Day-ahead to imbalance,live,base,2026-11-12,85.81,74.608,23.682
+Day-ahead to imbalance,live,base,2026-11-13,184.64,173.438,23.682
+Day-ahead to imbalance,live,base,2026-11-14,906.65,895.448,23.682
+Day-ahead to imbalance,live,base,2026-11-15,-197.39,-208.592,23.682
+Day-ahead to imbalance,live,base,2026-11-16,813.39,802.188,23.682
+Day-ahead to imbalance,live,base,2026-11-17,-458.1,-469.302,23.682
+Day-ahead to imbalance,live,base,2026-11-18,-489.37,-500.572,23.682
+Day-ahead to imbalance,live,base,2026-11-19,37.81,26.608,23.682
+Day-ahead to imbalance,live,base,2026-11-20,-39.75,-50.952,23.682
+Day-ahead to imbalance,live,base,2026-11-21,-65.74,-76.942,23.682
+Day-ahead to imbalance,live,base,2026-11-22,-108.65,-119.852,23.682
+Day-ahead to imbalance,live,base,2026-11-23,467.23,456.028,23.682
+Day-ahead to imbalance,live,base,2026-11-24,86.36,75.158,23.682
+Day-ahead to imbalance,live,base,2026-11-25,-24.57,-35.772,23.682
+Day-ahead to imbalance,live,base,2026-11-26,-39.91,-51.112,23.682
+Day-ahead to imbalance,live,base,2026-11-27,646.45,635.248,23.682
+Day-ahead to imbalance,live,base,2026-11-28,261.33,250.128,23.682
+Day-ahead to imbalance,live,base,2026-11-29,564.49,553.288,23.682
+Day-ahead to imbalance,live,base,2026-11-30,562.74,551.538,23.682
+Day-ahead to imbalance,live,base,2026-12-01,211.1,199.898,23.682
+Day-ahead to imbalance,live,base,2026-12-02,-206.99,-218.192,23.682
+Day-ahead to imbalance,live,limit,2026-10-17,809.02,797.818,23.682
+Day-ahead to imbalance,live,limit,2026-10-18,494.15,482.948,23.682
+Day-ahead to imbalance,live,limit,2026-10-19,-249.22,-260.422,23.682
+Day-ahead to imbalance,live,limit,2026-10-20,-118.05,-129.252,23.682
+Day-ahead to imbalance,live,limit,2026-10-21,117.98,106.778,23.682
+Day-ahead to imbalance,live,limit,2026-10-22,-689.1,-700.302,23.682
+Day-ahead to imbalance,live,limit,2026-10-23,754.98,743.778,23.682
+Day-ahead to imbalance,live,limit,2026-10-24,11.28,0.078,23.682
+Day-ahead to imbalance,live,limit,2026-10-25,174.37,163.168,23.682
+Day-ahead to imbalance,live,limit,2026-10-26,-159.68,-170.882,23.682
+Day-ahead to imbalance,live,limit,2026-10-27,755.67,744.468,23.682
+Day-ahead to imbalance,live,limit,2026-10-28,-549.86,-561.062,23.682
+Day-ahead to imbalance,live,limit,2026-10-29,430.53,419.328,23.682
+Day-ahead to imbalance,live,limit,2026-10-30,265.7,254.498,23.682
+Day-ahead to imbalance,live,limit,2026-10-31,-17.32,-28.522,23.682
+Day-ahead to imbalance,live,limit,2026-11-01,-19.42,-30.622,23.682
+Day-ahead to imbalance,live,limit,2026-11-02,527.22,516.018,23.682
+Day-ahead to imbalance,live,limit,2026-11-03,750.32,739.118,23.682
+Day-ahead to imbalance,live,limit,2026-11-04,-814.34,-825.542,23.682
+Day-ahead to imbalance,live,limit,2026-11-05,-31.57,-42.772,23.682
+Day-ahead to imbalance,live,limit,2026-11-06,51.32,40.118,23.682
+Day-ahead to imbalance,live,limit,2026-11-07,-217.8,-229.002,23.682
+Day-ahead to imbalance,live,limit,2026-11-08,-390.43,-401.632,23.682
+Day-ahead to imbalance,live,limit,2026-11-09,121.31,110.108,23.682
+Day-ahead to imbalance,live,limit,2026-11-10,449.63,438.428,23.682
+Day-ahead to imbalance,live,limit,2026-11-11,-331.6,-342.802,23.682
+Day-ahead to imbalance,live,limit,2026-11-12,85.81,74.608,23.682
+Day-ahead to imbalance,live,limit,2026-11-13,184.64,173.438,23.682
+Day-ahead to imbalance,live,limit,2026-11-14,906.65,895.448,23.682
+Day-ahead to imbalance,live,limit,2026-11-15,-197.39,-208.592,23.682
+Day-ahead to imbalance,live,limit,2026-11-16,813.39,802.188,23.682
+Day-ahead to imbalance,live,limit,2026-11-17,-458.1,-469.302,23.682
+Day-ahead to imbalance,live,limit,2026-11-18,-489.37,-500.572,23.682
+Day-ahead to imbalance,live,limit,2026-11-19,37.81,26.608,23.682
+Day-ahead to imbalance,live,limit,2026-11-20,-39.75,-50.952,23.682
+Day-ahead to imbalance,live,limit,2026-11-21,-65.74,-76.942,23.682
+Day-ahead to imbalance,live,limit,2026-11-22,-108.65,-119.852,23.682
+Day-ahead to imbalance,live,limit,2026-11-23,467.23,456.028,23.682
+Day-ahead to imbalance,live,limit,2026-11-24,86.36,75.158,23.682
+Day-ahead to imbalance,live,limit,2026-11-25,-24.57,-35.772,23.682
+Day-ahead to imbalance,live,limit,2026-11-26,-39.91,-51.112,23.682
+Day-ahead to imbalance,live,limit,2026-11-27,646.45,635.248,23.682
+Day-ahead to imbalance,live,limit,2026-11-28,261.33,250.128,23.682
+Day-ahead to imbalance,live,limit,2026-11-29,564.49,553.288,23.682
+Day-ahead to imbalance,live,limit,2026-11-30,562.74,551.538,23.682
+Day-ahead to imbalance,live,limit,2026-12-01,211.1,199.898,23.682
+Day-ahead to imbalance,live,limit,2026-12-02,-206.99,-218.192,23.682
+Day-ahead to imbalance,live,sized,2026-10-17,809.021,797.006,23.0
+Day-ahead to imbalance,live,sized,2026-10-18,494.15,482.092,23.5
+Day-ahead to imbalance,live,sized,2026-10-19,-249.223,-261.28,23.5
+Day-ahead to imbalance,live,sized,2026-10-20,-118.05,-130.128,23.75
+Day-ahead to imbalance,live,sized,2026-10-21,117.98,105.922,23.5
+Day-ahead to imbalance,live,sized,2026-10-22,-689.098,-701.176,23.75
+Day-ahead to imbalance,live,sized,2026-10-23,754.98,742.902,23.75
+Day-ahead to imbalance,live,sized,2026-10-24,11.28,-0.798,23.75
+Day-ahead to imbalance,live,sized,2026-10-25,174.367,162.183,25.0
+Day-ahead to imbalance,live,sized,2026-10-26,-159.677,-171.777,24.0
+Day-ahead to imbalance,live,sized,2026-10-27,771.304,759.23,23.707
+Day-ahead to imbalance,live,sized,2026-10-28,-614.76,-626.048,14.458
+Day-ahead to imbalance,live,sized,2026-10-29,140.751,129.873,9.616
+Day-ahead to imbalance,live,sized,2026-10-30,223.979,213.016,10.626
+Day-ahead to imbalance,live,sized,2026-10-31,7.158,-3.671,9.048
+Day-ahead to imbalance,live,sized,2026-11-01,-1.107,-11.839,7.913
+Day-ahead to imbalance,live,sized,2026-11-02,217.005,206.025,10.836
+Day-ahead to imbalance,live,sized,2026-11-03,488.193,477.057,12.667
+Day-ahead to imbalance,live,sized,2026-11-04,-223.157,-234.112,10.537
+Day-ahead to imbalance,live,sized,2026-11-05,67.195,56.396,8.703
+Day-ahead to imbalance,live,sized,2026-11-06,-28.477,-39.924,16.317
+Day-ahead to imbalance,live,sized,2026-11-07,-116.351,-127.236,9.706
+Day-ahead to imbalance,live,sized,2026-11-08,-375.471,-387.157,19.131
+Day-ahead to imbalance,live,sized,2026-11-09,-54.791,-66.087,14.551
+Day-ahead to imbalance,live,sized,2026-11-10,357.946,346.759,13.255
+Day-ahead to imbalance,live,sized,2026-11-11,-166.217,-177.509,14.503
+Day-ahead to imbalance,live,sized,2026-11-12,55.839,43.825,22.987
+Day-ahead to imbalance,live,sized,2026-11-13,184.644,172.587,23.5
+Day-ahead to imbalance,live,sized,2026-11-14,1016.656,1005.043,18.284
+Day-ahead to imbalance,live,sized,2026-11-15,-182.443,-194.444,22.844
+Day-ahead to imbalance,live,sized,2026-11-16,813.386,801.286,24.0
+Day-ahead to imbalance,live,sized,2026-11-17,-391.315,-402.791,16.657
+Day-ahead to imbalance,live,sized,2026-11-18,-689.439,-700.781,15.077
+Day-ahead to imbalance,live,sized,2026-11-19,13.172,1.578,18.057
+Day-ahead to imbalance,live,sized,2026-11-20,-617.382,-628.783,15.783
+Day-ahead to imbalance,live,sized,2026-11-21,-33.912,-45.846,22.047
+Day-ahead to imbalance,live,sized,2026-11-22,-25.362,-37.199,20.914
+Day-ahead to imbalance,live,sized,2026-11-23,406.009,394.363,18.661
+Day-ahead to imbalance,live,sized,2026-11-24,94.061,82.689,15.434
+Day-ahead to imbalance,live,sized,2026-11-25,30.083,18.674,15.882
+Day-ahead to imbalance,live,sized,2026-11-26,-141.335,-152.705,15.407
+Day-ahead to imbalance,live,sized,2026-11-27,389.036,377.877,12.934
+Day-ahead to imbalance,live,sized,2026-11-28,260.052,248.152,21.656
+Day-ahead to imbalance,live,sized,2026-11-29,482.639,470.741,21.621
+Day-ahead to imbalance,live,sized,2026-11-30,386.111,374.509,18.143
+Day-ahead to imbalance,live,sized,2026-12-01,204.964,193.192,20.152
+Day-ahead to imbalance,live,sized,2026-12-02,-9.482,-20.613,12.607
+Day-ahead to imbalance,live,sized,2026-12-03,-2460.377,-2471.822,16.297
+Day-ahead to imbalance,live,sized,2026-12-04,-297.524,-307.908,3.812
+Day-ahead to imbalance,live,sized + limit,2026-10-17,809.021,797.006,23.0
+Day-ahead to imbalance,live,sized + limit,2026-10-18,494.15,482.092,23.5
+Day-ahead to imbalance,live,sized + limit,2026-10-19,-249.223,-261.28,23.5
+Day-ahead to imbalance,live,sized + limit,2026-10-20,-118.05,-130.128,23.75
+Day-ahead to imbalance,live,sized + limit,2026-10-21,117.98,105.922,23.5
+Day-ahead to imbalance,live,sized + limit,2026-10-22,-689.098,-701.176,23.75
+Day-ahead to imbalance,live,sized + limit,2026-10-23,754.98,742.902,23.75
+Day-ahead to imbalance,live,sized + limit,2026-10-24,11.28,-0.798,23.75
+Day-ahead to imbalance,live,sized + limit,2026-10-25,174.367,162.183,25.0
+Day-ahead to imbalance,live,sized + limit,2026-10-26,-159.677,-171.777,24.0
+Day-ahead to imbalance,live,sized + limit,2026-10-27,771.304,759.23,23.707
+Day-ahead to imbalance,live,sized + limit,2026-10-28,-614.76,-626.048,14.458
+Day-ahead to imbalance,live,sized + limit,2026-10-29,140.751,129.873,9.616
+Day-ahead to imbalance,live,sized + limit,2026-10-30,223.979,213.016,10.626
+Day-ahead to imbalance,live,sized + limit,2026-10-31,7.158,-3.671,9.048
+Day-ahead to imbalance,live,sized + limit,2026-11-01,-1.107,-11.839,7.913
+Day-ahead to imbalance,live,sized + limit,2026-11-02,217.005,206.025,10.836
+Day-ahead to imbalance,live,sized + limit,2026-11-03,488.193,477.057,12.667
+Day-ahead to imbalance,live,sized + limit,2026-11-04,-223.157,-234.112,10.537
+Day-ahead to imbalance,live,sized + limit,2026-11-05,67.195,56.396,8.703
+Day-ahead to imbalance,live,sized + limit,2026-11-06,-28.477,-39.924,16.317
+Day-ahead to imbalance,live,sized + limit,2026-11-07,-116.351,-127.236,9.706
+Day-ahead to imbalance,live,sized + limit,2026-11-08,-375.471,-387.157,19.131
+Day-ahead to imbalance,live,sized + limit,2026-11-09,-54.791,-66.087,14.551
+Day-ahead to imbalance,live,sized + limit,2026-11-10,357.946,346.759,13.255
+Day-ahead to imbalance,live,sized + limit,2026-11-11,-166.217,-177.509,14.503
+Day-ahead to imbalance,live,sized + limit,2026-11-12,55.839,43.825,22.987
+Day-ahead to imbalance,live,sized + limit,2026-11-13,184.644,172.587,23.5
+Day-ahead to imbalance,live,sized + limit,2026-11-14,1016.656,1005.043,18.284
+Day-ahead to imbalance,live,sized + limit,2026-11-15,-182.443,-194.444,22.844
+Day-ahead to imbalance,live,sized + limit,2026-11-16,813.386,801.286,24.0
+Day-ahead to imbalance,live,sized + limit,2026-11-17,-391.315,-402.791,16.657
+Day-ahead to imbalance,live,sized + limit,2026-11-18,-689.439,-700.781,15.077
+Day-ahead to imbalance,live,sized + limit,2026-11-19,13.172,1.578,18.057
+Day-ahead to imbalance,live,sized + limit,2026-11-20,-617.382,-628.783,15.783
+Day-ahead to imbalance,live,sized + limit,2026-11-21,-33.912,-45.846,22.047
+Day-ahead to imbalance,live,sized + limit,2026-11-22,-25.362,-37.199,20.914
+Day-ahead to imbalance,live,sized + limit,2026-11-23,406.009,394.363,18.661
+Day-ahead to imbalance,live,sized + limit,2026-11-24,94.061,82.689,15.434
+Day-ahead to imbalance,live,sized + limit,2026-11-25,30.083,18.674,15.882
+Day-ahead to imbalance,live,sized + limit,2026-11-26,-141.335,-152.705,15.407
+Day-ahead to imbalance,live,sized + limit,2026-11-27,389.036,377.877,12.934
+Day-ahead to imbalance,live,sized + limit,2026-11-28,260.052,248.152,21.656
+Day-ahead to imbalance,live,sized + limit,2026-11-29,482.639,470.741,21.621
+Day-ahead to imbalance,live,sized + limit,2026-11-30,386.111,374.509,18.143
+Day-ahead to imbalance,live,sized + limit,2026-12-01,204.964,193.192,20.152
+Day-ahead to imbalance,live,sized + limit,2026-12-02,-9.482,-20.613,12.607
+Day-ahead to imbalance,live,sized + limit,2026-12-03,-2460.377,-2471.822,16.297
+Day-ahead to imbalance,live,sized + limit,2026-12-04,0.0,-10.06,3.812
