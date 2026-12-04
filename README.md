@@ -8,6 +8,10 @@ Paper trades only, 1 MW.
 
 Numbers in [results/metrics.csv](results/metrics.csv), days in [results/daily.csv](results/daily.csv).
 
+- The battery climbs almost every day, so its Sharpe ratio is very high. That leaves out what the battery costs to
+  build, which is what really decides if it pays.
+- Day-ahead to imbalance goes up and down with long drawdowns, and the small trader's fees take a large part of it.
+
 ## Strategies
 
 - Battery, day-ahead only: 1 MW / 2 MWh, plan from the price forecast, from [dk1-battery-trade](https://github.com/jacobazu/dk1-battery-trade).
