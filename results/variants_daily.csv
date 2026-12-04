@@ -2076,6 +2076,7 @@ Day-ahead to imbalance,live,base,2026-11-29,564.49,553.288,23.682
 Day-ahead to imbalance,live,base,2026-11-30,562.74,551.538,23.682
 Day-ahead to imbalance,live,base,2026-12-01,211.1,199.898,23.682
 Day-ahead to imbalance,live,base,2026-12-02,-206.99,-218.192,23.682
+Day-ahead to imbalance,live,base,2026-12-03,-4270.71,-4281.912,23.682
 Day-ahead to imbalance,live,limit,2026-10-17,809.02,797.818,23.682
 Day-ahead to imbalance,live,limit,2026-10-18,494.15,482.948,23.682
 Day-ahead to imbalance,live,limit,2026-10-19,-249.22,-260.422,23.682
@@ -2123,101 +2124,4 @@ Day-ahead to imbalance,live,limit,2026-11-29,564.49,553.288,23.682
 Day-ahead to imbalance,live,limit,2026-11-30,562.74,551.538,23.682
 Day-ahead to imbalance,live,limit,2026-12-01,211.1,199.898,23.682
 Day-ahead to imbalance,live,limit,2026-12-02,-206.99,-218.192,23.682
-Day-ahead to imbalance,live,sized,2026-10-17,809.021,797.006,23.0
-Day-ahead to imbalance,live,sized,2026-10-18,494.15,482.092,23.5
-Day-ahead to imbalance,live,sized,2026-10-19,-249.223,-261.28,23.5
-Day-ahead to imbalance,live,sized,2026-10-20,-118.05,-130.128,23.75
-Day-ahead to imbalance,live,sized,2026-10-21,117.98,105.922,23.5
-Day-ahead to imbalance,live,sized,2026-10-22,-689.098,-701.176,23.75
-Day-ahead to imbalance,live,sized,2026-10-23,754.98,742.902,23.75
-Day-ahead to imbalance,live,sized,2026-10-24,11.28,-0.798,23.75
-Day-ahead to imbalance,live,sized,2026-10-25,174.367,162.183,25.0
-Day-ahead to imbalance,live,sized,2026-10-26,-159.677,-171.777,24.0
-Day-ahead to imbalance,live,sized,2026-10-27,771.304,759.23,23.707
-Day-ahead to imbalance,live,sized,2026-10-28,-614.76,-626.048,14.458
-Day-ahead to imbalance,live,sized,2026-10-29,140.751,129.873,9.616
-Day-ahead to imbalance,live,sized,2026-10-30,223.979,213.016,10.626
-Day-ahead to imbalance,live,sized,2026-10-31,7.158,-3.671,9.048
-Day-ahead to imbalance,live,sized,2026-11-01,-1.107,-11.839,7.913
-Day-ahead to imbalance,live,sized,2026-11-02,217.005,206.025,10.836
-Day-ahead to imbalance,live,sized,2026-11-03,488.193,477.057,12.667
-Day-ahead to imbalance,live,sized,2026-11-04,-223.157,-234.112,10.537
-Day-ahead to imbalance,live,sized,2026-11-05,67.195,56.396,8.703
-Day-ahead to imbalance,live,sized,2026-11-06,-28.477,-39.924,16.317
-Day-ahead to imbalance,live,sized,2026-11-07,-116.351,-127.236,9.706
-Day-ahead to imbalance,live,sized,2026-11-08,-375.471,-387.157,19.131
-Day-ahead to imbalance,live,sized,2026-11-09,-54.791,-66.087,14.551
-Day-ahead to imbalance,live,sized,2026-11-10,357.946,346.759,13.255
-Day-ahead to imbalance,live,sized,2026-11-11,-166.217,-177.509,14.503
-Day-ahead to imbalance,live,sized,2026-11-12,55.839,43.825,22.987
-Day-ahead to imbalance,live,sized,2026-11-13,184.644,172.587,23.5
-Day-ahead to imbalance,live,sized,2026-11-14,1016.656,1005.043,18.284
-Day-ahead to imbalance,live,sized,2026-11-15,-182.443,-194.444,22.844
-Day-ahead to imbalance,live,sized,2026-11-16,813.386,801.286,24.0
-Day-ahead to imbalance,live,sized,2026-11-17,-391.315,-402.791,16.657
-Day-ahead to imbalance,live,sized,2026-11-18,-689.439,-700.781,15.077
-Day-ahead to imbalance,live,sized,2026-11-19,13.172,1.578,18.057
-Day-ahead to imbalance,live,sized,2026-11-20,-617.382,-628.783,15.783
-Day-ahead to imbalance,live,sized,2026-11-21,-33.912,-45.846,22.047
-Day-ahead to imbalance,live,sized,2026-11-22,-25.362,-37.199,20.914
-Day-ahead to imbalance,live,sized,2026-11-23,406.009,394.363,18.661
-Day-ahead to imbalance,live,sized,2026-11-24,94.061,82.689,15.434
-Day-ahead to imbalance,live,sized,2026-11-25,30.083,18.674,15.882
-Day-ahead to imbalance,live,sized,2026-11-26,-141.335,-152.705,15.407
-Day-ahead to imbalance,live,sized,2026-11-27,389.036,377.877,12.934
-Day-ahead to imbalance,live,sized,2026-11-28,260.052,248.152,21.656
-Day-ahead to imbalance,live,sized,2026-11-29,482.639,470.741,21.621
-Day-ahead to imbalance,live,sized,2026-11-30,386.111,374.509,18.143
-Day-ahead to imbalance,live,sized,2026-12-01,204.964,193.192,20.152
-Day-ahead to imbalance,live,sized,2026-12-02,-9.482,-20.613,12.607
-Day-ahead to imbalance,live,sized,2026-12-03,-2460.377,-2471.822,16.297
-Day-ahead to imbalance,live,sized,2026-12-04,-297.524,-307.908,3.812
-Day-ahead to imbalance,live,sized + limit,2026-10-17,809.021,797.006,23.0
-Day-ahead to imbalance,live,sized + limit,2026-10-18,494.15,482.092,23.5
-Day-ahead to imbalance,live,sized + limit,2026-10-19,-249.223,-261.28,23.5
-Day-ahead to imbalance,live,sized + limit,2026-10-20,-118.05,-130.128,23.75
-Day-ahead to imbalance,live,sized + limit,2026-10-21,117.98,105.922,23.5
-Day-ahead to imbalance,live,sized + limit,2026-10-22,-689.098,-701.176,23.75
-Day-ahead to imbalance,live,sized + limit,2026-10-23,754.98,742.902,23.75
-Day-ahead to imbalance,live,sized + limit,2026-10-24,11.28,-0.798,23.75
-Day-ahead to imbalance,live,sized + limit,2026-10-25,174.367,162.183,25.0
-Day-ahead to imbalance,live,sized + limit,2026-10-26,-159.677,-171.777,24.0
-Day-ahead to imbalance,live,sized + limit,2026-10-27,771.304,759.23,23.707
-Day-ahead to imbalance,live,sized + limit,2026-10-28,-614.76,-626.048,14.458
-Day-ahead to imbalance,live,sized + limit,2026-10-29,140.751,129.873,9.616
-Day-ahead to imbalance,live,sized + limit,2026-10-30,223.979,213.016,10.626
-Day-ahead to imbalance,live,sized + limit,2026-10-31,7.158,-3.671,9.048
-Day-ahead to imbalance,live,sized + limit,2026-11-01,-1.107,-11.839,7.913
-Day-ahead to imbalance,live,sized + limit,2026-11-02,217.005,206.025,10.836
-Day-ahead to imbalance,live,sized + limit,2026-11-03,488.193,477.057,12.667
-Day-ahead to imbalance,live,sized + limit,2026-11-04,-223.157,-234.112,10.537
-Day-ahead to imbalance,live,sized + limit,2026-11-05,67.195,56.396,8.703
-Day-ahead to imbalance,live,sized + limit,2026-11-06,-28.477,-39.924,16.317
-Day-ahead to imbalance,live,sized + limit,2026-11-07,-116.351,-127.236,9.706
-Day-ahead to imbalance,live,sized + limit,2026-11-08,-375.471,-387.157,19.131
-Day-ahead to imbalance,live,sized + limit,2026-11-09,-54.791,-66.087,14.551
-Day-ahead to imbalance,live,sized + limit,2026-11-10,357.946,346.759,13.255
-Day-ahead to imbalance,live,sized + limit,2026-11-11,-166.217,-177.509,14.503
-Day-ahead to imbalance,live,sized + limit,2026-11-12,55.839,43.825,22.987
-Day-ahead to imbalance,live,sized + limit,2026-11-13,184.644,172.587,23.5
-Day-ahead to imbalance,live,sized + limit,2026-11-14,1016.656,1005.043,18.284
-Day-ahead to imbalance,live,sized + limit,2026-11-15,-182.443,-194.444,22.844
-Day-ahead to imbalance,live,sized + limit,2026-11-16,813.386,801.286,24.0
-Day-ahead to imbalance,live,sized + limit,2026-11-17,-391.315,-402.791,16.657
-Day-ahead to imbalance,live,sized + limit,2026-11-18,-689.439,-700.781,15.077
-Day-ahead to imbalance,live,sized + limit,2026-11-19,13.172,1.578,18.057
-Day-ahead to imbalance,live,sized + limit,2026-11-20,-617.382,-628.783,15.783
-Day-ahead to imbalance,live,sized + limit,2026-11-21,-33.912,-45.846,22.047
-Day-ahead to imbalance,live,sized + limit,2026-11-22,-25.362,-37.199,20.914
-Day-ahead to imbalance,live,sized + limit,2026-11-23,406.009,394.363,18.661
-Day-ahead to imbalance,live,sized + limit,2026-11-24,94.061,82.689,15.434
-Day-ahead to imbalance,live,sized + limit,2026-11-25,30.083,18.674,15.882
-Day-ahead to imbalance,live,sized + limit,2026-11-26,-141.335,-152.705,15.407
-Day-ahead to imbalance,live,sized + limit,2026-11-27,389.036,377.877,12.934
-Day-ahead to imbalance,live,sized + limit,2026-11-28,260.052,248.152,21.656
-Day-ahead to imbalance,live,sized + limit,2026-11-29,482.639,470.741,21.621
-Day-ahead to imbalance,live,sized + limit,2026-11-30,386.111,374.509,18.143
-Day-ahead to imbalance,live,sized + limit,2026-12-01,204.964,193.192,20.152
-Day-ahead to imbalance,live,sized + limit,2026-12-02,-9.482,-20.613,12.607
-Day-ahead to imbalance,live,sized + limit,2026-12-03,-2460.377,-2471.822,16.297
-Day-ahead to imbalance,live,sized + limit,2026-12-04,0.0,-10.06,3.812
+Day-ahead to imbalance,live,limit,2026-12-03,-4270.71,-4281.912,23.682

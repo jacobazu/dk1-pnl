@@ -769,3 +769,4 @@ date,pnl,mwh,kind,backfilled,strategy,pnl_small
 2026-11-30,562.74,23.682,live,False,Day-ahead to imbalance,551.538
 2026-12-01,211.1,23.682,live,False,Day-ahead to imbalance,199.898
 2026-12-02,-206.99,23.682,live,False,Day-ahead to imbalance,-218.192
+2026-12-03,-4270.71,23.682,live,False,Day-ahead to imbalance,-4281.912

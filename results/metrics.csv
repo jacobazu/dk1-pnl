@@ -5,5 +5,5 @@ strategy,kind,fees,from,to,days,mean_day,total,hit_rate,per_mwh,worst_day,max_dr
 "Battery, day-ahead only",live,small trader,2026-11-15,2026-12-04,18,185.1341,3332.413,0.8333,49.2553,-29.3782,29.3782,11.7245
 Day-ahead to imbalance,backtest,as in the repos,2025-11-02,2026-10-10,343,37.0817,12719.04,0.5364,1.5658,-2085.0,7521.42,1.4674
 Day-ahead to imbalance,backtest,small trader,2025-11-02,2026-10-10,343,25.8794,8876.6262,0.5102,1.0928,-2096.2024,8283.1813,1.0241
-Day-ahead to imbalance,live,as in the repos,2026-10-17,2026-12-02,47,113.2472,5322.62,0.5532,4.782,-814.34,1402.82,5.1494
-Day-ahead to imbalance,live,small trader,2026-10-17,2026-12-02,47,102.0449,4796.1085,0.5532,4.3089,-825.5424,1458.8319,4.64
+Day-ahead to imbalance,live,as in the repos,2026-10-17,2026-12-03,48,21.9148,1051.91,0.5417,0.9254,-4270.71,4477.7,0.553
+Day-ahead to imbalance,live,small trader,2026-10-17,2026-12-03,48,10.7124,514.1961,0.5417,0.4523,-4281.9124,4500.1047,0.2703
