@@ -4,6 +4,8 @@ The battery and the day-ahead-to-imbalance test, shown the way a desk would look
 cumulative, hit rate, € per MWh, worst day, max drawdown and Sharpe ratio, with the fees a small trader pays.
 Paper trades only, 1 MW.
 
+Dashboard: [jacobazu.github.io/dk1-pnl](https://jacobazu.github.io/dk1-pnl/)
+
 ![Cumulative P&L, backtest](results/cumulative.png)
 
 Numbers in [results/metrics.csv](results/metrics.csv), days in [results/daily.csv](results/daily.csv).
