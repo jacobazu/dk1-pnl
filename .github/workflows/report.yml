@@ -1,0 +1,32 @@
+# p&l report from the other repos' result files. daily after their runs, and on a change to the script
+name: report
+
+on:
+  schedule:
+    - cron: "30 15 * * *"
+  push:
+    branches: [main]
+    paths: ["report.py", ".github/workflows/report.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: mkdir -p results && python report.py
+      - name: Save results
+        run: |
+          git config user.name jacobazu
+          git config user.email jacobqazizada12@gmail.com
+          git add results
+          git diff --cached --quiet || git commit -m "pnl"
+          git pull --rebase && git push

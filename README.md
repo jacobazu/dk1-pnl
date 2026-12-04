@@ -1,0 +1,27 @@
+# DK1 paper strategies, as P&L (WIP)
+
+The battery and the day-ahead-to-imbalance test, shown the way a desk would look at them: P&L per day and
+cumulative, hit rate, € per MWh, worst day, max drawdown and Sharpe ratio, with the fees a small trader pays.
+Paper trades only, 1 MW.
+
+![Cumulative P&L, backtest](results/cumulative.png)
+
+Numbers in [results/metrics.csv](results/metrics.csv), days in [results/daily.csv](results/daily.csv).
+
+## Strategies
+
+- Battery, day-ahead only: 1 MW / 2 MWh, plan from the price forecast, from [dk1-battery-trade](https://github.com/jacobazu/dk1-battery-trade).
+- Day-ahead to imbalance: 1 MW per quarter, from [dk1-imbalance-forecasting](https://github.com/jacobazu/dk1-imbalance-forecasting).
+
+## Fees
+
+- As in the repos: Nord Pool day-ahead 0.055 €/MWh, eSett imbalance 0.133 €/MWh, battery wear 20 €/MWh sold.
+- Small trader: Nord Pool small participant 0.140 €/MWh and at least 3,000 € a year
+  ([fee schedule 2026](https://www.nordpoolgroup.com/4a7ad8/globalassets/trading-and-services/nord-pool-fee-schedule-2026-nordic-and-baltic-market.pdf)),
+  plus eSett's 30 € a week ([eSett, Oct 2026](https://www.esett.com/app/uploads/2026/08/Imbalance-Settlement-Agreement-Appendix-1-1.10.2026-31.10.2026.pdf)).
+- Live battery days don't save MWh traded, so the small-trader fee there uses the backtest's MWh a day.
+- Backfilled live days are kept but not counted.
+
+## License
+
+Code: [MIT](LICENSE). Not trading advice.
