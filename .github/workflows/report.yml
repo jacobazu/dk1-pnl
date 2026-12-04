@@ -1,4 +1,4 @@
-# p&l report from the other repos' result files. daily after their runs, and on a change to the script
+# p&l report from the other repos' result files. daily after their runs, and on a change to the scripts
 name: report
 
 on:
@@ -6,11 +6,17 @@ on:
     - cron: "30 15 * * *"
   push:
     branches: [main]
-    paths: ["report.py", "sizing.py", "common.py", ".github/workflows/report.yml"]
+    paths: ["report.py", "sizing.py", "common.py", "page.py", ".github/workflows/report.yml"]
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   run:
@@ -24,6 +30,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: mkdir -p results && python report.py
       - run: python sizing.py
+      - run: python page.py
       - name: Save results
         run: |
           git config user.name jacobazu
@@ -31,3 +38,16 @@ jobs:
           git add results
           git diff --cached --quiet || git commit -m "pnl"
           git pull --rebase && git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
