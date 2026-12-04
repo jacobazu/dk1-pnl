@@ -12,6 +12,15 @@ Numbers in [results/metrics.csv](results/metrics.csv), days in [results/daily.cs
   build, which is what really decides if it pays.
 - Day-ahead to imbalance goes up and down with long drawdowns, and the small trader's fees take a large part of it.
 
+## Sizing and loss limit
+
+Rules in [RULES.md](RULES.md), results in [results/variants.csv](results/variants.csv).
+
+- Battery: neither helps. It almost never has a losing month, so the limit never stops it, and smaller sizes on
+  unsure days give up money without making it steadier. It stays at 1 MW.
+- Day-ahead to imbalance: the monthly loss limit roughly halves the worst drawdown and lifts the Sharpe ratio, at
+  almost no cost per day. Sizing by how sure the forecast is can only be checked on live days, judged 1 Mar 2027.
+
 ## Strategies
 
 - Battery, day-ahead only: 1 MW / 2 MWh, plan from the price forecast, from [dk1-battery-trade](https://github.com/jacobazu/dk1-battery-trade).
