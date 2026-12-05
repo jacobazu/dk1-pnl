@@ -1326,6 +1326,7 @@ strategy,kind,variant,date,pnl,pnl_small,mwh
 "Battery, day-ahead only",live,base,2026-12-03,1231.52,1219.222,3.759
 "Battery, day-ahead only",live,base,2026-12-04,676.72,664.422,3.759
 "Battery, day-ahead only",live,base,2026-12-05,116.12,103.822,3.759
+"Battery, day-ahead only",live,base,2026-12-06,133.33,121.032,3.759
 "Battery, day-ahead only",live,limit,2026-11-15,79.18,66.882,3.759
 "Battery, day-ahead only",live,limit,2026-11-16,208.16,195.862,3.759
 "Battery, day-ahead only",live,limit,2026-11-17,46.34,34.042,3.759
@@ -1345,6 +1346,7 @@ strategy,kind,variant,date,pnl,pnl_small,mwh
 "Battery, day-ahead only",live,limit,2026-12-03,1231.52,1219.222,3.759
 "Battery, day-ahead only",live,limit,2026-12-04,676.72,664.422,3.759
 "Battery, day-ahead only",live,limit,2026-12-05,116.12,103.822,3.759
+"Battery, day-ahead only",live,limit,2026-12-06,133.33,121.032,3.759
 Day-ahead to imbalance,backtest,base,2025-11-02,-519.71,-530.912,23.682
 Day-ahead to imbalance,backtest,base,2025-11-03,-21.31,-32.512,23.682
 Day-ahead to imbalance,backtest,base,2025-11-04,-465.59,-476.792,23.682

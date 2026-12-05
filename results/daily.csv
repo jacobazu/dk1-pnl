@@ -380,6 +380,7 @@ date,pnl,mwh,kind,backfilled,strategy,pnl_small
 2026-12-03,1231.52,3.759,live,False,"Battery, day-ahead only",1219.222
 2026-12-04,676.72,3.759,live,False,"Battery, day-ahead only",664.422
 2026-12-05,116.12,3.759,live,False,"Battery, day-ahead only",103.822
+2026-12-06,133.33,3.759,live,False,"Battery, day-ahead only",121.032
 2025-11-02,-519.71,23.682,backtest,False,Day-ahead to imbalance,-530.912
 2025-11-03,-21.31,23.682,backtest,False,Day-ahead to imbalance,-32.512
 2025-11-04,-465.59,23.682,backtest,False,Day-ahead to imbalance,-476.792

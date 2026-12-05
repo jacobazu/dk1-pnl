@@ -7,10 +7,10 @@ strategy,kind,variant,fees,days,mean_day,total,hit_rate,per_mwh,worst_day,max_dr
 "Battery, day-ahead only",backtest,sized,small trader,327,134.2109,43886.9723,0.8777,42.0243,-34.1282,84.1846,19.5082,,,,False,shown
 "Battery, day-ahead only",backtest,sized + limit,as in the repos,327,146.5402,47918.6342,0.9174,45.8848,-21.73,30.03,21.2959,-30.1006,0.0,0.0,False,not better
 "Battery, day-ahead only",backtest,sized + limit,small trader,327,134.2109,43886.9723,0.8777,42.0243,-34.1282,84.1846,19.5082,,,,False,shown
-"Battery, day-ahead only",live,base,as in the repos,19,193.1526,3669.9,0.8947,51.384,-17.08,17.08,12.5616,,,,,
-"Battery, day-ahead only",live,base,small trader,19,180.8545,3436.2352,0.8421,48.1124,-29.3781,29.3781,11.7618,,,,,
-"Battery, day-ahead only",live,limit,as in the repos,19,193.1526,3669.9,0.8947,51.384,-17.08,17.08,12.5616,0.0,,,False,shown
-"Battery, day-ahead only",live,limit,small trader,19,180.8545,3436.2352,0.8421,48.1124,-29.3781,29.3781,11.7618,,,,False,shown
+"Battery, day-ahead only",live,base,as in the repos,20,190.1615,3803.23,0.9,50.5883,-17.08,17.08,12.692,,,,,
+"Battery, day-ahead only",live,base,small trader,20,177.8634,3557.2671,0.85,47.3167,-29.3781,29.3781,11.8712,,,,,
+"Battery, day-ahead only",live,limit,as in the repos,20,190.1615,3803.23,0.9,50.5883,-17.08,17.08,12.692,0.0,,,False,shown
+"Battery, day-ahead only",live,limit,small trader,20,177.8634,3557.2671,0.85,47.3167,-29.3781,29.3781,11.8712,,,,False,shown
 Day-ahead to imbalance,backtest,base,as in the repos,343,37.0817,12719.04,0.5364,1.5658,-2085.0,7521.42,1.4674,,,,,
 Day-ahead to imbalance,backtest,base,small trader,343,25.8794,8876.6228,0.5102,1.0928,-2096.2024,8283.182,1.0241,,,,,
 Day-ahead to imbalance,backtest,limit,as in the repos,343,35.762,12266.38,0.379,1.5101,-1697.19,3587.41,1.6658,-1.3197,0.9201,0.9201,True,better

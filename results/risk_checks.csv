@@ -1,7 +1,7 @@
 strategy,measure,days,worse,expected,line,kupiec_p,light,size,p
-"Battery, day-ahead only",var95,19,1,0.95,0.0,0.9584,green,,
-"Battery, day-ahead only",var99,19,1,0.19,-13.7816,0.1875,amber,,
-"Battery, day-ahead only",es975,19,1,0.475,-12.9189,,green,1.3221,0.3083
+"Battery, day-ahead only",var95,20,1,1.0,0.0,1.0,green,,
+"Battery, day-ahead only",var99,20,1,0.2,-13.7816,0.1987,amber,,
+"Battery, day-ahead only",es975,20,1,0.5,-12.9189,,green,1.3221,0.3024
 Day-ahead to imbalance,var95,49,4,2.45,-641.584,0.3499,green,,
 Day-ahead to imbalance,var99,49,1,0.49,-1437.6688,0.5209,green,,
 Day-ahead to imbalance,es975,49,1,1.225,-1395.7033,,red,3.0599,0.0001
