@@ -1,0 +1,8 @@
+scenario,pnl,when
+"Worst quarter, wrong side",-2316.9,2 Jun 2025 07:30
+"Worst hour, wrong side every quarter",-4728.6,6 Mar 2025 16:00
+"Worst day, long all day",-2576.0,4 Dec 2026
+"Worst day, short all day",-5901.0,18 Jun 2025
+Positions for 6 Dec 2026 on their worst day,-4597.2,6 Mar 2025
+"Price at the cap for a quarter, wrong side",-2475.8,
+"Price at the cap for an hour, wrong side",-9903.0,

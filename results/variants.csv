@@ -7,15 +7,15 @@ strategy,kind,variant,fees,days,mean_day,total,hit_rate,per_mwh,worst_day,max_dr
 "Battery, day-ahead only",backtest,sized,small trader,327,134.2109,43886.9723,0.8777,42.0243,-34.1282,84.1846,19.5082,,,,False,shown
 "Battery, day-ahead only",backtest,sized + limit,as in the repos,327,146.5402,47918.6342,0.9174,45.8848,-21.73,30.03,21.2959,-30.1006,0.0,0.0,False,not better
 "Battery, day-ahead only",backtest,sized + limit,small trader,327,134.2109,43886.9723,0.8777,42.0243,-34.1282,84.1846,19.5082,,,,False,shown
-"Battery, day-ahead only",live,base,as in the repos,18,197.4322,3553.78,0.8889,52.5225,-17.08,17.08,12.5034,,,,,
-"Battery, day-ahead only",live,base,small trader,18,185.1341,3332.4133,0.8333,49.2509,-29.3781,29.3781,11.7245,,,,,
-"Battery, day-ahead only",live,limit,as in the repos,18,197.4322,3553.78,0.8889,52.5225,-17.08,17.08,12.5034,0.0,,,False,shown
-"Battery, day-ahead only",live,limit,small trader,18,185.1341,3332.4133,0.8333,49.2509,-29.3781,29.3781,11.7245,,,,False,shown
+"Battery, day-ahead only",live,base,as in the repos,19,193.1526,3669.9,0.8947,51.384,-17.08,17.08,12.5616,,,,,
+"Battery, day-ahead only",live,base,small trader,19,180.8545,3436.2352,0.8421,48.1124,-29.3781,29.3781,11.7618,,,,,
+"Battery, day-ahead only",live,limit,as in the repos,19,193.1526,3669.9,0.8947,51.384,-17.08,17.08,12.5616,0.0,,,False,shown
+"Battery, day-ahead only",live,limit,small trader,19,180.8545,3436.2352,0.8421,48.1124,-29.3781,29.3781,11.7618,,,,False,shown
 Day-ahead to imbalance,backtest,base,as in the repos,343,37.0817,12719.04,0.5364,1.5658,-2085.0,7521.42,1.4674,,,,,
 Day-ahead to imbalance,backtest,base,small trader,343,25.8794,8876.6228,0.5102,1.0928,-2096.2024,8283.182,1.0241,,,,,
 Day-ahead to imbalance,backtest,limit,as in the repos,343,35.762,12266.38,0.379,1.5101,-1697.19,3587.41,1.6658,-1.3197,0.9201,0.9201,True,better
 Day-ahead to imbalance,backtest,limit,small trader,343,25.17,8633.3117,0.3615,1.0628,-1708.3924,4514.7544,1.1726,,,,True,shown
-Day-ahead to imbalance,live,base,as in the repos,48,21.9148,1051.91,0.5417,0.9254,-4270.71,4477.7,0.553,,,,,
-Day-ahead to imbalance,live,base,small trader,48,10.7124,514.1956,0.5417,0.4523,-4281.9124,4500.1048,0.2703,,,,,
-Day-ahead to imbalance,live,limit,as in the repos,48,21.9148,1051.91,0.5417,0.9254,-4270.71,4477.7,0.553,0.0,,,False,shown
-Day-ahead to imbalance,live,limit,small trader,48,10.7124,514.1956,0.5417,0.4523,-4281.9124,4500.1048,0.2703,,,,False,shown
+Day-ahead to imbalance,live,base,as in the repos,49,2.8873,141.48,0.5306,0.1219,-4270.71,5388.13,0.0725,,,,,
+Day-ahead to imbalance,live,base,small trader,49,-8.315,-407.4367,0.5306,-0.3511,-4281.9124,5421.7371,-0.2088,,,,,
+Day-ahead to imbalance,live,limit,as in the repos,49,21.4676,1051.91,0.5306,0.9065,-4270.71,4477.7,0.5475,18.5802,0.3102,0.3102,True,shown
+Day-ahead to imbalance,live,limit,small trader,49,10.3062,505.0062,0.5306,0.4352,-4281.9124,4509.2942,0.2628,,,,True,shown
