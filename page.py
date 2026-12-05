@@ -4,6 +4,7 @@ from pathlib import Path
 
 import pandas as pd
 import plotly.graph_objects as go
+from plotly.subplots import make_subplots
 
 FONT = "'Instrument Sans', system-ui, sans-serif"
 INK, GREY, GRID, LINE = "#1c1917", "#78716c", "#f5f5f4", "#d6d3d1"
@@ -14,6 +15,7 @@ PLOTLY_JS = "https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.j
 daily = pd.read_csv("results/daily.csv", parse_dates=["date"])
 metrics = pd.read_csv("results/metrics.csv")
 variants = pd.read_csv("results/variants.csv")
+worst = pd.read_csv("results/worst_day.csv")
 
 
 def eur(x, d=0):
@@ -89,6 +91,28 @@ def drawdown(kind):
     return style(fig, 260)
 
 
+def worst_day():
+    w = worst
+    fig = make_subplots(rows=3, cols=1, shared_xaxes=True, row_heights=[0.55, 0.08, 0.37], vertical_spacing=0.03)
+    fig.add_trace(go.Scatter(x=w["time"], y=w["spot"], name="Spot", line=dict(color=GREY, width=2, shape="hv"),
+                             hovertemplate="%{y:,.0f} €/MWh"), 1, 1)
+    fig.add_trace(go.Scatter(x=w["time"], y=w["imbalance"], name="Imbalance price",
+                             line=dict(color=COLORS["Day-ahead to imbalance"], width=2.5, shape="hv"),
+                             hovertemplate="%{y:,.0f} €/MWh"), 1, 1)
+    for pos, label, colour in [(1, "Long", INK), (-1, "Short", "#1c7fb0")]:
+        g = w[w["position"] == pos]
+        fig.add_trace(go.Bar(x=g["time"], y=[1] * len(g), name=label, marker=dict(color=colour), hoverinfo="skip"), 2, 1)
+    fig.add_trace(go.Bar(x=w["time"], y=w["pnl"], marker=dict(color=[GREEN if v > 0 else RED for v in w["pnl"]]),
+                         showlegend=False, hovertemplate="%{y:,.0f} €"), 3, 1)
+    fig.update_layout(barmode="overlay", bargap=0)
+    fig.update_yaxes(ticksuffix=" €/MWh", row=1, col=1)
+    fig.update_yaxes(visible=False, row=2, col=1)
+    fig.update_yaxes(ticksuffix=" €", row=3, col=1)
+    fig.update_xaxes(nticks=12)
+    title = f"Worst live day, {pd.Timestamp(w['date'].iloc[0]):%d %b %Y}: {eur(w['pnl'].sum())}"
+    return card(title, style(fig, 460))
+
+
 def variant_table():
     v = variants[variants["fees"] == "as in the repos"]
     light = {"better": GREEN, "not better": RED}
@@ -107,7 +131,7 @@ def variant_table():
 
 tabs = {
     "Live": kpis("live") + card("Cumulative P&L, live paper trades, 1 MW", cumulative("live"))
-            + card("P&L per day", bars("live")),
+            + card("P&L per day", bars("live")) + worst_day(),
     "Backtest": kpis("backtest") + card("Cumulative P&L, backtest, 1 MW", cumulative("backtest"))
                 + card("Below the last high", drawdown("backtest")),
     "Sizing and loss limit": card("Variants, fees as in the repos", variant_table()

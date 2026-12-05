@@ -6,7 +6,7 @@ on:
     - cron: "30 15 * * *"
   push:
     branches: [main]
-    paths: ["report.py", "sizing.py", "common.py", "page.py", ".github/workflows/report.yml"]
+    paths: ["report.py", "sizing.py", "worst.py", "common.py", "page.py", ".github/workflows/report.yml"]
   workflow_dispatch:
 
 permissions:
@@ -30,6 +30,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: mkdir -p results && python report.py
       - run: python sizing.py
+      - run: python worst.py
       - run: python page.py
       - name: Save results
         run: |
