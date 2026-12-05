@@ -23,6 +23,34 @@ Rules in [RULES.md](RULES.md), results in [results/variants.csv](results/variant
 - Day-ahead to imbalance: the monthly loss limit roughly halves the worst drawdown and lifts the Sharpe ratio, at
   almost no cost per day. Sizing by how sure the forecast is can't be tested: the forecast's chances are only saved for live days.
 
+## Risk
+
+On the Risk tab, numbers in `results/risk_*.csv`.
+
+- Battery: few losing days and small ones, so there is little risk to show.
+- Day-ahead to imbalance: a few quarters with a big gap between the imbalance price and spot decide the result. The
+  worst live day was bigger than anything in the backtest, and the backtest starts in November 2025, after the
+  spikiest months of the new Nordic balancing market.
+
+How:
+
+- Bad days: the 1-in-20 and 1-in-100 day (value at risk) and the average of the worst 1 in 40 days (expected
+  shortfall, the level [Basel](https://www.bis.org/committees/bcbs/basel-framework/81327/chapter.pdf) uses), from the
+  days themselves.
+- Checks on live days: days worse than the backtest's lines against how many there should be, lit by Basel's zones
+  ([MAR32](https://www.bis.org/committees/bcbs/basel-framework/81326/chapter.pdf)), with Kupiec's test (1995). The
+  size of the misses against the backtest's average of its worst 1 in 40 days, tested on 20,000 draws of backtest
+  days (Acerbi and Székely, 2014).
+- How often a day loses this much: a generalised Pareto curve on the worst 10% of backtest days, as is common for
+  spiky power prices ([Chan and Gray, 2006](https://ideas.repec.org/a/eee/intfor/v22y2006i2p283-300.html)), band from
+  500 fits on resampled days.
+- Confidence it beats zero and days of record for 95%: the probabilistic Sharpe ratio (Bailey and López de Prado, 2012).
+- Biggest drop in a year: 4,000 years made from backtest days in runs of 5 days on average (stationary bootstrap,
+  Politis and Romano, 1994).
+- Stress tests: every DK1 quarter since the Nordic balancing market started on 4 March 2025, from
+  [Energi Data Service](https://www.energidataservice.dk/tso-electricity/ImbalancePrice). The cap is the highest
+  balancing bid allowed, 10,000 €/MWh ([Energinet](https://energinet.dk/media/gzailbuw/implementation-guide-mfrr-eam-april-2023-release-ver-1-2-3-13-11-2023.pdf)).
+
 ## Strategies
 
 - Battery, day-ahead only: 1 MW / 2 MWh, plan from the price forecast, from [dk1-battery-trade](https://github.com/jacobazu/dk1-battery-trade).
