@@ -65,6 +65,8 @@ the benchmark forecast, always long and always short. Rules in [RULES.md](RULES.
   (Moreira and Muir, 2017).
 - Ten tries, so each rule also shows its Sharpe after allowing for them (deflated Sharpe, Bailey and López de Prado,
   2014). Judged on the backtest only.
+- Backtest: only the volatility target beats now, with a slightly higher Sharpe and a smaller drawdown. The
+  loss limit cuts the drawdowns but costs money a day. After allowing for the ten tries, no rule shows a clear edge.
 
 ## Strategies
 
