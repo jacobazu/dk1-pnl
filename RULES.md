@@ -50,3 +50,47 @@ fee) are paid in full whatever the size.
 - Imbalance sizing is left out. Its down/none/up chances are saved only for live days, so it can't be checked on
   past data, and nothing is judged on a later date.
 - Battery sizing is judged on the backtest only.
+
+## 5 Dec 2026: strategy rules for day-ahead to imbalance
+
+### Rules
+
+Per quarter of day D, from the forecast saved before the auction (model `ens`): expected gap E (imbalance price minus
+spot, €/MWh), fee f = 0.188 €/MWh. Quarter P&L = 0.25 × (MW × gap − |MW| × f), MW between −1 and 1.
+"The 60 days before" are the days D−61 to D−2 with every quarter scored; with fewer than 30 such days a rule falls
+back to **now**.
+
+1. **Now**: 1 MW, long if E > f, short if E < −f, else nothing.
+2. **Minimum edge**: as now, but only quarters with |E| ≥ k. k is the one of 0, 1, 2, 5, 10, 20 €/MWh with the
+   highest P&L over the 60 days before (ties: the smaller k).
+3. **Size by edge**: direction as now, MW = |E| / m, at most 1, m = median |E| over the quarters of the 60 days before.
+4. **Volatility target**: direction as now, MW = s̄ / s, at most 1. s = standard deviation of the gap over every DK1
+   quarter from 09:00 on D−8 to 09:00 on D−1 (Danish time, Energi Data Service). s̄ = median of s over the 60 days
+   before D (each with its own window). Fewer than 30 earlier values of s: 1 MW.
+5. **Risk-aware**: long, short or nothing, whichever has the lowest average loss over its worst share 1 − a of the
+   forecast mixture (CVaR): long costs f − (mean of the lowest 1 − a of the gap), short f + (mean of the highest
+   1 − a), nothing 0. a is the one of 0, 0.1, 0.25, 0.5 with the highest P&L over the 60 days before (a = 0 is now).
+   Tails from `results/da_imbalance_quarters.csv` (backtest), `forecasts/da_imbalance_tails_log.csv` (live) and
+   `results/da_imbalance_tails_backfill.csv` (live days before that log, worked out afterwards), all in
+   dk1-imbalance-forecasting.
+
+Each rule also with the **monthly loss limit** of the 4 Dec section, on its own P&L, counting only days settled
+when the position is taken: no trades on D once the month's P&L up to D−2 is below −L. 5 rules × 2 = 10 tries.
+
+References, not tried: the benchmark forecast with rule 1, always long, always short.
+
+### Days
+
+- Backtest: the days in `results/da_imbalance_quarters.csv` (2 Nov 2025 to 10 Oct 2026). Every rule is measured from
+  the 61st day, so all have their 60 days before.
+- Live: days scored in dk1-imbalance-forecasting. Rule positions are saved in `results/strategies_positions_log.csv`
+  for each delivery day from 7 Dec 2026, before the day starts, and never changed. Earlier live days are worked out
+  afterwards and starred.
+
+### Measures and verdict
+
+- Per rule and limit: mean € a day, total, hit rate, worst day, max drawdown, average of the worst 1 in 40 days,
+  yearly Sharpe, probabilistic Sharpe, and deflated Sharpe for 10 tries (Bailey and López de Prado 2014), fees as
+  in the repos.
+- A rule is **better** than now if, on the backtest, its Sharpe is higher **and** its max drawdown is lower. Live is
+  shown, not judged.
