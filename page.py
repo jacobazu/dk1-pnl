@@ -1,4 +1,5 @@
 """Page from results/: live on the main tab, backtest, risk and sizing on their own. Writes docs/index.html."""
+import json
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -28,6 +29,9 @@ drops = pd.read_csv("results/risk_drawdown.csv")
 where = pd.read_csv("results/risk_where.csv")
 stress = pd.read_csv("results/risk_stress.csv")
 spikes = pd.read_csv("results/risk_spikes.csv", parse_dates=["month"])
+st_daily = pd.read_csv("results/strategies_daily.csv")
+st_res = pd.read_csv("results/strategies.csv")
+st_choice = pd.read_csv("results/strategies_choices.csv")
 
 
 def eur(x, d=0):
@@ -284,6 +288,116 @@ def register():
     return card("Other risks", f"<table><tr><th>Risk</th><th>What</th><th>Source</th></tr>{body}</table>")
 
 
+def strategies_tab():
+    # all series in the page, drawn again on every click
+    series = {f"{r}|{int(l)}|{k}": {"d": g["date"].tolist(), "p": g["pnl"].round(2).tolist(), "s": g["star"].astype(int).tolist()}
+              for (r, l, k), g in st_daily.sort_values("date").groupby(["rule", "limit", "kind"])}
+    clean = lambda df: json.loads(df.to_json(orient="records"))
+    data = {"series": series, "res": clean(st_res), "choice": {c: json.loads(st_choice[c].to_json(orient="values")) for c in st_choice.columns},
+            "rules": [r for r in ["now", "edge", "size", "vol", "risk"] if any(k.startswith(r + "|") for k in series)],
+            "names": {"now": "Now", "edge": "Minimum edge", "size": "Size by edge", "vol": "Volatility target",
+                      "risk": "Risk-aware", "clim": "Benchmark forecast", "long": "Always long", "short": "Always short"}}
+    return f"""
+<div class="card"><div class="picker"><div class="pills" id="st-rule"></div>
+  <label class="switch"><input type="checkbox" id="st-limit"> Monthly loss limit</label>
+  <div class="pills" id="st-view"></div></div>
+  <div class="kpis" id="st-kpis" style="margin-top:14px"></div></div>
+<div class="card"><div class="card-title">Cumulative P&L, {IMB.lower()}, 1 MW</div><div id="st-cum" style="height:360px"></div></div>
+<div class="card"><div class="card-title">P&L per day</div><div id="st-bars" style="height:240px"></div></div>
+<div class="card" id="st-choice-card"><div class="card-title" id="st-choice-title"></div><div id="st-choice" style="height:200px"></div></div>
+<div class="card"><div class="card-title">Every rule</div><div id="st-table"></div>
+  <p class="note"><a href="https://github.com/jacobazu/dk1-pnl/blob/main/RULES.md">Rules</a></p></div>
+<script>
+const ST = {json.dumps(data)};
+const ST_C = {{pick: "{COLORS[IMB]}", grey: "{LINE}", ink: "{INK}", soft: "{GREY}", green: "{GREEN}", red: "{RED}"}};
+const st = {{rule: "now", limit: 0, view: ST.series["now|0|backtest"] ? "backtest" : "live"}};
+const stKey = (r, l, v) => `${{r}}|${{l}}|${{v}}`;
+const stCum = a => {{ let t = 0; return a.map(v => t += v); }};
+const stEur = x => x == null || isNaN(x) ? "–" : Math.round(x).toLocaleString("en-GB").replace(/,/g, " ") + " €";
+const stPct = x => x == null || isNaN(x) ? "–" : Math.round(100 * x) + "%";
+const stBase = {{margin: {{l: 10, r: 10, t: 10, b: 10}}, font: {{family: "{FONT}".replace(/'/g, ""), color: ST_C.soft, size: 12}},
+  paper_bgcolor: "rgba(0,0,0,0)", plot_bgcolor: "rgba(0,0,0,0)", xaxis: {{showgrid: false, linecolor: ST_C.grey, automargin: true}},
+  yaxis: {{gridcolor: "#f5f5f4", zerolinecolor: ST_C.grey, ticksuffix: " €", automargin: true}}, showlegend: true,
+  legend: {{orientation: "h", x: 0, y: -0.15, font: {{color: ST_C.ink}}}}, hovermode: "x unified"}};
+const stConf = {{displayModeBar: false, responsive: true}};
+const stRes = (r, l, v) => ST.res.find(x => x.rule === r && Boolean(x.limit) === Boolean(l) && x.kind === v);
+
+function stPills() {{
+  document.getElementById("st-rule").innerHTML = ST.rules.map(r =>
+    `<button class="${{r === st.rule ? "active" : ""}}" data-r="${{r}}">${{ST.names[r]}}</button>`).join("");
+  document.getElementById("st-view").innerHTML = ["backtest", "live"].map(v =>
+    `<button class="${{v === st.view ? "active" : ""}}" data-v="${{v}}" ${{ST.series[stKey("now", 0, v)] ? "" : "disabled"}}>${{v === "backtest" ? "Backtest" : "Live"}}</button>`).join("");
+  document.querySelectorAll("#st-rule button").forEach(b => b.onclick = () => {{ st.rule = b.dataset.r; stDraw(); }});
+  document.querySelectorAll("#st-view button").forEach(b => b.onclick = () => {{ st.view = b.dataset.v; stDraw(); }});
+}}
+
+function stDraw() {{
+  stPills();
+  const v = st.view, tr = [];
+  for (const r of ST.rules) for (const l of [0, 1]) {{
+    const x = ST.series[stKey(r, l, v)];
+    if (!x || (r === st.rule && l === st.limit)) continue;
+    tr.push({{x: x.d, y: stCum(x.p), mode: "lines", line: {{color: ST_C.grey, width: 1}}, hoverinfo: "skip", showlegend: false}});
+  }}
+  for (const [r, dash] of [["clim", "dot"], ["long", "dash"], ["short", "dashdot"]]) {{
+    const x = ST.series[stKey(r, 0, v)];
+    if (x) tr.push({{x: x.d, y: stCum(x.p), mode: "lines", name: ST.names[r], line: {{color: ST_C.soft, width: 1.5, dash}},
+      hovertemplate: ST.names[r] + " %{{y:,.0f}} €<extra></extra>"}});
+  }}
+  const me = ST.series[stKey(st.rule, st.limit, v)], name = ST.names[st.rule] + (st.limit ? ", loss limit" : "");
+  if (me) {{
+    const c = stCum(me.p), sx = [], sy = [];
+    me.s.forEach((z, i) => {{ if (z) {{ sx.push(me.d[i]); sy.push(c[i]); }} }});
+    tr.push({{x: me.d, y: c, mode: "lines", name, line: {{color: ST_C.pick, width: 3}}, hovertemplate: name + " %{{y:,.0f}} €<extra></extra>"}});
+    if (sx.length) tr.push({{x: sx, y: sy, mode: "markers", marker: {{symbol: "star", size: 8, color: ST_C.pick}}, hoverinfo: "skip", showlegend: false}});
+    Plotly.react("st-bars", [{{x: me.d, y: me.p, type: "bar", marker: {{color: me.p.map(y => y < 0 ? ST_C.red : ST_C.pick)}},
+      hovertemplate: "%{{y:,.0f}} €<extra></extra>", showlegend: false}}], {{...stBase, showlegend: false}}, stConf);
+  }}
+  Plotly.react("st-cum", tr, stBase, stConf);
+
+  const m = stRes(st.rule, st.limit, v), bt = stRes(st.rule, st.limit, "backtest");
+  const verdict = bt && bt.verdict ? `<span class="dot" style="background:${{bt.verdict === "better" ? ST_C.green : ST_C.red}}"></span>${{bt.verdict}}` : "–";
+  const cells = [["€ a day", m ? stEur(m.mean_day) : "–"], ["Total", m ? stEur(m.total) : "–"],
+    ["Days with a profit", m ? stPct(m.hit_rate) : "–"], ["Worst day", m ? stEur(m.worst_day) : "–"],
+    ["Max drawdown", m ? stEur(m.max_drawdown) : "–"], ["Average of the worst 1 in 40", m ? stEur(m.es975) : "–"],
+    ["Sharpe, yearly", m && m.sharpe != null ? m.sharpe.toFixed(2) : "–"], ["Confidence it beats zero", m ? stPct(m.psr) : "–"],
+    ["Confidence after 10 tries", bt ? stPct(bt.dsr) : "–"], ["Against now, backtest", verdict]];
+  document.getElementById("st-kpis").innerHTML = cells.map(([l, x]) =>
+    `<div><div class="kl">${{l}}</div><div class="kv">${{x}}</div></div>`).join("");
+
+  const pickCol = {{edge: ["k", "Minimum edge it used, €/MWh"], size: ["m", "Edge for a full MW, €/MWh"],
+    vol: ["vol_mw", "MW it traded"], risk: ["a", "Risk setting it used (0 is now)"]}}[st.rule];
+  const card = document.getElementById("st-choice-card");
+  if (pickCol && me) {{
+    card.style.display = "";
+    document.getElementById("st-choice-title").textContent = pickCol[1];
+    const lo = me.d[0], hi = me.d[me.d.length - 1], xs = [], ys = [];
+    ST.choice.date.forEach((d, i) => {{ if (d >= lo && d <= hi) {{ xs.push(d); ys.push(ST.choice[pickCol[0]][i]); }} }});
+    Plotly.react("st-choice", [{{x: xs, y: ys, mode: "lines", line: {{color: ST_C.pick, width: 2, shape: "hv"}},
+      hovertemplate: "%{{y}}<extra></extra>", showlegend: false}}], {{...stBase, showlegend: false, yaxis: {{...stBase.yaxis, ticksuffix: ""}}}}, stConf);
+  }} else card.style.display = "none";
+
+  const rows = [];
+  for (const r of ST.rules) for (const l of [0, 1]) {{
+    const x = stRes(r, l, v), b = stRes(r, l, "backtest");
+    const on = r === st.rule && l === st.limit ? " class='on'" : "";
+    const dot = b && b.verdict ? `<span class="dot" style="background:${{b.verdict === "better" ? ST_C.green : ST_C.red}}"></span>${{b.verdict}}` : "";
+    rows.push(`<tr${{on}} data-r="${{r}}" data-l="${{l}}"><td>${{ST.names[r]}}${{l ? ", loss limit" : ""}}</td>
+      <td class="n">${{x ? stEur(x.mean_day) : "–"}}</td><td class="n">${{x ? stEur(x.worst_day) : "–"}}</td>
+      <td class="n">${{x ? stEur(x.max_drawdown) : "–"}}</td><td class="n">${{x && x.sharpe != null ? x.sharpe.toFixed(2) : "–"}}</td>
+      <td class="n">${{b ? stPct(b.dsr) : "–"}}</td><td>${{dot}}</td></tr>`);
+  }}
+  document.getElementById("st-table").innerHTML = `<table class="pickable"><tr><th>Rule</th><th class="n">€ a day</th>
+    <th class="n">Worst day</th><th class="n">Max drawdown</th><th class="n">Sharpe</th><th class="n">After 10 tries</th><th>Backtest</th></tr>
+    ${{rows.join("")}}</table>`;
+  document.querySelectorAll("#st-table tr[data-r]").forEach(t => t.onclick = () => {{
+    st.rule = t.dataset.r; st.limit = +t.dataset.l; document.getElementById("st-limit").checked = !!st.limit; stDraw(); }});
+}}
+document.getElementById("st-limit").onchange = e => {{ st.limit = e.target.checked ? 1 : 0; stDraw(); }};
+stDraw();
+</script>"""
+
+
 def variant_table():
     v = variants[variants["fees"] == "as in the repos"]
     light = {"better": GREEN, "not better": RED}
@@ -307,6 +421,7 @@ tabs = {
                 + card("Below the last high", drawdown("backtest")),
     "Risk": risk_kpis() + card("Checks on live days", check_table()) + live_lines() + tail_chart() + drop_chart()
             + where_chart() + stress_table() + spikes_chart() + register(),
+    "Strategies": strategies_tab(),
     "Sizing and loss limit": card("Variants, fees as in the repos", variant_table()
                                   + "<p class='note'><a href='https://github.com/jacobazu/dk1-pnl/blob/main/RULES.md'>Rules</a></p>"),
 }
@@ -338,6 +453,11 @@ html = f"""<!DOCTYPE html>
   th {{ color: {GREY}; font-weight: 500; font-size: 13px; }} .n {{ text-align: right; font-variant-numeric: tabular-nums; }}
   .dot {{ width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 6px; }}
   .note {{ color: {GREY}; font-size: 13px; }} a {{ color: #1c7fb0; }}
+  .picker {{ display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }}
+  .pills button {{ font: 500 14px {FONT}; color: {INK}; background: #fff; border: 1px solid #d6d3d1; padding: 6px 12px; border-radius: 3px; cursor: pointer; margin: 2px; }}
+  .pills button.active {{ color: #fff; background: {INK}; border-color: {INK}; }} .pills button:disabled {{ opacity: .35; cursor: default; }}
+  .switch {{ font-size: 14px; color: {INK}; display: flex; align-items: center; gap: 6px; cursor: pointer; }}
+  table.pickable tr[data-r] {{ cursor: pointer; }} table.pickable tr.on td {{ background: #fbf3e6; font-weight: 500; }}
   td.wrap {{ white-space: normal; min-width: 260px; }} .card-title .ks {{ font-weight: 400; margin-left: 6px; }}
   footer {{ color: {GREY}; font-size: 12px; text-align: center; padding-bottom: 24px; }}
 </style></head>

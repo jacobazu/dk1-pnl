@@ -51,6 +51,21 @@ How:
   [Energi Data Service](https://www.energidataservice.dk/tso-electricity/ImbalancePrice). The cap is the highest
   balancing bid allowed, 10,000 €/MWh ([Energinet](https://energinet.dk/media/gzailbuw/implementation-guide-mfrr-eam-april-2023-release-ver-1-2-3-13-11-2023.pdf)).
 
+## Rules to pick from
+
+On the Strategies tab: five rules for day-ahead to imbalance, each with and without the monthly loss limit, next to
+the benchmark forecast, always long and always short. Rules in [RULES.md](RULES.md), results in
+`results/strategies*.csv`.
+
+- Now: 1 MW whenever the expected gap beats the fee.
+- Minimum edge and risk-aware pick their setting each day from what earned most over the 60 days before, the way
+  [Bruneel, Schuurmans and Patrinos](https://arxiv.org/abs/2402.01215) tune their risk level on past trades.
+  Risk-aware takes the side with the lowest average loss over the worst part of the forecast (CVaR).
+- Size by edge trades less on small edges. Volatility target trades less when the gap has been jumping around
+  (Moreira and Muir, 2017).
+- Ten tries, so each rule also shows its Sharpe after allowing for them (deflated Sharpe, Bailey and López de Prado,
+  2014). Judged on the backtest only.
+
 ## Strategies
 
 - Battery, day-ahead only: 1 MW / 2 MWh, plan from the price forecast, from [dk1-battery-trade](https://github.com/jacobazu/dk1-battery-trade).
