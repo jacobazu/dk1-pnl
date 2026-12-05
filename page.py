@@ -10,7 +10,7 @@ from plotly.subplots import make_subplots
 
 from common import CAP
 
-FONT = "'Instrument Sans', system-ui, sans-serif"
+FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 INK, GREY, GRID, LINE = "#1c1917", "#78716c", "#f5f5f4", "#d6d3d1"
 GREEN, AMBER, RED = "#15803d", "#d97706", "#b91c1c"
 LIGHTS = {"green": (GREEN, "ok"), "amber": (AMBER, "watch"), "red": (RED, "off")}
@@ -432,34 +432,41 @@ updated = datetime.now(timezone.utc).strftime("%d %b %Y %H:%M UTC")
 html = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DK1 paper P&L</title>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="{PLOTLY_JS}"></script>
 <style>
-  body {{ margin: 0; color: {INK}; font: 15px/1.5 {FONT}; background: #fff; }}
-  header {{ padding: 8px 20px; border-bottom: 1px solid #ebe7e3; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }}
-  header h1 {{ font-size: 17px; font-weight: 600; margin: 10px 8px 10px 0; }}
-  nav button {{ font: 500 14.5px {FONT}; color: {GREY}; background: none; border: 0; padding: 7px 15px; border-radius: 99px; cursor: pointer; }}
-  nav button.active {{ color: #fff; background: {INK}; }}
-  header .links {{ margin-left: auto; font-size: 14px; }} header .links a {{ color: {GREY}; text-decoration: none; margin-left: 14px; }}
-  main {{ max-width: 1280px; margin: 0 auto; padding: 18px 16px 40px; }}
+  body {{ margin: 0; color: {INK}; font: 15px/1.55 {FONT}; background: #fff; }}
+  header {{ padding: 16px 24px 0; border-bottom: 1px solid #e7e5e4; display: flex; flex-wrap: wrap; align-items: flex-end;
+           gap: 6px 32px; }}
+  header h1 {{ font-size: 18px; font-weight: 600; margin: 0 0 11px; }}
+  nav {{ display: flex; flex-wrap: wrap; gap: 0 22px; }}
+  nav button {{ font: 15px {FONT}; color: {GREY}; background: none; border: 0; border-bottom: 2px solid transparent;
+               padding: 0 0 10px; margin-bottom: -1px; cursor: pointer; }}
+  nav button:hover {{ color: {INK}; }}
+  nav button.active {{ color: {INK}; border-bottom-color: {INK}; }}
+  header .links {{ margin-left: auto; font-size: 14px; padding-bottom: 11px; }}
+  header .links a {{ color: {GREY}; text-decoration: none; margin-left: 18px; }} header .links a:hover {{ color: {INK}; }}
+  main {{ max-width: 1240px; margin: 0 auto; padding: 22px 24px 32px; }}
   section {{ display: none; }} section.active {{ display: block; }}
-  .card {{ border: 1px solid #ebe7e3; border-radius: 14px; padding: 16px 20px; margin-bottom: 18px; min-width: 0; overflow-x: auto; }}
-  .card-title {{ font-weight: 500; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }}
+  .card {{ margin: 0 0 36px; min-width: 0; overflow-x: auto; }}
+  .card-title {{ font-size: 16px; font-weight: 600; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }}
   .card-title i {{ width: 10px; height: 10px; border-radius: 50%; display: inline-block; }}
-  .kpis {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; }}
-  .kl, .ks {{ color: {GREY}; font-size: 13px; }} .kv {{ font-size: 26px; font-weight: 500; font-variant-numeric: tabular-nums; }}
+  .kpis {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 32px; }}
+  .kl, .ks {{ color: {GREY}; font-size: 13.5px; }} .kv {{ font-size: 26px; font-variant-numeric: tabular-nums; }}
   table {{ border-collapse: collapse; width: 100%; font-size: 14px; }}
-  th, td {{ text-align: left; padding: 7px 8px 7px 0; border-bottom: 1px solid #ebe7e3; white-space: nowrap; }}
+  th, td {{ text-align: left; padding: 7px 8px 7px 0; border-bottom: 1px solid #e7e5e4; white-space: nowrap; }}
   th {{ color: {GREY}; font-weight: 500; font-size: 13px; }} .n {{ text-align: right; font-variant-numeric: tabular-nums; }}
   .dot {{ width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 6px; }}
-  .note {{ color: {GREY}; font-size: 13px; }} a {{ color: #1c7fb0; }}
-  .picker {{ display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }}
-  .pills button {{ font: 500 14px {FONT}; color: {INK}; background: #fff; border: 1px solid #d6d3d1; padding: 6px 12px; border-radius: 3px; cursor: pointer; margin: 2px; }}
-  .pills button.active {{ color: #fff; background: {INK}; border-color: {INK}; }} .pills button:disabled {{ opacity: .35; cursor: default; }}
+  .note {{ color: {GREY}; font-size: 13.5px; max-width: 80ch; }} a {{ color: #9a5b06; text-underline-offset: 2px; }}
+  .picker {{ display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 26px; }}
+  .pills button {{ font: 14px {FONT}; color: {GREY}; background: none; border: 0; padding: 2px 0; margin: 2px 14px 2px 0;
+                  cursor: pointer; }}
+  .pills button:hover {{ color: {INK}; }}
+  .pills button.active {{ color: {INK}; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }}
+  .pills button:disabled {{ opacity: .35; cursor: default; }}
   .switch {{ font-size: 14px; color: {INK}; display: flex; align-items: center; gap: 6px; cursor: pointer; }}
-  table.pickable tr[data-r] {{ cursor: pointer; }} table.pickable tr.on td {{ background: #fbf3e6; font-weight: 500; }}
+  table.pickable tr[data-r] {{ cursor: pointer; }} table.pickable tr.on td {{ background: #f4f4f3; font-weight: 600; }}
   td.wrap {{ white-space: normal; min-width: 260px; }} .card-title .ks {{ font-weight: 400; margin-left: 6px; }}
-  footer {{ color: {GREY}; font-size: 12px; text-align: center; padding-bottom: 24px; }}
+  footer {{ max-width: 1240px; margin: 0 auto; padding: 0 24px 28px; color: {GREY}; font-size: 13px; }}
 </style></head>
 <body>
 <header><h1>DK1 paper P&L</h1><nav>{nav}</nav>
